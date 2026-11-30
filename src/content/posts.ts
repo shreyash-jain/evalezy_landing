@@ -124,7 +124,7 @@ export const POSTS: Post[] = [
     slug: "ai-copy-checking-free-trial-first-day",
     title: `Try AI Copy Checking Free: What to Do in Your ${TRIAL_DAYS}-Day Trial`,
     seoTitle: "AI Copy Checking Free Trial: Your First Day Guide",
-    description: `Try Evalezy free for ${TRIAL_DAYS} days, no card: 1 teacher, ${TRIAL_CREDITS} AI credits. How to sign up, check one real test on day one and judge the results.`,
+    description: `Try Evalezy free for ${TRIAL_DAYS} days, no card: 1 teacher, ${TRIAL_CREDITS} free pages. How to sign up, check one real test on day one and judge the results.`,
     category: "Guides",
     published: "2026-11-09",
     readMins: 6,

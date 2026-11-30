@@ -23,7 +23,7 @@ const COMPARE = [
   { k: "Copy matched to the student", ez: "Name and roll number read from page one", ac: "Not described", scan: "No, you rename files" },
   { k: "What comes back", ez: "The student’s own copy checked in red pen, as a zip", ac: "Notifications for grades, tests and announcements", scan: "The PDF you scanned" },
   { k: "Teacher review before students see marks", ez: "Yes, in the Evalezy dashboard", ac: "Results publish automatically (teacher guide)", scan: "Not applicable" },
-  { k: "Price", ez: "1 credit per page, from your plan’s credits; failed copies free", ac: "Not published", scan: "Free or a subscription; checking is still by hand" },
+  { k: "Price", ez: "By the page checked, from your plan’s pages; failed copies free", ac: "Not published", scan: "Free or a subscription; checking is still by hand" },
 ];
 
 export default function Page() {
@@ -32,13 +32,13 @@ export default function Page() {
       path={PATH}
       eyebrow="Evalezy app · Now on iPhone"
       h1="Check a whole class’s copies from your phone."
-      lede="No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same credits as the dashboard. On the App Store for iPhone; Android coming soon."
+      lede="No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same pages as the dashboard. On the App Store for iPhone; Android coming soon."
       visual={<PhoneMock />}
       secondary={{ href: APP_STORE_URL, label: "Download on the App Store", track: "app_store" }}
       faqs={[
         { q: "Where can I download it?", a: "On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon. On any phone or computer you can also use the same app in the browser at evalezy.vacademy.io." },
-        { q: "Can I try it free?", a: `Yes. Start a ${TRIAL_DAYS}-day free trial from the app or the website: 1 teacher, ${TRIAL_CREDITS} free AI credits (1 credit = 1 page), no card. Sign up with Google on the web, or with your email and a one-time code.` },
-        { q: "Does it cost extra?", a: "No. The app uses your institute’s Evalezy plan and credits, the same as the dashboard: 1 credit per page checked. Failed, stopped and unreadable copies are free." },
+        { q: "Can I try it free?", a: `Yes. Start a ${TRIAL_DAYS}-day free trial from the app or the website: 1 teacher, ${TRIAL_CREDITS} free pages, no card. Sign up with Google on the web, or with your email and a one-time code.` },
+        { q: "Does it cost extra?", a: "No. The app uses your institute’s Evalezy plan and pages, the same as the dashboard: you are charged for the pages actually checked, and blank pages are not counted. Failed, stopped and unreadable copies are free." },
         { q: "Can I create the test in the app?", a: "Yes. Tap New, give the test a name and total marks, and add the question paper as a PDF or photos. Evalezy reads it into questions; you check them and switch on AI checking. Reviewing, editing and releasing marks happen in the Evalezy dashboard." },
         { q: "Can I choose the pen the AI writes with?", a: "Yes. In the app’s Settings, pick the handwriting, ink colour, darkness and size, and whether remarks go on the copy or beside it. Every copy checked after you save uses that pen." },
         { q: "What if a copy has no name on it?", a: "It waits for you. Pick the student from the list and the copy is checked; nothing is filed under a guessed name." },

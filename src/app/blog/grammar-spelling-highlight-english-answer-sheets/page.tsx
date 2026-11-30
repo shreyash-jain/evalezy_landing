@@ -124,7 +124,7 @@ export default function Page() {
         <p>
           Upload a class’s English copies in one go with <Link href="/bulk-upload/">bulk upload</Link>, or scan them in
           the <Link href="/app/">Evalezy app</Link>. Each student gets their own copy back with marks, remarks and
-          language corrections, written in a <Link href="/checked-copy/">teacher-like pen</Link>. 1 credit per page; failed and
+          language corrections, written in a <Link href="/checked-copy/">teacher-like pen</Link>. You pay by the page checked; failed and
           unreadable copies are free. See <Link href="/pricing/">pricing</Link>.
         </p>
       </WhereEvalezyFits>

@@ -1,5 +1,11 @@
 import type { Faq } from "./types";
-import { EXTRA_CREDIT_INR, ONSITE, PLANS, SALES_EMAIL, TRIAL_CREDITS, TRIAL_DAYS, planPeriod } from "@/lib/site";
+import {
+  ENTERPRISE, EXTRA_CREDIT_INR, GST_PERCENT, MIN_TOP_UP_PAGES, ONSITE, PAGES_PER_COPY, PLANS, PLAN_MONTHS, PRICE_INR, PRICE_USD,
+  ROLLOVER_PERCENT, SALES_EMAIL, TOP_UP_MARKUP_PERCENT, TRIAL_CREDITS, TRIAL_DAYS, copiesFor, perPage, perPageText, planPeriod,
+} from "@/lib/site";
+
+const num = (n: number) => n.toLocaleString("en-IN");
+const inr = (n: number) => `₹${num(n)}`;
 
 /** The /faq/ page, grouped. HOME_FAQS is the short list on the home page. Claims: docs/PRODUCT_FACTS.md. */
 export const FAQ_GROUPS: { title: string; faqs: Faq[] }[] = [
@@ -13,7 +19,7 @@ export const FAQ_GROUPS: { title: string; faqs: Faq[] }[] = [
       { q: "Does it handle maths?", a: "Yes for written working and equations. Pages are read by a vision model, and maths lines it is unsure of get a second read by a dedicated equation reader." },
       { q: "What about diagrams, maps and graphs?", a: "Grading works from what is written. Diagrams are judged by their labels and the written explanation, not as drawings. For questions that are mostly a diagram, keep a teacher on the final mark." },
       { q: "Which languages does it support?", a: "Evalezy is built and tested on English answer sheets. Students' names written in other scripts are read and transliterated for matching. For Hindi-medium or other-language answers, send us sample copies and we will tell you honestly how it does." },
-      { q: "How is Evalezy different from other AI copy checking tools?", a: "In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes a per-page price (₹1) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools." },
+      { q: "How is Evalezy different from other AI copy checking tools?", a: "In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools." },
       { q: "Is Evalezy a plagiarism or AI-content checker?", a: "No. In India a \"copy\" is a student's answer sheet, and copy checking means marking it. Evalezy marks students' answers and returns the checked copy; it does not check for plagiarism or AI-written text." },
       { q: "Can it check typed answers from an online test?", a: "Yes. Long-answer questions typed in an online test (essays, letters, emails) are graded on format, content, organisation and language, with word limits. A typed answer takes about 20 seconds." },
     ],
@@ -45,16 +51,24 @@ export const FAQ_GROUPS: { title: string; faqs: Faq[] }[] = [
   {
     title: "Pricing",
     faqs: [
-      { q: "How much does it cost?", a: `${PLANS.map((p) => `${p.name} is ₹${p.price_inr.toLocaleString("en-IN")} a ${planPeriod()} for ${p.users === 1 ? "1 user" : `up to ${p.users} users`}, with ${p.credits.toLocaleString("en-IN")} AI credits`).join("; ")}. 1 credit checks 1 page, so a 7-page copy uses 7 credits. When the credits run out, extra credits are ₹${EXTRA_CREDIT_INR} each. There is no setup fee. Prices exclude 18% GST. The API has no plan fee: ₹1 a page.` },
-      { q: "Is there a free trial?", a: `Yes. ${TRIAL_DAYS} days, with no card needed, for 1 teacher and ${TRIAL_CREDITS} free AI credits (1 credit checks 1 handwritten page). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.` },
-      { q: "What happens when the trial ends?", a: `Checking stops when the ${TRIAL_DAYS} days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan from the Credits page at any time to carry on.` },
-      { q: "Does my trial work carry over when I buy a plan?", a: "Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's credits are added as soon as the payment goes through." },
-      { q: "How are extra credits billed?", a: `Your plan's credits cover the whole ${planPeriod()}. If they run out, buy extra credits from the Credits page at ₹${EXTRA_CREDIT_INR} each (plus 18% GST), paid in advance. Nothing is charged automatically, and 1 credit still checks 1 page.` },
-      { q: "What is not charged?", a: "Failed checks, stopped checks and unreadable copies are free. Reading names and matching copies to students is free." },
+      { q: "How much does it cost?", a: `Plans are yearly. Each one is a pool of pages, valid for ${PLAN_MONTHS} months, that any number of teachers can use: ${PLANS.map((p) => `${p.name} ${inr(p.price_inr)} for ${num(p.credits)} pages (${perPageText(perPage(p))} a page)`).join("; ")}. AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ${perPageText(EXTRA_CREDIT_INR)} a page. There is no setup fee. Prices exclude ${GST_PERCENT}% GST.` },
+      { q: "Can we pay as we go, without a yearly plan?", a: `Yes. Pay as you go is ${perPageText(EXTRA_CREDIT_INR)} a page with no yearly fee. Buy any number of pages from ${num(MIN_TOP_UP_PAGES)} (${inr(MIN_TOP_UP_PAGES * EXTRA_CREDIT_INR)}) upward. Pages bought this way do not expire. Prices exclude ${GST_PERCENT}% GST.` },
+      { q: "What is a copy, and how are pages counted?", a: `You are charged for the pages actually checked, so a 7-page copy uses 7 pages. To picture what a plan covers we show a copy as ${PAGES_PER_COPY} pages, front and back counted: ${PLANS.map((p) => `${num(p.credits)} pages is about ${num(copiesFor(p.credits))} copies`).join(", ")}. Your own copies may be shorter or longer. A long answer typed in an online test counts as 1 page.` },
+      { q: "Are blank pages charged?", a: "No. In the dashboard and the app, blank pages are not counted. The Evaluation API is different: it charges the pages it quotes when the PDF is uploaded, blank pages included." },
+      { q: "How long are a plan's pages valid?", a: `For ${PLAN_MONTHS} months. When you renew the plan, up to ${ROLLOVER_PERCENT}% of the pages you did not use carry over. Pages bought as pay as you go do not expire.` },
+      { q: "What if we need more pages than our plan has?", a: `Add pages at your plan's own price per page plus ${TOP_UP_MARKUP_PERCENT}%. Or move up to a bigger plan and pay only the difference.` },
+      { q: "Can we upgrade in the middle of the year?", a: "Yes. When you upgrade in the middle of the year you pay only the difference." },
+      { q: "Is there a free trial?", a: `Yes. ${TRIAL_DAYS} days, with no card needed, for 1 teacher and ${TRIAL_CREDITS} free pages (about ${copiesFor(TRIAL_CREDITS)} copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.` },
+      { q: "What happens when the trial ends?", a: `Checking stops when the ${TRIAL_DAYS} days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan or pages in the app at any time to carry on.` },
+      { q: "Does my trial work carry over when I buy a plan?", a: "Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's pages are added as soon as the payment goes through." },
+      { q: "What is not charged?", a: "Failed checks, stopped checks and unreadable copies are free. Blank pages are not counted. Reading names and matching copies to students is free." },
       { q: "Is a re-check charged?", a: "Yes. Re-checking a copy runs a fresh check and replaces the marks, so it is billed again. Teacher edits are free and are kept." },
-      { q: "Is the API priced differently?", a: "Not for handwritten copies: the API charges 1 credit per page of the PDF, blank pages included, the same ₹1 or $0.01 a page as the dashboard. Typed tests on the API are priced per answer: 1 credit per non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing." },
-      { q: "Do you offer volume pricing?", a: "For large volumes (exam bodies, platforms) talk to us about capacity and pricing before your exam window." },
-      { q: "Is there a plan with a printer?", a: `Yes: ${ONSITE.name}, ₹${ONSITE.price_inr.toLocaleString("en-IN")} plus GST. It comes with an all-in-one printer for your school and ${ONSITE.credits.toLocaleString("en-IN")} AI credits. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. Online support is included; for ₹${ONSITE.onsite_support_inr.toLocaleString("en-IN")} more, a member of our team comes to your school and does it for you. Book a demo at evalezy.com/onsite.` },
+      { q: "Are AI reports charged separately?", a: "No. AI reports for each student and for the class are included in every plan." },
+      { q: "How many teachers can use a plan?", a: "Any number. A plan is a pool of pages, and no plan limits the number of teachers. The free trial is for 1 teacher." },
+      { q: "Is the API priced differently?", a: `The API counts in credits: 1 credit is 1 page, and a credit costs ₹${PRICE_INR} in India (excluding GST) or $${PRICE_USD} elsewhere. A handwritten PDF is charged 1 credit per page, blank pages included, because the API charges the pages it quotes at upload. A typed answer counts as 1 page (1 credit) for each non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.` },
+      { q: "How do we pay, and do we get a GST invoice?", a: `Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. Prices on this site exclude ${GST_PERCENT}% GST.` },
+      { q: "Is there an Enterprise plan?", a: `Yes, for ${num(ENTERPRISE.pages)} pages a year or more: from ${inr(ENTERPRISE.from_price_inr)} a ${planPeriod()}, from ${perPageText(ENTERPRISE.from_per_page_inr)} a page. The price is agreed with us, not bought online, so talk to us before your exam window.` },
+      { q: "Can we get a printer for our school, or have your team do the checking on site?", a: `Yes. ${ONSITE.name} is an add-on to any plan. The OnSite kit is an all-in-one printer that scans and prints, with setup, for ${inr(ONSITE.kit_inr)} plus GST, paid once on top of your plan. It is included at no extra cost with ${[...PLANS.filter((p) => ONSITE.kit_included_in.includes(p.key)).map((p) => p.name), "Enterprise"].join(" and ")}. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. For a visit, a member of our team comes to your school for a day and does the scanning, checking and printing: ${inr(ONSITE.visit_inr)} a day, or ${ONSITE.visit_pack.days} days for ${inr(ONSITE.visit_pack.price_inr)}, plus GST. OnSite is sold through a demo call, not online: book one at evalezy.com/onsite.` },
     ],
   },
   {
@@ -87,15 +101,5 @@ export const HOME_FAQS: Faq[] = [
   pick("Is there an API?"),
 ];
 
-export const PRICING_FAQS: Faq[] = [
-  pick("How much does it cost?"),
-  pick("Is there a free trial?"),
-  pick("What happens when the trial ends?"),
-  pick("Does my trial work carry over when I buy a plan?"),
-  pick("How are extra credits billed?"),
-  pick("What is not charged?"),
-  pick("Is a re-check charged?"),
-  pick("Is the API priced differently?"),
-  pick("Do you offer volume pricing?"),
-  pick("Is there a plan with a printer?"),
-];
+/** Every pricing answer, in the order of the Pricing group above. */
+export const PRICING_FAQS: Faq[] = FAQ_GROUPS.find((g) => g.title === "Pricing")!.faqs;

@@ -1,6 +1,6 @@
 # Evalezy — full site text
 
-Generated 2026-11-21 from https://evalezy.com. Short summary: https://evalezy.com/llms.txt
+Generated 2026-11-30 from https://evalezy.com. Short summary: https://evalezy.com/llms.txt
 
 
 ---
@@ -14,7 +14,7 @@ AI copy checking software
 # Handwritten copies, checked by AI in a teacher's red pen.
 Upload a whole class's scanned answer sheets at once. Evalezy reads every student's name, marks each answer against one marking scheme, and hands back the student's own copy with ticks, crosses, notes and the total circled. You review and release.
 Book a demo See a real checked copy
-Or try an instant demo: just your name, email and phone ▶ Watch the 2-minute video tutorial Free trial50 pages
+Or try an instant demo: just your name, email and phone ▶ Watch the 2-minute video tutorial Free trial60 pages
 One upload200 copies
 Failed checksFree
 
@@ -183,8 +183,8 @@ One file per student · up to 200 files · 60 MB each
 - IX-B_scan_014.pdf 7 pages
 - IX-B_scan_015.pdf 8 pages
 - IMG_2041.pdf 6 pages
-3 copies · 21 pages · ₹21
-1 credit per page · names are read for free
+3 copies · 21 pages
+21 pages from your plan · names are read for free
 
 Email me when the check is doneCancel Check 3 copies
 
@@ -306,7 +306,7 @@ Teacher reviews every mark before students see it | Yes: AI marks are drafts | R
 Student gets their own copy back, checked | Yes, in red pen, total circled | Not described: scorecards and feedback | Depends on the teacher's time |
 Copies matched to students by name and roll number | Yes, never guessed | Not described | By hand |
 Same marking scheme for every copy | Yes, one per question | Yes, standard rubrics | Drifts with fatigue |
-Published price | Yes, yearly plans with credits; failed copies free | No, book a demo | Teacher hours |
+Published price | Yes: yearly plans of pages, or ₹1 a page; failed copies free | No, book a demo | Teacher hours |
 Public grading API | Yes, docs.evalezy.com | Not documented | — |
 Hindi and regional-language answers | Not yet: English only | Yes: English, Hindi, Sanskrit | Yes |
 Question papers, OMR, LMS and analytics in one suite | No: Evalezy focuses on checking (part of Vacademy) | Yes | — |
@@ -316,7 +316,7 @@ Evalezy vs Acadine, in full Best AI copy checking software 2026 All comparisons
 Evalezy app · Now on iPhone
 
 ## No scanner? Check the whole class from your phone.
-Photograph each student's copy, tap Next student, and send the class for checking. Every copy is matched to its student and comes back checked in red pen, ready to share as one zip. Same login, same credits.
+Photograph each student's copy, tap Next student, and send the class for checking. Every copy is matched to its student and comes back checked in red pen, ready to share as one zip. Same login, same plan and pages.
 
 - 1 Create the test Add the question paper, PDF or photos
 - 2 Scan each copy Camera, or pick PDFs
@@ -349,34 +349,34 @@ curl https://api.evalezy.com/v1/exams/$EXAM_ID/submissions \
 
 Pricing
 
-## Plans from ₹5,000 a year, extra pages ₹1 .
-Starter: ₹5,000 a year with 100 AI credits for 1 user. Team: ₹20,000 a year with 2,000 AI credits for up to 15 users. 1 credit checks 1 page; extra credits ₹1 each. Try it free for 3 days with 50 free AI credits, no card needed. API: ₹1 a page, no plan needed.
+## Plans from ₹25,000 a year, or pay as you go at ₹1 a page.
+Each plan is a pool of pages for the year, for any number of teachers, with AI reports included. Starter: ₹25,000 for 35,000 pages (₹0.71 a page). Basic: ₹60,000 for 1,00,000 pages (₹0.60 a page). Growth: ₹1,20,000 for 2,20,000 pages (₹0.55 a page). Pro: ₹2,00,000 for 4,00,000 pages (₹0.50 a page). Scale: ₹5,00,000 for 11,00,000 pages (₹0.45 a page). You are charged for the pages actually checked, and blank pages are not counted. Try it free for 7 days with 60 free pages, no card needed. Prices exclude 18% GST.
 
 - Question paper import, marking schemes, name matching and teacher review included
 - Failed, stopped and unreadable copies are not charged
-- A 7-page copy uses 7 credits
-- Volume plans for exam bodies and platforms
+- A 7-page copy uses 7 pages; blank pages are not counted
+- Enterprise for 25,00,000+ pages a year, from ₹0.40 a page: talk to us
 Full pricing
 
 ### Evalezy OnSite
-New · Printer included
-Scanning and printing at your school
-₹40,000 + GST
-5,000 AI credits included
-On-site support: +₹10,000
+Add-on · Printer included
+Scanning and printing at your school, with any plan
+₹49,000 once + GST
+Included with Scale and Enterprise
+Our team at your school: ₹15,000 a day
 
-- An all-in-one printer (scan + print) for your school
-- 5,000 pages checked (1 credit = 1 page)
+- An all-in-one printer (scan + print) for your school, with setup
 - Scan the copies in, print the checked copies out
+- Uses your plan's pages: nothing extra per page
 - Online support included
-- Extra credits ₹1 each
+- 5 visit days for ₹60,000
 Book an OnSite demo How OnSite works
 
 ## Questions teachers ask us
 More in the full FAQ .
 
 How is Evalezy different from other AI copy checking tools? +
-In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes a per-page price (₹1) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
+In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
 
 How accurate is it? +
 We do not publish an accuracy percentage, because it depends on handwriting, scan quality, subject and how good the marking scheme is. What we do instead: every mark comes with the student's answer as read and the reason for the mark, low-confidence questions are flagged for review, unreadable copies are never guessed, and nothing reaches students until a teacher releases it. Try it on your own copies in a demo.
@@ -397,7 +397,7 @@ How long does it take? +
 Usually 1 to 8 minutes per copy, with several copies checked in parallel. The first results appear in about 10 minutes; 100 copies take roughly 2 to 3 hours. You get a bell alert and an email when a batch is done.
 
 What is not charged? +
-Failed checks, stopped checks and unreadable copies are free. Reading names and matching copies to students is free.
+Failed checks, stopped checks and unreadable copies are free. Blank pages are not counted. Reading names and matching copies to students is free.
 
 Is there an API? +
 Yes. With the Evaluation API your own system creates an exam with its questions and rubrics, uploads each answer sheet as a PDF (or sends typed answers), and reads back question-wise marks, reasons, feedback and the checked copy. You poll for results (there are no webhooks yet), and marks stay drafts until you finalize them. We switch it on per institute: write to hello@evalezy.com or request access on the demo page. Full docs at docs.evalezy.com.
@@ -495,12 +495,12 @@ Same standard for every copy | Drifts with fatigue and between teachers | One ma
 Feedback on the copy | Depends on the teacher's time | A tick, cross or note on every answer |
 Who decides the final mark | The teacher | The teacher. AI marks wait for release |
 Diagrams and drawings | Fully judged | Judged by labels and written explanation only |
-Cost | Teacher time, or a fee per copy to outside checkers | 1 credit per page; plans include credits |
+Cost | Teacher time, or a fee per copy to outside checkers | By the page checked: a yearly plan of pages, or pay as you go |
 
 More in Evalezy vs checking by hand and how to check 200 answer sheets faster .
 
 ## What it costs
-Plans from ₹5,000 a year with AI credits included; 1 credit checks 1 page and extra credits are ₹1 each. No setup fee, and a free 3-day trial with 50 AI credits, no card. A class of 40 copies of 8 pages each uses 320 credits. Failed, stopped and unreadable copies are free, and reading names is free.
+Yearly plans start at ₹25,000 a year for 35,000 pages, for any number of teachers, or pay as you go at ₹1 a page. Prices exclude GST. No setup fee, and a free 7-day trial with 60 pages, no card. You are charged for the pages actually checked: a class of 40 copies of 8 pages each uses 320 pages. Blank pages are not counted. Failed, stopped and unreadable copies are free, and reading names is free.
 Full pricing
 
 ## Choosing copy checking software?
@@ -619,7 +619,7 @@ Teacher review in detail
 Assessment
 How to Correct an AI-Checked Answer Copy Before Students See It
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 AI checking
 How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
 
@@ -757,8 +757,8 @@ One file per student · up to 200 files · 60 MB each
 - IX-B_scan_014.pdf 7 pages
 - IX-B_scan_015.pdf 8 pages
 - IMG_2041.pdf 6 pages
-3 copies · 21 pages · ₹21
-1 credit per page · names are read for free
+3 copies · 21 pages
+21 pages from your plan · names are read for free
 
 Email me when the check is doneCancel Check 3 copies
 
@@ -1222,7 +1222,7 @@ Are blank answers charged? +
 No. A blank answer gets zero immediately, without an AI call, and an attempt where every answer is blank is not billed.
 
 How are typed answers priced? +
-Typed answers have no pages, so they are priced per answer graded rather than per page. On the Evaluation API it is 1 credit per non-blank long answer, with objective answers free. For the dashboard, ask us for the current rate.
+A typed long answer counts as 1 page, taken from the same pages as your handwritten copies. On the Evaluation API a typed answer counts as 1 page (1 credit) for each non-blank long answer, with objective answers free.
 
 Can students copy-paste an answer? +
 Copy, cut and paste are blocked in the long-answer box, which also shows a live word count.
@@ -1249,7 +1249,7 @@ URL: https://evalezy.com/app/
 Evalezy app · Now on iPhone
 
 # Check a whole class’s copies from your phone.
-No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same credits as the dashboard. On the App Store for iPhone; Android coming soon.
+No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same pages as the dashboard. On the App Store for iPhone; Android coming soon.
 Book a demo Download on the App Store
 
 How it works
@@ -1272,7 +1272,7 @@ Point the camera at each page and tap the shutter; tap Next student before the n
 ### Every copy comes back checked.
 Evalezy reads the name and roll number, matches the copy to the student and checks every answer. The student’s own copy comes back in red pen with the total circled. Download them all as one zip.
 
-Download on the App Store Start 3-day free trial
+Download on the App Store Start 7-day free trial
 iPhone now. Android is in testing and coming soon.
 
 Use cases
@@ -1311,7 +1311,7 @@ AI checks the copies | Yes, every answer against one scheme per question | AI ev
 Copy matched to the student | Name and roll number read from page one | Not described | No, you rename files |
 What comes back | The student’s own copy checked in red pen, as a zip | Notifications for grades, tests and announcements | The PDF you scanned |
 Teacher review before students see marks | Yes, in the Evalezy dashboard | Results publish automatically (teacher guide) | Not applicable |
-Price | 1 credit per page, from your plan’s credits; failed copies free | Not published | Free or a subscription; checking is still by hand |
+Price | By the page checked, from your plan’s pages; failed copies free | Not published | Free or a subscription; checking is still by hand |
 
 Acadine’s column is read from acadine.ai and docs.acadine.ai on 29 October 2026. Full, sourced comparison: Evalezy vs Acadine .
 
@@ -1320,10 +1320,10 @@ Where can I download it? +
 On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon. On any phone or computer you can also use the same app in the browser at evalezy.vacademy.io.
 
 Can I try it free? +
-Yes. Start a 3-day free trial from the app or the website: 1 teacher, 50 free AI credits (1 credit = 1 page), no card. Sign up with Google on the web, or with your email and a one-time code.
+Yes. Start a 7-day free trial from the app or the website: 1 teacher, 60 free pages, no card. Sign up with Google on the web, or with your email and a one-time code.
 
 Does it cost extra? +
-No. The app uses your institute’s Evalezy plan and credits, the same as the dashboard: 1 credit per page checked. Failed, stopped and unreadable copies are free.
+No. The app uses your institute’s Evalezy plan and pages, the same as the dashboard: you are charged for the pages actually checked, and blank pages are not counted. Failed, stopped and unreadable copies are free.
 
 Can I create the test in the app? +
 Yes. Tap New, give the test a name and total marks, and add the question paper as a PDF or photos. Evalezy reads it into questions; you check them and switch on AI checking. Reviewing, editing and releasing marks happen in the Evalezy dashboard.
@@ -1344,7 +1344,7 @@ The Evalezy app is for teachers and exam cells. Students receive their checked c
 AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
 
@@ -1361,10 +1361,10 @@ URL: https://evalezy.com/onsite/
 
 - Home
 - / Evalezy OnSite
-New · Evalezy OnSite
+Add-on · Evalezy OnSite
 
 # Scan in. Checked copies out.
-Evalezy OnSite comes with an all-in-one printer for your school and 5,000 AI credits. Teachers scan the answer sheets on it, Evalezy checks every copy, and the red-pen checked copies print on the same machine. ₹40,000 + GST with online support, or ₹10,000 more and our team does it at your school.
+Evalezy OnSite adds an all-in-one printer to your Evalezy plan. Teachers scan the answer sheets on it, Evalezy checks every copy, and the red-pen checked copies print on the same machine. The kit is ₹49,000 once, plus GST, with any plan. Want us to do it? Our team comes to your school for ₹15,000 a day.
 Book an OnSite demo See a real checked copy
 
 An all-in-one printer with an answer copy in its feeder and a page coming out
@@ -1411,26 +1411,25 @@ The checking runs on Evalezy online, as on every plan, so you need an internet c
 
 What you get
 
-## A printer and 5,000 pages of checking.
+## A printer for your school, added to your plan.
 
 - An all-in-one printer that scans and prints, for your school
-- 5,000 AI credits: 1 credit checks 1 page
+- Setup and online support from our team
+- Copies scanned on it use your plan's pages: nothing extra per page
 - Question paper import, AI marking schemes and name matching
 - Teacher review and release, and result emails with the checked copy
-- Online support from our team
-- Extra credits ₹1 each when you need more
-- Failed, stopped and unreadable copies are not charged
-₹40,000 + 18% GST
-On-site support: +₹10,000, our team member at your school.
+- Included at no extra cost with Scale and Enterprise
+₹49,000 once + 18% GST
+Our team at your school: ₹15,000 a day, or 5 days for ₹60,000.
 
-### How far 5,000 credits go
-Example | Copies × pages | Credits a test | Tests covered |
+### What a school pays
+Plan | Pages a year | First year, with the kit | Each year after |
 
-One section, unit test | 40 × 4 | 160 | 31 |
-Four sections, half-yearly | 160 × 8 | 1,280 | 3 |
-Coaching weekly test | 300 × 6 | 1,800 | 2 |
+Starter | 35,000 | ₹74,000 | ₹25,000 |
+Basic | 1,00,000 | ₹1,09,000 | ₹60,000 |
+Growth | 2,20,000 | ₹1,69,000 | ₹1,20,000 |
 
-Examples, not customer figures. A 7-page copy uses 7 credits.
+Before GST. The kit is paid once; the plan renews each year. On Starter a page costs ₹0.71.
 
 Support
 
@@ -1438,15 +1437,16 @@ Support
 Included
 
 ### Online support
-₹40,000 + GST
+₹49,000 once + GST
 Your teachers scan, check and print. Our team helps online when they get stuck: setting up a test, scanning, checking or printing.
 
-+₹10,000
+Per visit
 
-### On-site support
-₹50,000 + GST
+### Our team at your school
+₹15,000 a day + GST
+5 days for ₹60,000
 A member of our team comes to your school and does the work: scanning the copies, running the check and printing the checked copies. Your teachers review and release the marks.
-Ask about on-site support
+Ask about a visit
 
 Why a printer
 
@@ -1457,41 +1457,43 @@ Copies are scanned and the checked copies printed on one machine in the staff ro
 Paper back in students' hands
 Hand back the checked copy on paper, the way a teacher-checked copy comes back. Students also get it by email when you release results.
 
-The same Evalezy, more credits
-The same checking, teacher review and red-pen copy as every plan, with 5,000 AI credits to start. Teachers can still scan with the Evalezy phone app.
+The same Evalezy, your plan's pages
+The same checking, teacher review and red-pen copy as every plan. Copies scanned on the printer use your plan's pages, like any other copy. Teachers can still scan with the Evalezy phone app.
 
-### OnSite next to the other plans
-| Starter | Team | Evalezy OnSite |
+### OnSite with each plan
+| Starter | Basic | Growth | Pro | Scale |
 
-Price (before GST) | ₹5,000 a year | ₹20,000 a year | ₹40,000 |
-AI credits included | 100 | 2,000 | 5,000 |
-All-in-one printer at your school | No | No | Included |
-Our team at your school | No | No | +₹10,000 |
-Extra credits | ₹1 each | ₹1 each | ₹1 each |
+Plan, a year (before GST) | ₹25,000 | ₹60,000 | ₹1,20,000 | ₹2,00,000 | ₹5,00,000 |
+Pages included | 35,000 | 1,00,000 | 2,20,000 | 4,00,000 | 11,00,000 |
+OnSite kit (printer and setup) | +₹49,000 once | +₹49,000 once | +₹49,000 once | +₹49,000 once | Included |
+Our team at your school | ₹15,000 a day | ₹15,000 a day | ₹15,000 a day | ₹15,000 a day | ₹15,000 a day |
 
 All plans: pricing .
 
 ## OnSite questions
 What is Evalezy OnSite? +
-A plan that comes with an all-in-one printer for your school and 5,000 AI credits. Teachers scan the answer sheets on the printer, Evalezy checks them, and the checked copies are printed on the same printer. It costs ₹40,000 plus 18% GST, with online support. For ₹10,000 more, a member of our team comes to your school to do it for you.
+An add-on to any Evalezy plan: an all-in-one printer for your school, set up for you. Teachers scan the answer sheets on the printer, Evalezy checks them, and the checked copies are printed on the same printer. The kit costs ₹49,000 once, plus 18% GST, with online support. It is included with Scale and Enterprise.
+
+Do we need a plan as well? +
+Yes. OnSite is the printer and its setup; the checking uses the pages of your Evalezy plan. Plans start at ₹25,000 a year for 35,000 pages, about 2,900 copies.
 
 Does the checking happen on the printer, without internet? +
 No. The printer scans and prints at your school; the checking runs on Evalezy online, the same as on every plan, so you need an internet connection. Evalezy is not installed on your own servers.
 
-How many copies do the credits cover? +
-1 credit checks 1 page, so 5,000 credits check 5,000 pages. A half-yearly for four sections (160 copies of 8 pages) uses 1,280 credits. When the credits run out, extra credits are ₹1 each. Failed, stopped and unreadable copies are not charged.
+Do copies scanned on the printer cost more? +
+No. A copy scanned on the printer uses the same pages from your plan as a copy scanned with the phone app: one page for each page checked. Blank pages are not counted, and failed, stopped and unreadable copies are not charged.
 
 How do the scanned copies get into Evalezy? +
 Scan each student's copy as its own PDF and upload the PDFs in Evalezy, up to 200 at a time and up to 60 MB each. Evalezy reads the name and roll number on page one and matches each copy to your class list; a copy it cannot match waits for you to pick the student.
 
 Can teachers still use the phone app and the dashboard? +
-Yes. It is the same Evalezy account: scan on the printer or with the phone app, and review and release results in the dashboard. Every copy uses the same credits.
+Yes. It is the same Evalezy account: scan on the printer or with the phone app, and review and release results in the dashboard. Every copy uses the same pages.
 
 Do marks reach students without a teacher? +
 No. AI marks are a draft. A teacher reviews them, changes any mark and presses Release. A mark a teacher edits is never overwritten by a later AI run.
 
 Can someone from your team do it for us? +
-Yes. For ₹10,000 more (plus GST), a member of our team comes to your school and does the work: scanning the copies, running the check and printing the checked copies. Without it, Evalezy OnSite comes with online support. We agree the days with you on the demo call.
+Yes. A member of our team comes to your school for the day and does the work: scanning the copies, running the check and printing the checked copies. A visit is ₹15,000 a day plus GST, or 5 days for ₹60,000. We agree the days with you on the demo call.
 
 Which printer do we get, and how does it reach us? +
 We confirm the printer and its delivery to your school on the demo call. Book one below or WhatsApp us.
@@ -1728,7 +1730,7 @@ What can I upload? +
 PDFs only, one per answer sheet, up to 50 MB each. Copies up to 40 pages are graded normally; 41 to 80 pages are graded and flagged for review; longer ones are refused before any charge. Phone photos must be combined into a PDF first.
 
 How is it priced? +
-1 credit per page of a handwritten PDF, blank pages included, and 1 credit per non-blank typed long answer. Objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged; re-evaluating is charged again.
+The API counts in credits: 1 credit is 1 page, and a credit costs ₹1 in India (excluding GST) or $0.01 elsewhere. It is 1 credit per page of a handwritten PDF, blank pages included, and a typed answer counts as 1 page (1 credit) for each non-blank long answer. Objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged; re-evaluating is charged again.
 
 Do teachers have to use my app to review? +
 No. Exams you create through the API also appear in the institute's Vacademy dashboard, tagged Source: API, where teachers can review and change marks. Their changes show up in your API results.
@@ -1748,158 +1750,280 @@ Book a demo See a real checked copy
 
 ---
 
-# Pricing: From ₹5,000 a Year, AI Credits Included | Evalezy
+# Pricing: Plans From ₹25,000 a Year, or ₹1 a Page | Evalezy
 URL: https://evalezy.com/pricing/
 
 - Home
 - / Pricing
 Pricing
 
-# Plans with AI credits included. Extra pages ₹1 each.
-From ₹5,000 a year. Every plan includes AI credits (1 credit checks 1 page); after that, extra credits are ₹1 each. Try it free for 3 days with 50 free AI credits, no card needed. Prices exclude 18% GST. No setup fee.
+# Yearly plans from ₹0.45 a page. Or pay as you go at ₹1.
+Plans start at ₹25,000 a year for 35,000 pages, about 2,900 copies. Every plan has any number of teachers and AI reports included. No plan? Pay ₹1 a page, with no yearly fee. Try it free for 7 days with 60 pages, no card needed. Prices exclude 18% GST.
 Book a demo
 
 The 7-page sample copyThe sample copy on this site
-7 pages = 7 credits
+7 pages checked = 7 pages used
 7
 38 questions marked, every page annotated.
 
-## Free Trial
-No card needed
-Try Evalezy before you pay
-₹0 for 3 days
-50 AI credits to try
-
-- 50 AI credits (1 credit = 1 page)
-- For one teacher
-- Checked copies, reports and result emails
-- Credits are for the 3 days of the trial
-Start free trial Your work stays if you buy a plan later.
-Or open an instant demo: just name, email and phone
-
 ## Starter
+About 2,900 copies a year
+₹25,000 / year + GST
+35,000 pages · ₹0.71 a page
 
-1 user
-₹5,000 / year
-100 AI credits included
-
-- 100 pages checked, valid for a year
-- Extra credits ₹1 each (1 credit = 1 page)
-- For one teacher
-- Checked copies, reports and result emails
+- 35,000 pages checked, valid for a year
+- Any number of teachers
+- AI reports for every student and class
+- Add pages at ₹0.82 each when you need more
 Buy Starter Create your account, then pay securely.
 
-## Team
-Most popular
-Up to 15 users
-₹20,000 / year
-2,000 AI credits included
+## Basic
+About 8,300 copies a year
+₹60,000 / year + GST
+1,00,000 pages · ₹0.60 a page
 
-- 2,000 pages checked, valid for a year
-- Extra credits ₹1 each (1 credit = 1 page)
-- Shared by up to 15 teachers
-- Everything in Starter
-Buy Team Create your account, then pay securely.
+- 1,00,000 pages checked, valid for a year
+- Any number of teachers
+- AI reports for every student and class
+- Add pages at ₹0.69 each when you need more
+Buy Basic Create your account, then pay securely.
+
+## Growth
+About 18,300 copies a year
+₹1,20,000 / year + GST
+2,20,000 pages · ₹0.55 a page
+
+- 2,20,000 pages checked, valid for a year
+- Any number of teachers
+- AI reports for every student and class
+- Add pages at ₹0.63 each when you need more
+Buy Growth Create your account, then pay securely.
+
+## Pro
+About 33,300 copies a year
+₹2,00,000 / year + GST
+4,00,000 pages · ₹0.50 a page
+
+- 4,00,000 pages checked, valid for a year
+- Any number of teachers
+- AI reports for every student and class
+- Add pages at ₹0.57 each when you need more
+Buy Pro Create your account, then pay securely.
+
+## Scale
+About 91,600 copies a year
+₹5,00,000 / year + GST
+11,00,000 pages · ₹0.45 a page
+
+- 11,00,000 pages checked, valid for a year
+- Any number of teachers
+- AI reports for every student and class
+- Add pages at ₹0.52 each when you need more
+- Evalezy OnSite kit included
+Buy Scale Create your account, then pay securely.
+
+## Enterprise
+Universities, exam bodies, large groups
+From ₹0.40 / page
+25,00,000 pages a year or more
+
+- A price and terms agreed with you
+- Invoice billing
+- Evalezy OnSite kit included
+- Everything in the plans
+Talk to us
+
+## Free trial
+No card needed
+₹0 for 7 days
+60 free pages, about 5 copies
+
+- For one teacher
+- Checked copies, reports and result emails
+- Your work stays when you buy a plan
+Start free trial Or open an instant demo: just name, email and phone
+
+## Pay as you go
+₹1 / page + GST
+No yearly fee
+
+- Buy 500 pages or more, whenever you need them
+- Pages you buy do not expire
+- Checked copies, reports and result emails
+Create an account Start on the free trial, then add pages in the app.
 
 - 1 Choose plan →
 - 2 Create account →
 - 3 Pay
 
-## Evalezy OnSite
-New · Printer included
-Scanning and printing at your school
-₹40,000 + GST
-5,000 AI credits included
-On-site support: +₹10,000
+## The plans side by side
+Every plan does the same things. They differ only in how many pages you get, and the more pages, the less each one costs.
+Plan | Price a year | Pages | A page | Copies of 12 pages | School students | College or coaching students |
 
-- An all-in-one printer (scan + print) for your school
-- 5,000 pages checked (1 credit = 1 page)
-- Scan the copies in, print the checked copies out
-- Online support included
-- Extra credits ₹1 each
-Book an OnSite demo How OnSite works
+Starter | ₹25,000 | 35,000 | ₹0.71 | 2,900 | ~140 | ~110 |
+Basic | ₹60,000 | 1,00,000 | ₹0.60 | 8,300 | ~400 | ~310 |
+Growth | ₹1,20,000 | 2,20,000 | ₹0.55 | 18,300 | ~880 | ~690 |
+Pro | ₹2,00,000 | 4,00,000 | ₹0.50 | 33,300 | ~1,600 | ~1,250 |
+Scale | ₹5,00,000 | 11,00,000 | ₹0.45 | 91,600 | ~4,400 | ~3,400 |
+Enterprise | ₹10,00,000+ | 25,00,000+ | from ₹0.40 | 2,08,300+ | 10,000+ | 7,800+ |
+Pay as you go | No yearly fee | From 500 | ₹1 | Buy pages when you need them |
 
-More than 15 teachers or 1,00,000+ pages a month? Enterprise: custom price. Talk to us
+Student figures are a guide for one year: a school student writes about 250 pages (25 copies of 10 pages), a college student about 320 (16 copies of 20 pages), a coaching student about 320 (40 tests of 8 pages). Prices exclude 18% GST.
 
 ## Work out your cost
-Example | Copies | Pages each | Credits used |
+Students × copies × pages gives the pages you need in a year. We then show the cheapest way to buy them.
+What will I pay in a year?
+Pick the closest match, then put in your own numbers.
 
-One section, unit test | 40 | 4 | 160 |
-Four sections, half-yearly | 160 | 8 | 1,280 |
-Coaching weekly test | 300 | 6 | 1,800 |
-UPSC daily answer (a month) | 13,000 | 4 | 52,000 |
+School College Coaching
+about 25 copies of 10 pages a student, a year
+Students Copies a student, a year Pages a copy pages
+That is 1,00,000 pages a year, about 8,300 copies of 12 pages.
 
-1 credit checks 1 page. Credits come with your plan; extra credits are ₹1 each. Prices exclude 18% GST.
+Cheapest for you: Basic
+Basic plan: 1,00,000 pages for the year ₹60,000
+Pages left over at the end of the year 0
+Total for the year
+₹60,000
+₹70,800 with GST · ₹0.60 a page
+₹40,000 less than pay as you go (₹1,00,000)
 
-API
-₹1 / page
-No plan needed · $0.01 outside India · 1 credit a page
-For edtech platforms, ERPs and exam systems grading handwritten copies or typed long answers.
+Buy Basic Or try it free for 7 days first
 
-- Exams, rubrics, candidates, PDF uploads and results
-- Typed tests: 1 credit per non-blank long answer; objective answers free
-- Question-wise marks, reasons, feedback and the checked copy PDF
-- Failed and cancelled copies: not charged
-Request API access API pricing details
-Charged per page
-Each page checked | 1 credit |
-Extra credits, after your plan's | ₹1 each |
-Failed or unreadable copies | free |
-Checking a copy again | 1 credit a page |
+## How billing works
+You pay for pages checkedA plan is a pool of pages. Each page of a copy that Evalezy checks takes one page from it. Nothing else is counted.
+Blank pages are not countedA page with no writing on it, such as an empty back or an unused sheet, is not charged.
+A copy is 12 pages, only as a guideWe show plans in copies of 12 pages (front and back counted) so you can picture them. A 6-page copy uses 6 pages; a 20-page copy uses 20.
+Pages last 12 monthsA plan's pages are valid for a year from the day you pay. When you renew, up to 20% of the pages you did not use carry over.
+Need more pages mid-year?Add any number, from 500, at your plan's own per-page price plus 15%. Pages you add do not expire.
+Upgrade any timeMove to a bigger plan during the year and pay only the difference.
+GST and invoicesPrices exclude 18% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice by email.
+
+## Add-ons
+Included
+
+### AI reports
+₹0
+A report for every student and one for the class, written from the checked copies: where marks were lost and what to work on. Included in every yearly plan.
+
+When you run short
+
+### More pages
+Plan price + 15%
+On Starter that is ₹0.82 a page. Buy 500 pages or more from the app; they do not expire.
+
+At your school
+
+### Evalezy OnSite
+₹49,000 once
+A printer that scans the copies in and prints the checked copies out, with setup. Want us to do it? A visit is ₹15,000 a day.
+How OnSite works
+
+## Evalezy OnSite
+Add-on · Printer included
+Scanning and printing at your school, with any plan
+₹49,000 once + GST
+Included with Scale and Enterprise
+Our team at your school: ₹15,000 a day
+
+- An all-in-one printer (scan + print) for your school, with setup
+- Scan the copies in, print the checked copies out
+- Uses your plan's pages: nothing extra per page
+- Online support included
+- 5 visit days for ₹60,000
+Book an OnSite demo How OnSite works
 
 ## Included in every plan
 
-- Question paper import
-- AI-drafted marking schemes, editable
+- Any number of teachers
+- AI reports for every student and for the class
+- Question paper import and AI-drafted marking schemes
 - Reading names and matching copies to students
 - The red-pen checked copy PDF
 - Teacher review, edits and release
 - Result emails to students with the checked copy
+- The phone app for scanning copies
 
 ## Never charged
 
+- Blank pages
 - Failed checks
 - Stopped or cancelled checks
-- Copies too blurred or blank to read
+- Copies too blurred to read
 - Reading names in bulk uploads
 - Teacher edits
-A re-check is a fresh check and is billed again. Edits a teacher makes are free and are kept.
+A re-check is a fresh check and uses pages again. Edits a teacher makes are free and are kept.
 All questions
+
+API
+₹1 / page
+No plan needed · $0.01 outside India · 1 credit a page
+For edtech platforms, ERPs and exam systems grading handwritten copies or typed long answers from their own software. For large volumes, ask us about a contract price.
+
+- Exams, rubrics, candidates, PDF uploads and results
+- A fixed-price quote before grading: every page of the PDF, blank pages included
+- Typed tests: a non-blank long answer counts as 1 page; objective answers free
+- Failed and cancelled copies: not charged
+Request API access API pricing details
 
 ## Pricing questions
 How much does it cost? +
-Starter is ₹5,000 a year for 1 user, with 100 AI credits; Team is ₹20,000 a year for up to 15 users, with 2,000 AI credits. 1 credit checks 1 page, so a 7-page copy uses 7 credits. When the credits run out, extra credits are ₹1 each. There is no setup fee. Prices exclude 18% GST. The API has no plan fee: ₹1 a page.
+Plans are yearly. Each one is a pool of pages, valid for 12 months, that any number of teachers can use: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ₹1 a page. There is no setup fee. Prices exclude 18% GST.
+
+Can we pay as we go, without a yearly plan? +
+Yes. Pay as you go is ₹1 a page with no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way do not expire. Prices exclude 18% GST.
+
+What is a copy, and how are pages counted? +
+You are charged for the pages actually checked, so a 7-page copy uses 7 pages. To picture what a plan covers we show a copy as 12 pages, front and back counted: 35,000 pages is about 2,900 copies, 1,00,000 pages is about 8,300 copies, 2,20,000 pages is about 18,300 copies, 4,00,000 pages is about 33,300 copies, 11,00,000 pages is about 91,600 copies. Your own copies may be shorter or longer. A long answer typed in an online test counts as 1 page.
+
+Are blank pages charged? +
+No. In the dashboard and the app, blank pages are not counted. The Evaluation API is different: it charges the pages it quotes when the PDF is uploaded, blank pages included.
+
+How long are a plan's pages valid? +
+For 12 months. When you renew the plan, up to 20% of the pages you did not use carry over. Pages bought as pay as you go do not expire.
+
+What if we need more pages than our plan has? +
+Add pages at your plan's own price per page plus 15%. Or move up to a bigger plan and pay only the difference.
+
+Can we upgrade in the middle of the year? +
+Yes. When you upgrade in the middle of the year you pay only the difference.
 
 Is there a free trial? +
-Yes. 3 days, with no card needed, for 1 teacher and 50 free AI credits (1 credit checks 1 handwritten page). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.
+Yes. 7 days, with no card needed, for 1 teacher and 60 free pages (about 5 copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.
 
 What happens when the trial ends? +
-Checking stops when the 3 days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan from the Credits page at any time to carry on.
+Checking stops when the 7 days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan or pages in the app at any time to carry on.
 
 Does my trial work carry over when I buy a plan? +
-Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's credits are added as soon as the payment goes through.
-
-How are extra credits billed? +
-Your plan's credits cover the whole year. If they run out, buy extra credits from the Credits page at ₹1 each (plus 18% GST), paid in advance. Nothing is charged automatically, and 1 credit still checks 1 page.
+Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's pages are added as soon as the payment goes through.
 
 What is not charged? +
-Failed checks, stopped checks and unreadable copies are free. Reading names and matching copies to students is free.
+Failed checks, stopped checks and unreadable copies are free. Blank pages are not counted. Reading names and matching copies to students is free.
 
 Is a re-check charged? +
 Yes. Re-checking a copy runs a fresh check and replaces the marks, so it is billed again. Teacher edits are free and are kept.
 
+Are AI reports charged separately? +
+No. AI reports for each student and for the class are included in every plan.
+
+How many teachers can use a plan? +
+Any number. A plan is a pool of pages, and no plan limits the number of teachers. The free trial is for 1 teacher.
+
 Is the API priced differently? +
-Not for handwritten copies: the API charges 1 credit per page of the PDF, blank pages included, the same ₹1 or $0.01 a page as the dashboard. Typed tests on the API are priced per answer: 1 credit per non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
+The API counts in credits: 1 credit is 1 page, and a credit costs ₹1 in India (excluding GST) or $0.01 elsewhere. A handwritten PDF is charged 1 credit per page, blank pages included, because the API charges the pages it quotes at upload. A typed answer counts as 1 page (1 credit) for each non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
 
-Do you offer volume pricing? +
-For large volumes (exam bodies, platforms) talk to us about capacity and pricing before your exam window.
+How do we pay, and do we get a GST invoice? +
+Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. Prices on this site exclude 18% GST.
 
-Is there a plan with a printer? +
-Yes: Evalezy OnSite, ₹40,000 plus GST. It comes with an all-in-one printer for your school and 5,000 AI credits. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. Online support is included; for ₹10,000 more, a member of our team comes to your school and does it for you. Book a demo at evalezy.com/onsite.
+Is there an Enterprise plan? +
+Yes, for 25,00,000 pages a year or more: from ₹10,00,000 a year, from ₹0.40 a page. The price is agreed with us, not bought online, so talk to us before your exam window.
+
+Can we get a printer for our school, or have your team do the checking on site? +
+Yes. Evalezy OnSite is an add-on to any plan. The OnSite kit is an all-in-one printer that scans and prints, with setup, for ₹49,000 plus GST, paid once on top of your plan. It is included at no extra cost with Scale and Enterprise. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. For a visit, a member of our team comes to your school for a day and does the scanning, checking and printing: ₹15,000 a day, or 5 days for ₹60,000, plus GST. OnSite is sold through a demo call, not online: book one at evalezy.com/onsite.
 
 ## From the blog
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 AI checking
 Best AI Grading Software for Teachers: Features, Benefits, and How to Choose
 
@@ -2274,7 +2398,7 @@ Step 1
 - Enter your work email and tap Email me a code.
 - Type the 6-digit code from your inbox and tap Verify email.
 - Add your name, phone and a password, then your institute, its type, how many teachers, city and state.
-- Tap Start trial. You land in the app with free AI credits (1 credit checks 1 page).
+- Tap Start trial. You land in the app with free pages to check.
 
 Step 2
 
@@ -2284,7 +2408,7 @@ Step 2
 - On the home screen, tap New.
 - Type the test name and the paper's total marks.
 - Take photos of the paper, or tap Upload PDF or photos (page 1 first).
-- Check the page order and tap Use this page. The credits for reading the paper are shown first.
+- Check the page order and tap Use this page. On a plan, reading the paper is included. On the free trial or pay as you go it uses a few pages, shown first.
 - Tap Create & read the paper. The questions are ready in a few minutes.
 
 Step 3
@@ -2305,7 +2429,7 @@ Step 4
 
 - Open your test and scroll to Add copies.
 - Tap Upload files. Each PDF is one copy; photos picked together make one copy.
-- Remove a copy with the bin icon. Pages and credits are shown before you start.
+- Remove a copy with the bin icon. The number of pages is shown before you start.
 - Open Checking settings and add the subject and class / board.
 - Tap Check copies.
 
@@ -2520,8 +2644,8 @@ Can ChatGPT or Gemini check handwritten answer sheets? A prompt for fairer marks
 14 Nov 2026 · 8 min read
 Guides
 
-## Try AI Copy Checking Free: What to Do in Your 3-Day Trial
-Try Evalezy free for 3 days, no card: 1 teacher, 50 AI credits. How to sign up, check one real test on day one and judge the results.
+## Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+Try Evalezy free for 7 days, no card: 1 teacher, 60 free pages. How to sign up, check one real test on day one and judge the results.
 9 Nov 2026 · 6 min read
 AI checking
 
@@ -2676,7 +2800,7 @@ Which languages does it support? +
 Evalezy is built and tested on English answer sheets. Students' names written in other scripts are read and transliterated for matching. For Hindi-medium or other-language answers, send us sample copies and we will tell you honestly how it does.
 
 How is Evalezy different from other AI copy checking tools? +
-In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes a per-page price (₹1) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
+In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
 
 Is Evalezy a plagiarism or AI-content checker? +
 No. In India a "copy" is a student's answer sheet, and copy checking means marking it. Evalezy marks students' answers and returns the checked copy; it does not check for plagiarism or AI-written text.
@@ -2730,34 +2854,58 @@ Yes. Stop it from the progress screen; it halts within seconds and a stopped che
 
 ## Pricing
 How much does it cost? +
-Starter is ₹5,000 a year for 1 user, with 100 AI credits; Team is ₹20,000 a year for up to 15 users, with 2,000 AI credits. 1 credit checks 1 page, so a 7-page copy uses 7 credits. When the credits run out, extra credits are ₹1 each. There is no setup fee. Prices exclude 18% GST. The API has no plan fee: ₹1 a page.
+Plans are yearly. Each one is a pool of pages, valid for 12 months, that any number of teachers can use: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ₹1 a page. There is no setup fee. Prices exclude 18% GST.
+
+Can we pay as we go, without a yearly plan? +
+Yes. Pay as you go is ₹1 a page with no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way do not expire. Prices exclude 18% GST.
+
+What is a copy, and how are pages counted? +
+You are charged for the pages actually checked, so a 7-page copy uses 7 pages. To picture what a plan covers we show a copy as 12 pages, front and back counted: 35,000 pages is about 2,900 copies, 1,00,000 pages is about 8,300 copies, 2,20,000 pages is about 18,300 copies, 4,00,000 pages is about 33,300 copies, 11,00,000 pages is about 91,600 copies. Your own copies may be shorter or longer. A long answer typed in an online test counts as 1 page.
+
+Are blank pages charged? +
+No. In the dashboard and the app, blank pages are not counted. The Evaluation API is different: it charges the pages it quotes when the PDF is uploaded, blank pages included.
+
+How long are a plan's pages valid? +
+For 12 months. When you renew the plan, up to 20% of the pages you did not use carry over. Pages bought as pay as you go do not expire.
+
+What if we need more pages than our plan has? +
+Add pages at your plan's own price per page plus 15%. Or move up to a bigger plan and pay only the difference.
+
+Can we upgrade in the middle of the year? +
+Yes. When you upgrade in the middle of the year you pay only the difference.
 
 Is there a free trial? +
-Yes. 3 days, with no card needed, for 1 teacher and 50 free AI credits (1 credit checks 1 handwritten page). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.
+Yes. 7 days, with no card needed, for 1 teacher and 60 free pages (about 5 copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.
 
 What happens when the trial ends? +
-Checking stops when the 3 days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan from the Credits page at any time to carry on.
+Checking stops when the 7 days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan or pages in the app at any time to carry on.
 
 Does my trial work carry over when I buy a plan? +
-Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's credits are added as soon as the payment goes through.
-
-How are extra credits billed? +
-Your plan's credits cover the whole year. If they run out, buy extra credits from the Credits page at ₹1 each (plus 18% GST), paid in advance. Nothing is charged automatically, and 1 credit still checks 1 page.
+Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's pages are added as soon as the payment goes through.
 
 What is not charged? +
-Failed checks, stopped checks and unreadable copies are free. Reading names and matching copies to students is free.
+Failed checks, stopped checks and unreadable copies are free. Blank pages are not counted. Reading names and matching copies to students is free.
 
 Is a re-check charged? +
 Yes. Re-checking a copy runs a fresh check and replaces the marks, so it is billed again. Teacher edits are free and are kept.
 
+Are AI reports charged separately? +
+No. AI reports for each student and for the class are included in every plan.
+
+How many teachers can use a plan? +
+Any number. A plan is a pool of pages, and no plan limits the number of teachers. The free trial is for 1 teacher.
+
 Is the API priced differently? +
-Not for handwritten copies: the API charges 1 credit per page of the PDF, blank pages included, the same ₹1 or $0.01 a page as the dashboard. Typed tests on the API are priced per answer: 1 credit per non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
+The API counts in credits: 1 credit is 1 page, and a credit costs ₹1 in India (excluding GST) or $0.01 elsewhere. A handwritten PDF is charged 1 credit per page, blank pages included, because the API charges the pages it quotes at upload. A typed answer counts as 1 page (1 credit) for each non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
 
-Do you offer volume pricing? +
-For large volumes (exam bodies, platforms) talk to us about capacity and pricing before your exam window.
+How do we pay, and do we get a GST invoice? +
+Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. Prices on this site exclude 18% GST.
 
-Is there a plan with a printer? +
-Yes: Evalezy OnSite, ₹40,000 plus GST. It comes with an all-in-one printer for your school and 5,000 AI credits. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. Online support is included; for ₹10,000 more, a member of our team comes to your school and does it for you. Book a demo at evalezy.com/onsite.
+Is there an Enterprise plan? +
+Yes, for 25,00,000 pages a year or more: from ₹10,00,000 a year, from ₹0.40 a page. The price is agreed with us, not bought online, so talk to us before your exam window.
+
+Can we get a printer for our school, or have your team do the checking on site? +
+Yes. Evalezy OnSite is an add-on to any plan. The OnSite kit is an all-in-one printer that scans and prints, with setup, for ₹49,000 plus GST, paid once on top of your plan. It is included at no extra cost with Scale and Enterprise. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. For a visit, a member of our team comes to your school for a day and does the scanning, checking and printing: ₹15,000 a day, or 5 days for ₹60,000, plus GST. OnSite is sold through a demo call, not online: book one at evalezy.com/onsite.
 
 ## API and data
 Is there an API? +
@@ -2854,8 +3002,8 @@ Most automated grading stops at a number. But students do not learn from a numbe
 ## Why the teacher stays in charge
 Marks matter to children and parents. An AI that publishes marks on its own is a liability. In Evalezy every mark is a draft, every deduction comes with a reason, unreadable copies are never guessed, and nothing reaches a student until a teacher releases it.
 
-## Why credits by the page
-Pricing should be something a school can work out on the back of an exam paper. Pages are what teachers count, so one credit checks one page, plans include the credits, and a check that fails costs nothing.
+## Why we charge by the page
+Pricing should be something a school can work out on the back of an exam paper. Pages are what teachers count, so a plan is a pool of pages for the year, you are charged for the pages actually checked, and a check that fails costs nothing.
 
 ## The name
 Evalezy is evaluation, made easy. The logo is the loop a teacher draws around the total at the top of a copy, with a tick inside.
@@ -3167,9 +3315,9 @@ Students see nothing until you press Release Result. Each student gets the check
 
 Worked example
 four sections of 40, an 8-page half-yearly copy
-160 copies × 8 pages × 1 credit
-1,280 credits
-Credits come with every plan · failed copies free
+160 copies × 8 pages
+1,280 pages
+Pages come from your plan, or pay as you go · failed copies free
 Work out your own
 
 Evalezy is also for
@@ -3186,7 +3334,7 @@ Can students see marks before the teacher checks them? +
 No. AI marks are a draft. Students see "Results pending" until a teacher presses Release Result, and that rule is enforced on the server, not just hidden in the app.
 
 What does it cost a school? +
-Each page checked uses 1 credit, and credits come with every yearly plan (see the pricing page). A section of 40 students writing an 8-page copy uses 320 credits for that paper. Failed and unreadable copies are free.
+You are charged for the pages actually checked, from a yearly plan of pages or pay as you go (see the pricing page). A section of 40 students writing an 8-page copy uses 320 pages for that paper. Blank pages are not counted, and failed and unreadable copies are free.
 
 ## From the blog
 Compare
@@ -3277,13 +3425,13 @@ Release results and each student gets their checked copy by email. Connect Whats
 - Test more often without hiring more checkers
 - One marking standard across batches, centres and faculty
 - Checked copies students and parents can read line by line
-- 1 credit a page, so a 6-page test uses 6 credits a student
+- Charged by the page, so a 6-page test uses 6 pages a student
 
 Worked example
 a 300-student weekly test, 6 pages a copy
-300 copies × 6 pages × 1 credit
-1,800 credits
-Credits come with every plan · failed copies free
+300 copies × 6 pages
+1,800 pages
+Pages come from your plan, or pay as you go · failed copies free
 Work out your own
 
 Evalezy is also for
@@ -3395,9 +3543,9 @@ Mentors skim the AI's marks and notes, adjust where they disagree and release. T
 
 Worked example
 500 aspirants writing a 4-page daily answer
-500 copies × 4 pages × 1 credit
-2,000 credits
-Credits come with every plan · failed copies free
+500 copies × 4 pages
+2,000 pages
+Pages come from your plan, or pay as you go · failed copies free
 Work out your own
 
 Evalezy is also for
@@ -3492,9 +3640,9 @@ Students receive their checked script as a PDF, with notes explaining each deduc
 
 Worked example
 a 240-student course, 10-page scripts
-240 copies × 10 pages × 1 credit
-2,400 credits
-Credits come with every plan · failed copies free
+240 copies × 10 pages
+2,400 pages
+Pages come from your plan, or pay as you go · failed copies free
 Work out your own
 
 Evalezy is also for
@@ -3587,13 +3735,13 @@ Results are released only when your team says so.
 - Identical criteria applied to every script
 - Per-question record: what was read, the marks, the reasons, who edited
 - Unreadable scripts routed back, not guessed
-- Per-page pricing that scales with volume
+- Per-page pricing that falls as volume grows
 
 Worked example
 10,000 candidates, 12-page scripts
-10,000 copies × 12 pages × 1 credit
-1,20,000 credits
-Credits come with every plan · failed copies free
+10,000 copies × 12 pages
+1,20,000 pages
+Pages come from your plan, or pay as you go · failed copies free
 Work out your own
 
 Evalezy is also for
@@ -3693,13 +3841,13 @@ Question-wise marks with reasons, feedback, confidence, needs_review and the che
 - The student's own copy checked in red pen, as a PDF to show learners
 - A needs_review flag on the answers a teacher should look at
 - Teacher review without building a screen: API exams appear in the Vacademy dashboard
-- ₹1 / $0.01 per handwritten page, quoted before grading; failed and cancelled copies are free
+- 1 credit per handwritten page (₹1 in India, $0.01 elsewhere), quoted before grading; failed and cancelled copies are free
 
 Worked example
 20,000 answer sheets a month, 5 pages each
-20,000 copies × 5 pages × 1 credit
-1,00,000 credits
-Credits come with every plan · failed copies free
+20,000 copies × 5 pages
+1,00,000 pages
+Pages come from your plan, or pay as you go · failed copies free
 Work out your own
 
 Evalezy is also for
@@ -3719,7 +3867,7 @@ What can I send? +
 Handwritten copies as PDFs only, one per candidate, up to 50 MB; phone photos must be combined into a PDF first, and the API does not yet split a bundled scan or match copies by name. Copies up to 40 pages are graded normally; 41 to 80 pages are graded and flagged for review. Typed tests send each answer as plain text. Questions go in as JSON, not as a question-paper PDF. English answers only for now.
 
 How is the API priced? +
-1 credit per page of a handwritten PDF, blank pages included, and 1 credit per non-blank typed long answer; objective answers are free. At the standard rate a handwritten page costs ₹1 in India (excluding GST) or $0.01 elsewhere, the same as in the dashboard. The price is fixed and quoted before grading. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
+1 credit per page of a handwritten PDF, blank pages included, and a typed answer counts as 1 page (1 credit) for each non-blank long answer; objective answers are free. 1 credit is 1 page and costs ₹1 in India (excluding GST) or $0.01 elsewhere. The price is fixed and quoted before grading. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
 
 ## From the blog
 For developers
@@ -3749,7 +3897,7 @@ Disclosure. Evalezy publishes this guide and sells AI answer-sheet checking, so 
 ## Quick picks
 If you need | Pick | Entry price | Of 14 |
 
-Checking a class's or an exam's handwritten answer sheets end to end | Evalezy | ₹5,000 / year | 12 |
+Checking a class's or an exam's handwritten answer sheets end to end | Evalezy | ₹25,000 / year | 12 |
 Universities that want AI inside blind on-screen marking, and Indian-language answers | Eklavvya | On request | 9 |
 Coaching institutes that want one suite: AI checking, question papers, tests, analytics and an app | Acadine | On request | 8 |
 University courses, especially STEM, where staff grade every question | Gradescope | On request | 9 |
@@ -3777,8 +3925,8 @@ In Indian schools a “copy” is a student's answer sheet or exam notebook, and
 AI copy checking · India
 
 ### 1. Evalezy: best for checking a class's or an exam's handwritten answer sheets end to end
-Upload up to 200 scanned or phone-photographed copies at once. Evalezy reads each student's name and roll number and matches the copy to the class list, marks every answer against one marking scheme per question in half marks with a written reason, and returns the student's own copy checked in a handwriting-style red pen with the total circled. A teacher reviews, edits and releases. It documents 12 of the 14 capabilities in our research, the most of any tool, publishes its prices (yearly plans with AI credits included, 1 credit per page; failed and unreadable copies free) and has a public Evaluation API with docs.
-Entry price₹5,000 / year
+Upload up to 200 scanned or phone-photographed copies at once. Evalezy reads each student's name and roll number and matches the copy to the class list, marks every answer against one marking scheme per question in half marks with a written reason, and returns the student's own copy checked in a handwriting-style red pen with the total circled. A teacher reviews, edits and releases. It documents 12 of the 14 capabilities in our research, the most of any tool, publishes its prices (yearly plans of pages, or ₹1 a page pay as you go; failed and unreadable copies free) and has a public Evaluation API with docs.
+Entry price₹25,000 / year
 Capabilities documented12 of 14
 Made forschools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API)
 Documents
@@ -4064,7 +4212,7 @@ Source [11] ZipGrade website
 ● documented · ◐ partly (add-on, beta, some question types or an integration) · ○ not offered · – not documented publicly.
 Tool | Reads handwriting | AI marks written answers | Maths working | Bulk scan upload | Identifies the student | Annotated copy back | Teacher review | Indian languages | Public API | Price |
 
-Evalezy | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | ● Yes | ₹5,000 / year |
+Evalezy | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | ● Yes | ₹25,000 / year |
 Eklavvya | ● Yes | ● Yes | ◐ Partly | ● Yes | ◐ Partly | – Not documented | ● Yes | ● Yes | ◐ Partly | On request |
 Acadine | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | ◐ Partly | ● Yes | – Not documented | On request |
 Gradescope | ◐ Partly | ◐ Partly | ◐ Partly | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | On request |
@@ -4090,13 +4238,13 @@ Extramarks, SuperKalam, PrepAiro, CollectorBabu, Likhit, TCS iON, MeritTrac, Exc
 
 ## Frequently asked questions
 What is the best AI copy checking software? +
-It depends on the job. For checking a class's or an exam's handwritten answer sheets in English, Evalezy documents the most of the job in our research (12 of 14 capabilities: reading handwriting, marking against a scheme with half marks and reasons, bulk upload, matching copies to students, a red-pen checked copy, teacher review, question paper import and a public API) with published prices (yearly plans with AI credits, 1 credit per page). For answers in Hindi or another Indian language, Eklavvya documents eight languages. For university courses graded by staff, Gradescope. For US essays, CoGrader. For human marking at board scale, an on-screen marking vendor such as Coempt Onmark. Evalezy publishes this guide; every score links to its source.
+It depends on the job. For checking a class's or an exam's handwritten answer sheets in English, Evalezy documents the most of the job in our research (12 of 14 capabilities: reading handwriting, marking against a scheme with half marks and reasons, bulk upload, matching copies to students, a red-pen checked copy, teacher review, question paper import and a public API) with published prices (yearly plans of pages, or ₹1 a page pay as you go). For answers in Hindi or another Indian language, Eklavvya documents eight languages. For university courses graded by staff, Gradescope. For US essays, CoGrader. For human marking at board scale, an on-screen marking vendor such as Coempt Onmark. Evalezy publishes this guide; every score links to its source.
 
 Can AI check handwritten answer sheets? +
 Yes. Current tools read handwriting from scans or phone photos with vision models and mark each answer against a marking scheme. The best results come from treating AI marks as a first check that a teacher reviews: almost every tool in our research builds in a teacher review step, and Evalezy keeps every mark as a draft until a teacher releases it.
 
 Is there a free AI copy checker? +
-For individual use, yes: AnswerWriting.com has a free tier for UPSC and PSC aspirants, CoGrader's free Starter plan includes handwritten essays, Gradescope's Basic plan is free (staff grade, no AI marking) and ZipGrade grades 100 bubble sheets a month free. For institutes, most tools quote a price. Evalezy has no free plan, but offers a short free trial; its yearly plans include AI credits (1 credit per page), and failed, stopped and unreadable copies are free.
+For individual use, yes: AnswerWriting.com has a free tier for UPSC and PSC aspirants, CoGrader's free Starter plan includes handwritten essays, Gradescope's Basic plan is free (staff grade, no AI marking) and ZipGrade grades 100 bubble sheets a month free. For institutes, most tools quote a price. Evalezy has no free plan, but offers a short free trial; after that you pay by the page checked, on a yearly plan or pay as you go, and failed, stopped and unreadable copies are free.
 
 Which AI answer sheet checking tools are made in India? +
 Evalezy, Eklavvya, CrazyGoldFish, Smart Paper and Extramarks mark answers with AI. The on-screen marking providers Coempt Onmark, DEXIT Global, MeritTrac, TCS iON, Excelsoft Saras and Mercer | Mettl move scanned scripts to human examiners. SuperKalam, AnswerWriting, PrepAiro, Likhit and CollectorBabu give UPSC aspirants AI feedback on their own answers.
@@ -4105,7 +4253,7 @@ What does copy checking mean? +
 In India a "copy" is a student's answer sheet or exam notebook, and copy checking means marking it: ticks, crosses, marks per question and the total. It is not plagiarism or AI-content checking. If that is what you need, Turnitin is the usual choice for essays, and CoGrader and Top Marks AI include AI-writing detection.
 
 How much does AI answer sheet checking cost? +
-Few tools publish prices. Evalezy publishes yearly plans with AI credits included (1 credit checks 1 page). CoGrader starts at $15 per teacher per month, UPSC answer-evaluation apps charge aspirants from about ₹299 a month, and ZipGrade costs $6.99 a year for multiple choice only. On-screen marking providers and most institutional AI tools quote per exam or per contract.
+Few tools publish prices. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages (about ₹0.71 a page), and pay as you go at ₹1 a page, excluding GST. CoGrader starts at $15 per teacher per month, UPSC answer-evaluation apps charge aspirants from about ₹299 a month, and ZipGrade costs $6.99 a year for multiple choice only. On-screen marking providers and most institutional AI tools quote per exam or per contract.
 
 Related: all comparisons · one copy checked by a teacher and by Evalezy · can ChatGPT check answer sheets? · try Evalezy on your own copies
 
@@ -4147,7 +4295,7 @@ Consistency across copies | One scheme per question, applied to every copy | Dri
 Feedback on the copy | A tick, cross or note on every answer, with the correct answer where it was wrong | Depends on the teacher's time |
 Half marks | 0.5-mark steps against criteria | Yes |
 Diagrams and drawings | Judged by labels and written explanation only | Fully judged |
-Cost | Yearly plan with AI credits (1 credit = 1 page) | Teacher time, or ₹/copy to outside checkers |
+Cost | By the page checked: a yearly plan of pages, or ₹1 a page pay as you go | Teacher time, or ₹/copy to outside checkers |
 Unreadable handwriting | Flagged for review, never guessed, not charged | Teacher deciphers it |
 
 ## Choose checking by hand when
@@ -4231,7 +4379,7 @@ Evaluator effort per script | Review the AI's marks and reasons; change any mark
 Consistency | Same criteria applied to every script | Depends on each evaluator, plus moderation |
 Output for students | The script itself, annotated in red pen | Usually marks only |
 Student matching | Names and roll numbers read from the script and matched automatically | Usually barcodes or manual entry |
-Pricing | Published yearly plans with AI credits | Varies; often licences or per-script fees, plus evaluator time |
+Pricing | Published: yearly plans of pages, or ₹1 a page pay as you go | Varies; often licences or per-script fees, plus evaluator time |
 
 ## Choose typical on-screen marking when
 
@@ -4373,7 +4521,7 @@ Book a demo See a real checked copy
 | Evalezy | Eklavvya |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | universities, schools, coaching institutes, certification and corporate exam bodies |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | On request |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | On request |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Yes. OCR "converts handwritten content into accurate, indexed digital text"; scanned booklets are OCR-processed |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Yes. LLM scores each answer against the model answer and gives a draft AI score per question and total |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Partly. Coaching page lists Physics, Chemistry, Mathematics subjective problems and shows derivation/ray-diagram feedback; equation handling not described |
@@ -4431,7 +4579,7 @@ Best AI copy checking software 2026 Evalezy vs checking by hand Evalezy vs on-sc
 
 ## Frequently asked questions
 Which is cheaper, Evalezy or Eklavvya? +
-Evalezy publishes its prices: yearly plans with AI credits included (1 credit per page), with failed and unreadable copies free. Eklavvya does not publish prices, and its AI evaluation is an Enterprise feature enabled per organisation plan, so you need a quote to compare.
+Evalezy publishes its prices: yearly plans of pages from ₹25,000 for 35,000 pages, or ₹1 a page pay as you go (excluding GST), with failed and unreadable copies free. Eklavvya does not publish prices, and its AI evaluation is an Enterprise feature enabled per organisation plan, so you need a quote to compare.
 
 Can Evalezy check Hindi answer sheets like Eklavvya? +
 Not yet. Evalezy grades English answers only; Hindi and regional-language copies are refused and not charged. Students' names written in other scripts are still read and transliterated for matching. If most of your answers are in an Indian language, Eklavvya documents that today.
@@ -4463,7 +4611,7 @@ Book a demo See a real checked copy
 | Evalezy | Acadine |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | coaching institutes and schools in India (CBSE, ICSE, state boards, JEE/NEET, UPSC, CA/CMA/CS), single- and multi-branch |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | On request |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | On request |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Yes. "Evaluate handwritten answer sheets"; "Understands handwriting, formulas, diagrams, and working steps" |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Yes. Tests: answer sheets are uploaded after the test and "automatically evaluated by AI within 24 hours" |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Yes. Step-wise marking: "Awards accurate partial marks and identifies working errors line by line"; formulas named |
@@ -4507,7 +4655,7 @@ In Acadine's teacher guide, admins upload the sheets, AI evaluates them within 2
 Acadine's homepage claims 98%+ accuracy, benchmarked against faculty. Evalezy publishes no accuracy percentage. Instead we published one maths copy checked by a teacher and by Evalezy, page by page: Evalezy caught 2 slips the teacher ticked and misread 5 answers the teacher got right. That is why our marks wait for a teacher. Ask any vendor, us included, to check a batch your teachers have already marked.
 
 ## Price
-Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans with AI credits included (1 credit checks 1 page) and sells extra credits separately, with no setup fee, and nothing for failed, stopped or unreadable copies.
+Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages, and pay as you go at ₹1 a page (excluding GST), with no setup fee, and nothing for failed, stopped or unreadable copies.
 
 What most AI graders returnQ | Score | Remark |
 
@@ -4560,7 +4708,7 @@ Book a demo See a real checked copy
 | Evalezy | Gradescope |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | universities and colleges (instructors, TAs, administrators); some schools |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | On request |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | On request |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Partly. Handwriting recognition (OCR + AI) used to group similar short answers on fixed-template paper work; humans grade the groups |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Partly. AI-assisted answer grouping forms suggested groups of short-answer and multiple-choice questions for review; instructor applies the marks. Institutional plan only |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Partly. Paper-based work 'including handwritten answers and diagrams' graded on screen by staff; no AI marking of maths working documented |
@@ -4644,7 +4792,7 @@ Book a demo See a real checked copy
 | Evalezy | CoGrader |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | K-12 teachers, schools and districts (US); higher ed and enterprise |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | $15 / month. $15/mo billed annually or $19/mo monthly; Schools & Districts and Higher Ed priced by quote |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | $15 / month. $15/mo billed annually or $19/mo monthly; Schools & Districts and Higher Ed priced by quote |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Yes. Paper essays via phone photo, copier scan or LMS photos; tool 'reads the handwriting' and grades against the rubric. Handwritten assignments included in free Starter plan |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Yes. Drafts a score and Glow/Grow feedback for each rubric criterion |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Not documented. Positioned for written assignments (essays, science CER responses); no maths marking documented |
@@ -4681,7 +4829,7 @@ Sources:CoGrader: homepage CoGrader: pricing full research
 CoGrader grades an essay against a rubric and sends feedback to the LMS. Evalezy checks an answer sheet: it finds every answer, marks each against its own scheme, and writes the result back onto the student's pages.
 
 ## Pricing
-CoGrader charges per teacher: a free Starter plan, then $15 a month billed annually, with schools and districts quoted. Evalezy sells yearly plans with AI credits used per page checked, with up to 15 users on the Team plan, which suits institutes whose volumes swing between test weeks.
+CoGrader charges per teacher: a free Starter plan, then $15 a month billed annually, with schools and districts quoted. Evalezy charges by the page checked, from a yearly plan of pages or pay as you go, with any number of teachers on a plan, which suits institutes whose volumes swing between test weeks.
 
 What most AI graders returnQ | Score | Remark |
 
@@ -4724,7 +4872,7 @@ Book a demo See a real checked copy
 | Evalezy | CrazyGoldFish |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | schools, coaching networks, edtech platforms and NGOs (evaluation infrastructure and APIs) |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | On request |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | On request |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Yes. "scores handwritten, subjective answers at scale" |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Yes. Exam Evaluation and Assignment Evaluation products score subjective answers |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Partly. Homepage examples use calculus and fractions with step-level notes ("Misses sign convention at step 3"); no STEM documentation |
@@ -4753,7 +4901,7 @@ Sources:CrazyGoldFish: homepage CrazyGoldFish: scale full research
 
 - Teachers need to upload 200 copies, have them matched to students and review the marks themselves
 - Students should receive their own copy checked in red pen
-- You want published prices (yearly plans with AI credits) and public API documentation at docs.evalezy.com
+- You want published prices (yearly plans of pages, or ₹1 a page) and public API documentation at docs.evalezy.com
 
 ## The difference in one line
 CrazyGoldFish is an evaluation engine that platforms build on. Evalezy is both: a dashboard teachers use end to end, and an Evaluation API with public docs for platforms.
@@ -4802,7 +4950,7 @@ Book a demo See a real checked copy
 | Evalezy | Smart Paper |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | teachers and state school systems (paper worksheets and assessments) |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | On request |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | On request |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Yes. App "immediately converts student handwriting to digital text" from a photo |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Yes. Gives "suggested scores based on your rubrics"; analyses handwritten essays and responses with AI assistance |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Yes. AI "recognizes mathematical notation and can identify common misconceptions"; equations, diagrams, step-by-step work |
@@ -4877,7 +5025,7 @@ Book a demo See a real checked copy
 | Evalezy | AnswerWriting |
 
 Made for | schools, coaching institutes, UPSC/PSC programmes, colleges, exam bodies, edtech platforms (API) | individual UPSC and State PSC aspirants (13 exams listed) |
-Entry price | ₹5,000 / year ($0.01 outside India); failed and unreadable copies free | Not published. Site says 'Free / Affordable Pro'; Pro price not shown on the pages opened |
+Entry price | ₹25,000 / year for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free | Not published. Site says 'Free / Affordable Pro'; Pro price not shown on the pages opened |
 Reads handwriting | Yes. Reads scanned or phone-photographed handwritten copies (PDF) | Yes. "Advanced OCR reads your handwriting"; photo or PDF (JPG, PNG, PDF) |
 AI marks written answers | Yes. Marks every answer against a marking scheme per question | Yes. AI scores answers on structure, context, keywords and relevance |
 Maths working | Yes. Reads maths working; unsure equation lines get a second read by an equation reader. Diagrams judged by labels only | Not documented. Not mentioned |
@@ -5101,7 +5249,7 @@ Evalezy | 1 | 12.0 |
 ● native · ◐ partial (add-on, beta, limited or via integration) · ○ not offered · – not documented publicly. Sorted by capabilities covered. Hover a symbol for the evidence; the CSV has every value.
 Tool | Reads handwriting | AI marks written answers | Maths working | Rubric / marking scheme | Partial marks + reasons | Typed answers | Indian languages | Bulk scan upload | Identifies the student | Annotated copy back | Teacher review | Paper import | Public API | Integrity checks | Of 14 | Price |
 
-Evalezy AI copy checking · India | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | 12 | ₹5,000 / year |
+Evalezy AI copy checking · India | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | 12 | ₹25,000 / year |
 CoGrader AI grading assistant · United States | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | ◐ Partial | – Not documented | ● Yes | – Not documented | ◐ Partial | ● Yes | 9 | $15 / month |
 Eklavvya AI copy checking · India | ● Yes | ● Yes | ◐ Partial | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ◐ Partial | – Not documented | ● Yes | ◐ Partial | ◐ Partial | – Not documented | 9 | On request |
 Gradescope Scan-and-grade · United States | ◐ Partial | ◐ Partial | ◐ Partial | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | ◐ Partial | 9 | On request |
@@ -5312,7 +5460,7 @@ Maths | Depends on the photo | Unclear maths lines get a second read by an equat
 Matching to students | Typed by hand | Name and roll number read from page one and matched to your list; unsure matches wait for the teacher |
 What students get | Nothing, unless you copy the text out | Their own copy checked in red pen, total circled, emailed when you release |
 Who releases marks | Whoever copies them out | Marks are drafts until a teacher reviews and presses Release Result |
-Cost | Chatbot plan; your time | 1 credit per page from your plan; failed and unreadable copies free |
+Cost | Chatbot plan; your time | By the page checked, from your plan or pay as you go; failed and unreadable copies free |
 
 The dedicated comparison is on Evalezy vs ChatGPT .
 
@@ -5326,7 +5474,7 @@ The dedicated comparison is on Evalezy vs ChatGPT .
 Then run the same five copies through any AI copy checker and compare the same way, question by question. Our buyer’s guide lists what else to check.
 Where Evalezy fits
 Evalezy is built for the part a chatbot leaves to you: a whole test, checked to one scheme, matched to students and handed back as marked copies. Upload the question paper and the copies, review the marks per question with their reasons, edit what you disagree with and release. Each student gets their own copy back in red pen.
-Try it on one real test: start the 3-day free trial (50 free credits, no card), or see the sample checked copy first.
+Try it on one real test: start the 7-day free trial (60 free pages, no card), or see the sample checked copy first.
 
 Book a demo
 
@@ -5354,7 +5502,7 @@ Which AI model does Evalezy use? +
 Evalezy runs a pipeline rather than one prompt: it cleans each page, reads the handwriting, finds which page holds which answer, sends unclear maths lines to an equation reader, marks each question against its scheme in half-mark steps, checks the marks add up and then writes on the copy. The steps around the model matter as much as the model.
 
 Is there a free way to check a class of answer sheets with AI? +
-Evalezy has a 3-day free trial with 50 AI credits and no card; 1 credit checks 1 handwritten page, so you can check a real test before paying. A chatbot’s free plan can check single answers but limits how many images you can upload.
+Evalezy has a 7-day free trial with 60 free pages and no card, so you can check a real test before paying. A chatbot’s free plan can check single answers but limits how many images you can upload.
 
 On this page
 
@@ -5433,7 +5581,7 @@ Gradescope is owned by Turnitin and used mainly by universities and colleges. It
 From each vendor’s public pages, October 2026 (Evalezy: November 2026). Full sources in our landscape research.Tool | Best for | Who marks | Free-form handwritten copies | Marked copy back | Published price |
 
 Gradescope | University courses graded by staff | Staff; AI groups similar short answers | Grouping needs fixed-template sheets | Yes, annotations | Basic free; Institutional by quote |
-Evalezy | Schools, coaching, UPSC test series | AI first, teacher reviews and releases | Yes, incl. phone photos of notebooks | Yes, in red pen | Yes: from ₹5,000 a year |
+Evalezy | Schools, coaching, UPSC test series | AI first, teacher reviews and releases | Yes, incl. phone photos of notebooks | Yes, in red pen | Yes: from ₹25,000 a year |
 Crowdmark | Human marking of maths exams | People; no AI marking of open answers | Uses its own QR-coded pages | Yes, annotations | Quote (a 2022 third-party figure: US$3.75 per student per course) |
 Top Marks AI | UK GCSE / A Level essays | AI, per subject and board | Essays from one PDF; per-student barcodes | Not documented | On request |
 EssayGrader | US K-12 and college essays | AI drafts, teacher adjusts | Scans handwritten essays | Not documented (feedback via LMS) | Free plan; Pro US$14.99/month |
@@ -5442,7 +5590,7 @@ EssayGrader | US K-12 and college essays | AI drafts, teacher adjusts | Scans ha
 
 ### 1. Evalezy: AI marks every answer, the teacher releases
 Evalezy checks handwritten answer sheets end to end. Upload the question paper and it is read into questions ; Evalezy drafts a marking scheme per question that you can edit, and uses it for every student. Upload up to 200 copies at once , scanned or photographed; Evalezy reads the name and roll number from page one and matches each copy to your list, asking you when it is unsure. Every answer is marked in half steps with a reason, even when students answer out of order, and the copy comes back checked in red pen with the total circled. Marks stay drafts until a teacher reviews and releases them.
-Price: plans from ₹5,000 a year with AI credits included (1 credit checks 1 page), extra credits ₹1 each; failed and unreadable copies are free. See pricing . Watch for: English answers only for now; diagrams are judged by labels and written explanation; no plagiarism checks; no LMS integration through LTI.
+Price: plans from ₹25,000 a year for 35,000 pages, or pay as you go at ₹1 a page; failed and unreadable copies are free. See pricing . Watch for: English answers only for now; diagrams are judged by labels and written explanation; no plagiarism checks; no LMS integration through LTI.
 
 ### 2. Crowdmark: collaborative human marking
 Crowdmark, from Toronto, grew out of a maths contest and is built for people marking handwritten work together. Every page carries a QR code, cover pages can be matched to students automatically (in beta), and reusable comments carry points like rubric items. Crowdmark says it opposes automating marks for open-response questions, so it is the alternative for institutions that want humans to mark everything, faster. Its pricing page could not be read; a 2022 university page quotes US$3.75 per student per course.
@@ -5464,7 +5612,7 @@ Matching to students | Name and roll number read from page one | AI roster match
 What students get | Their own copy in red pen, emailed on release | Annotated work returned in Gradescope |
 Programming assignments | No | Yes, with code similarity (Institutional) |
 LMS integration | Part of the Vacademy platform; public API | LTI 1.3 |
-Price | Published: from ₹5,000 a year | Basic free; Institutional by quote |
+Price | Published: from ₹25,000 a year | Basic free; Institutional by quote |
 
 The full sourced table is on Evalezy vs Gradescope .
 Where Evalezy fits
@@ -5499,7 +5647,7 @@ Does Gradescope grade answers with AI? +
 Partly. On its Institutional plan, Gradescope’s AI-assisted grading groups similar short answers and multiple-choice responses so staff can grade a whole group at once. Staff still apply the marks. It does not write marks for long answers on its own.
 
 Is there a free Gradescope alternative? +
-Gradescope itself has a free Basic plan. EssayGrader has a free plan for essays. Evalezy has a 3-day free trial with 50 AI credits and no card; after that, plans start at ₹5,000 a year with AI credits included.
+Gradescope itself has a free Basic plan. EssayGrader has a free plan for essays. Evalezy has a 7-day free trial with 60 free pages and no card; after that, yearly plans start at ₹25,000 a year, or you pay as you go at ₹1 a page.
 
 Which Gradescope alternative works for maths answer sheets? +
 Crowdmark was built for human marking of handwritten maths exams. Evalezy marks maths working with AI: unclear lines get a second read by an equation reader, marks go in half steps, and a teacher reviews every mark before release. Top Marks AI and EssayGrader focus on essays; maths marking is not documented.
@@ -5585,7 +5733,7 @@ Eklavvya (Splashgain Technology Solutions) serves universities, schools, coachin
 From each vendor’s public pages, October 2026 (Evalezy: November 2026).Tool | Type | Who marks | Student’s copy marked up | Indian-language answers | Published price |
 
 Eklavvya | OSM + AI scoring | AI drafts; examiners accept or override | Students can view scanned scripts; AI annotation not described | Yes (8 languages) | No |
-Evalezy | AI copy checker | AI first; teacher reviews and releases | Yes, in red pen | No, English only for now | Yes: from ₹5,000 a year |
+Evalezy | AI copy checker | AI first; teacher reviews and releases | Yes, in red pen | No, English only for now | Yes: from ₹25,000 a year |
 Acadine | Coaching suite with AI checking | AI; results publish automatically (teacher guide) | Not described | Yes (English, Hindi, Sanskrit) | No |
 CrazyGoldFish | Evaluation infrastructure and APIs | AI; teachers are the final authority | Not described | Yes (Hindi results reported) | No |
 Coempt Onmark | Human OSM | Examiners on screen | Yes, annotations | Not documented | No |
@@ -5595,7 +5743,7 @@ MeritTrac TracMARKS | Human OSM | Evaluators on screen | Yes, annotations | Not 
 
 ### 1. Evalezy: AI copy checking for class and coaching tests
 Evalezy checks handwritten copies end to end. Upload the question paper and it is read into questions; a marking scheme per question is drafted for you to edit and used for every copy. Upload up to 200 copies at once ; Evalezy reads each student’s name and roll number and matches the copy to your list, asking you when unsure. Every answer is marked in half steps with a reason, and the student’s own copy comes back checked in red pen . Marks stay drafts until a teacher reviews and releases them; each student is emailed their copy on release. A public Evaluation API is documented.
-Price: from ₹5,000 a year with AI credits included (1 credit per page), extra credits ₹1 each, failed and unreadable copies free. Watch for: English only for now; no blind evaluation or moderator roles; diagrams judged by labels and explanation.
+Price: from ₹25,000 a year for 35,000 pages, or pay as you go at ₹1 a page, failed and unreadable copies free. Watch for: English only for now; no blind evaluation or moderator roles; diagrams judged by labels and explanation.
 
 ### 2. Acadine: a coaching suite with AI checking inside
 Acadine marks handwritten answer sheets step by step with partial credit, within 24 hours, and also sells AI question papers, OMR, online tests, analytics and a white-label app. It lists English, Hindi and Sanskrit for evaluation. Its teacher guide says results publish to students automatically, after which students can challenge a grade. Prices are not published. See Acadine alternatives .
@@ -5620,11 +5768,11 @@ What students get | Their own copy in red pen, emailed on release | View of the 
 Question paper | Upload the PDF; it is read into questions | Team helps upload the first paper at setup |
 Languages | English only for now | 8 Indian languages listed |
 API | Public Evaluation API with docs | REST, MCP, Make, n8n connectors; no public grading API docs found |
-Price | Published: from ₹5,000 a year | Not published; Enterprise feature |
+Price | Published: from ₹25,000 a year | Not published; Enterprise feature |
 
 Full sourced table: Evalezy vs Eklavvya .
 Where Evalezy fits
-Evalezy fits schools and coaching institutes that check English handwritten copies after every test and want students to get their own copy back. AI does the first check; the teacher reviews and releases. Each page uses 1 credit, and copies that fail cost nothing.
+Evalezy fits schools and coaching institutes that check English handwritten copies after every test and want students to get their own copy back. AI does the first check; the teacher reviews and releases. You pay by the page checked, and copies that fail cost nothing.
 See it on a real copy: the Class IX Social Science sample .
 
 Book a demo
@@ -5653,7 +5801,7 @@ What is the best alternative to Eklavvya? +
 It depends on your exams. For English handwritten copies from school or coaching tests, where students should get their own copy back marked, Evalezy. For Hindi and Sanskrit answers in a coaching suite, Acadine. For evaluation APIs with reported Hindi results, CrazyGoldFish. For university or board exams marked by human examiners on screen, Coempt Onmark or MeritTrac.
 
 Does Eklavvya publish its price? +
-No. As of October 2026, Eklavvya does not publish prices for AI answer sheet checking, which it describes as an Enterprise feature enabled per organisation plan. Evalezy publishes yearly plans with AI credits included.
+No. As of October 2026, Eklavvya does not publish prices for AI answer sheet checking, which it describes as an Enterprise feature enabled per organisation plan. Evalezy publishes yearly plans of pages and a pay-as-you-go price per page.
 
 Is AI evaluation the same as on-screen marking? +
 No. On-screen marking (OSM) puts scanned scripts on a screen so human examiners can mark them; people still read every answer. AI evaluation gives a first mark per question for a person to check. Eklavvya combines both. Read more in our guide to on-screen marking vs AI evaluation.
@@ -5767,10 +5915,10 @@ Board-pattern papers often start with 20 one-mark objective questions and then m
 - One copy, one check. Students write everything in the copy, including the option letter for each MCQ, and the whole copy is checked together. Our Class IX Social Science case study is a 38-question paper whose Section A has twenty 1-mark questions, checked in one pass with the longer answers.
 
 ## Cost and time
-OMR is cheaper per sheet for objective tests; there is no reason to use AI for a pure bubble sheet. For written answers the comparison is with teacher time. A class of 40 copies of 8 pages is 320 pages; at the typical speeds above, AI checking runs in the background for a few hours while the teacher spends their time reviewing rather than reading every line. In Evalezy, 1 credit checks 1 handwritten page, and failed or unreadable copies are free; current plans are on the pricing page . See also how to check answer sheets faster .
+OMR is cheaper per sheet for objective tests; there is no reason to use AI for a pure bubble sheet. For written answers the comparison is with teacher time. A class of 40 copies of 8 pages is 320 pages; at the typical speeds above, AI checking runs in the background for a few hours while the teacher spends their time reviewing rather than reading every line. In Evalezy you pay by the handwritten page checked, and failed or unreadable copies are free; current plans are on the pricing page . See also how to check answer sheets faster .
 Where Evalezy fits
 Keep OMR for your objective tests. Use Evalezy for the part OMR cannot read: handwritten answers, marked against your scheme, returned as the student’s own copy in red pen, with the teacher reviewing before release. It works on phone photos too, through the Evalezy app .
-Try it on one written test: 3-day free trial , 50 credits, no card.
+Try it on one written test: 7-day free trial , 60 free pages, no card.
 
 Book a demo
 
@@ -5880,7 +6028,7 @@ AnswerWriting | Individual UPSC and State PSC aspirants | Free; Pro price not sh
 PrepAiro | Individual aspirants | ₹999/year for AI evaluation | Estimated mark range and percentile | Yes, Hindi + English | Sold separately, ₹100–200 per answer |
 Likhit | Individual Mains aspirants | Free (3 a month); Pro ₹299/month | Fixed: intro, content, structure, conclusion (each /5) | Not mentioned | Not described |
 CollectorBabu | Aspirants wanting mentorship | ₹39,999 till next Mains (mentorship + evaluation) | Not described | Not mentioned | 1:1 mentorship included |
-Evalezy | Institutes and test-series programmes | From ₹5,000 a year, credits included | Your own scheme per question | No, English only for now | Yes: mentor reviews and releases |
+Evalezy | Institutes and test-series programmes | From ₹25,000 a year, or ₹1 a page | Your own scheme per question | No, English only for now | Yes: mentor reviews and releases |
 
 ## The aspirant apps, one by one
 
@@ -5954,7 +6102,7 @@ Can a coaching institute use aspirant apps for its test series? +
 Not easily. Aspirant apps are built for one person uploading one answer at a time, with the app’s fixed criteria. An institute needs to upload a whole batch, use its own marking scheme, match copies to aspirants, review marks and send each aspirant their checked copy.
 
 Is Evalezy for individual aspirants? +
-Evalezy is built for institutes and mentors who check many copies. Plans start at ₹5,000 a year with AI credits included, and there is a free trial. An individual aspirant who wants quick feedback on daily answers will usually find an aspirant app simpler.
+Evalezy is built for institutes and mentors who check many copies. Yearly plans start at ₹25,000 a year for 35,000 pages, pay as you go is ₹1 a page, and there is a free trial. An individual aspirant who wants quick feedback on daily answers will usually find an aspirant app simpler.
 
 On this page
 
@@ -6074,7 +6222,7 @@ Less red on the page | A lighter red, or blue |
 
 Whatever you pick, press “See how it will look” first and look at the full page, not just one line: a style that looks good large can read faint on a whole page.
 Where Evalezy fits
-Evalezy checks scanned or phone-photographed answer copies and returns each student’s own copy, marked in the pen you chose. AI does the first check, the teacher reviews and releases. Look through a real checked copy , check copies from your phone with the Evalezy app , or see pricing : 1 credit per page checked, credits included in every plan, and failed or unreadable copies are free.
+Evalezy checks scanned or phone-photographed answer copies and returns each student’s own copy, marked in the pen you chose. AI does the first check, the teacher reviews and releases. Look through a real checked copy , check copies from your phone with the Evalezy app , or see pricing : you pay by the page checked, on a yearly plan or pay as you go, and failed or unreadable copies are free.
 
 Book a demo
 
@@ -6330,7 +6478,7 @@ If you later re-check a copy with AI, any mark a teacher edited is kept: a later
 - Update copies as you go, so the PDF students receive always matches the marks.
 - Check diagrams and maps yourself. They are judged by their labels and written explanation only.
 Where Evalezy fits
-Evalezy checks scanned or phone-photographed copies and returns each student’s own copy marked in a teacher-like pen . Every mark waits for teacher review ; edited marks are never overwritten, and results reach students only when you release them. 1 credit per page; failed and unreadable copies are free. See pricing .
+Evalezy checks scanned or phone-photographed copies and returns each student’s own copy marked in a teacher-like pen . Every mark waits for teacher review ; edited marks are never overwritten, and results reach students only when you release them. You pay by the page checked; failed and unreadable copies are free. See pricing .
 
 Book a demo
 
@@ -6445,7 +6593,7 @@ Copies checked after you save use the new settings.
 ## Typed essays and letters
 If your students write in an online test instead of on paper, Evalezy also grades typed long answers such as essays, letters and emails, on format, content, organisation and language, with word limits. A typed answer is graded in about 20 seconds.
 Where Evalezy fits
-Upload a class’s English copies in one go with bulk upload , or scan them in the Evalezy app . Each student gets their own copy back with marks, remarks and language corrections, written in a teacher-like pen . 1 credit per page; failed and unreadable copies are free. See pricing .
+Upload a class’s English copies in one go with bulk upload , or scan them in the Evalezy app . Each student gets their own copy back with marks, remarks and language corrections, written in a teacher-like pen . You pay by the page checked; failed and unreadable copies are free. See pricing .
 
 Book a demo
 
@@ -6498,33 +6646,33 @@ URL: https://evalezy.com/blog/ai-copy-checking-free-trial-first-day/
 
 - Home
 - / Blog
-- / Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+- / Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Guides
 
-# Try AI Copy Checking Free: What to Do in Your 3-Day Trial
-Try Evalezy free for 3 days, no card: 1 teacher, 50 AI credits. How to sign up, check one real test on day one and judge the results.
+# Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+Try Evalezy free for 7 days, no card: 1 teacher, 60 free pages. How to sign up, check one real test on day one and judge the results.
 By the Evalezy team · 9 November 2026· 6 min read
 
 ## Key takeaways
 
-- You can try Evalezy’s AI copy checking free for 3 days, with no card: 1 teacher and 50 free AI credits, which check 50 pages of real answer copies.
+- You can try Evalezy’s AI copy checking free for 7 days, with no card: 1 teacher and 60 free pages of real answer copies.
 - Sign up with Google on the web, or with your email (a one-time code) plus a username and password, on the web or in the app.
-- Spend day one on one real test: import the question paper, check the marking scheme, pick the pen, then check about 7 real copies.
+- Spend day one on one real test: import the question paper, check the marking scheme, pick the pen, then check about 8 real copies.
 - Review the AI marks, correct what needs correcting, update the checked copies and download or release them, so you judge the whole workflow, not a demo.
-- When the trial ends, uploads stop and your reports stay for 30 days. Plans start at ₹5,000 a year with AI credits included; extra credits are ₹1 each.
+- When the trial ends, uploads stop and your reports stay for 30 days. Yearly plans start at ₹25,000 for 35,000 pages, or pay as you go at ₹1 a page.
 
-The best way to judge AI copy checking is on your own answer sheets. Evalezy’s free trial gives you 3 days, 1 teacher and 50 free AI credits, with no card. This guide shows what to do on day one so that, by the end of the trial, you know whether it works for your school or coaching institute.
-Check your own copies free for 3 days
-No card needed. 1 teacher, 50 free AI credits.
+The best way to judge AI copy checking is on your own answer sheets. Evalezy’s free trial gives you 7 days, 1 teacher and 60 free pages, with no card. This guide shows what to do on day one so that, by the end of the trial, you know whether it works for your school or coaching institute.
+Check your own copies free for 7 days
+No card needed. 1 teacher, 60 free pages.
 
-Start your 3-day free trial
+Start your 7-day free trial
 
 ## What the free trial includes
 | Free trial |
 
-Length | 3 days |
+Length | 7 days |
 Teachers | 1 |
-AI credits | 50 (1 credit checks 1 handwritten page) |
+Free pages | 60 (about 5 copies) |
 Card | Not needed |
 Features | The full flow: question paper import, marking schemes, name reading and matching, the red-pen checked copy, teacher review and release |
 Where | On the web, and in the Evalezy app |
@@ -6566,8 +6714,8 @@ Open each copy, compare the AI’s marks with your own judgement, change any mar
 - 7 Download or release
 Download the checked copies (in the app, as one zip through the share sheet), or release results so each student is emailed their copy.
 
-Make 50 credits count
-Each page of a handwritten copy uses one credit of your trial. Choose copies that show your real range, a good one, a weak one, an untidy one, rather than many copies from the same student group. Failed and unreadable copies do not count.
+Make 60 pages count
+Each page checked uses one page of your trial; blank pages are not counted. Choose copies that show your real range, a good one, a weak one, an untidy one, rather than many copies from the same student group. Failed and unreadable copies do not count.
 
 For more on the pen options, see how to choose the pen and handwriting ; for the review step, see how to correct an AI-checked copy before release .
 
@@ -6582,16 +6730,20 @@ What it does not do
 Diagrams and maps are judged by their labels and written explanation only. Grading is built and tested on English copies; for Hindi or regional-language papers, send us samples.
 
 ## After the trial
-When the 3 days end, uploads stop and your reports stay for 30 days. To keep checking, pick a plan: every plan includes AI credits for a year, and extra credits cost ₹1 each. Current plans are on the pricing page :
-Plan | Users | AI credits included | Price (per year, before GST) |
+When the 7 days end, uploads stop and your reports stay for 30 days. To keep checking, pick a plan: every plan is a pool of pages for a year, for any number of teachers, or pay as you go at ₹1 a page. Current plans are on the pricing page :
+Plan | Pages for the year | Price per page | Price (per year, before GST) |
 
-Starter | 1 | 100 | ₹5,000 |
-Team | Up to 15 | 2,000 | ₹20,000 |
-Enterprise | More than 15 | Custom | Talk to us |
+Starter | 35,000 | ₹0.71 | ₹25,000 |
+Basic | 1,00,000 | ₹0.60 | ₹60,000 |
+Growth | 2,20,000 | ₹0.55 | ₹1,20,000 |
+Pro | 4,00,000 | ₹0.50 | ₹2,00,000 |
+Scale | 11,00,000 | ₹0.45 | ₹5,00,000 |
+Enterprise | 25,00,000+ | From ₹0.40 | From ₹10,00,000: talk to us |
+Pay as you go | Any number, from 500 | ₹1 | No yearly fee |
 
-1 credit checks 1 page; extra credits are ₹1 each. No setup fee. Failed and unreadable copies are free.
-Check your own copies free for 3 days
-No card needed. 1 teacher, 50 free AI credits.
+You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free.
+Check your own copies free for 7 days
+No card needed. 1 teacher, 60 free pages.
 
 Start free trial
 Where Evalezy fits
@@ -6601,10 +6753,10 @@ Book a demo
 
 ## Frequently asked questions
 Is the Evalezy free trial really free? +
-Yes. 3 days, no card needed, for 1 teacher and 50 free AI credits. You are not charged when the trial ends.
+Yes. 7 days, no card needed, for 1 teacher and 60 free pages. You are not charged when the trial ends.
 
 How many copies can I check in the trial? +
-You get 50 AI credits, and 1 credit checks 1 handwritten page, so about 50 pages: for example about 7 copies of 7 pages. Failed and unreadable copies do not count.
+You get 60 free pages: about 5 copies of 12 pages, or about 8 copies of 7 pages. Blank pages are not counted, and failed and unreadable copies do not count.
 
 Can I sign up on my phone? +
 Yes. Sign up on the web or in the Evalezy app (on the App Store for iPhone; Android is coming soon). Continue with Google is available on the web; in the app, sign up with your email.
@@ -6691,7 +6843,7 @@ Its homepage claims 200+ institutes, 98%+ accuracy benchmarked against faculty, 
 ## Acadine alternatives at a glance
 From each vendor’s public pages, October 2026. Full sources in our landscape research.Tool | Best for | Teacher review before release | Student’s copy marked up | Indian-language answers | Published price |
 
-Evalezy | Checking English handwritten copies end to end | Yes: drafts until a teacher releases | Yes, in red pen | No, English only for now | Yes: yearly plans with credits |
+Evalezy | Checking English handwritten copies end to end | Yes: drafts until a teacher releases | Yes, in red pen | No, English only for now | Yes: yearly plans of pages, or ₹1 a page |
 Acadine | One suite for coaching: checking, papers, tests, analytics, app | Not described (results publish automatically; students can challenge) | Not described | Yes (English, Hindi, Sanskrit) | No |
 Eklavvya | University on-screen marking with AI, blind evaluation | Yes: accept, override, moderate | Not described | Yes (8 languages) | No |
 CrazyGoldFish | Evaluation infrastructure and APIs for platforms and programmes | Yes: teacher is final | Not described | Yes (Hindi results reported) | No |
@@ -6700,7 +6852,7 @@ Smart Paper | Worksheets printed from its app, state programmes | Not documented
 ## The alternatives, one by one
 
 ### 1. Evalezy: AI copy checking with the teacher in charge
-Evalezy does one job: checking handwritten answer sheets. You upload the question paper and it is read into questions; Evalezy drafts a marking scheme per question that you can edit. You upload up to 200 copies at once , scanned or photographed on a phone; Evalezy reads each student’s name and roll number from page one and matches the copy to your list, never guessing. Every answer is marked in half-mark steps with a reason, and the student’s own copy comes back checked in red pen with the total circled. Marks are drafts until a teacher releases them. Price: published yearly plans with AI credits (1 credit per page); failed and unreadable copies are free. A public Evaluation API is documented at docs.evalezy.com.
+Evalezy does one job: checking handwritten answer sheets. You upload the question paper and it is read into questions; Evalezy drafts a marking scheme per question that you can edit. You upload up to 200 copies at once , scanned or photographed on a phone; Evalezy reads each student’s name and roll number from page one and matches the copy to your list, never guessing. Every answer is marked in half-mark steps with a reason, and the student’s own copy comes back checked in red pen with the total circled. Marks are drafts until a teacher releases them. Price: published yearly plans of pages, or ₹1 a page pay as you go; failed and unreadable copies are free. A public Evaluation API is documented at docs.evalezy.com.
 Watch for: English answers only for now; diagrams are judged by their labels and written explanation; no plagiarism checks; no published accuracy figure.
 
 ### 2. Eklavvya: AI inside on-screen marking
@@ -6722,13 +6874,13 @@ Matching copies to students | Name and roll number read from page one; unsure ma
 Existing question paper | Upload the PDF; it is read into questions | Generate or build the paper in Acadine |
 Languages | English only for now | English, Hindi, Sanskrit (22 languages claimed) |
 Accuracy claim | None published; one copy checked by teacher and AI published instead | 98%+ (“faculty benchmarked”) |
-Price | Published: yearly plans with AI credits | Not published |
+Price | Published: yearly plans of pages, or ₹1 a page | Not published |
 API | Public Evaluation API with docs | Not documented |
 Beyond checking | Part of the Vacademy platform | Question papers, OMR, CBT tests, analytics, LMS, white-label app |
 
 The full, sourced table is on Evalezy vs Acadine .
 Where Evalezy fits
-Evalezy fits institutes that check English handwritten copies after every test and want teachers to stay in charge: AI does the first check, the teacher reviews and releases, and each student gets their own copy back in red pen. Each page uses 1 credit from your plan, and copies that fail cost nothing.
+Evalezy fits institutes that check English handwritten copies after every test and want teachers to stay in charge: AI does the first check, the teacher reviews and releases, and each student gets their own copy back in red pen. You pay by the page checked, and copies that fail cost nothing.
 See it on a real copy: the Class IX Social Science sample , or the maths copy checked by a teacher and by Evalezy .
 
 Book a demo
@@ -6755,10 +6907,10 @@ Take 30–50 copies your teachers have already marked, from two or three subject
 
 ## Frequently asked questions
 What is the best alternative to Acadine for checking answer sheets? +
-It depends on the job. For checking English handwritten copies end to end, with a teacher review before release and the student’s own copy returned in red pen, Evalezy documents the most of the 14 capabilities in our research and publishes its prices (yearly plans with AI credits, 1 credit per page). For Indian-language answers inside a university on-screen marking workflow, Eklavvya. For evaluation APIs with reported Hindi results, CrazyGoldFish.
+It depends on the job. For checking English handwritten copies end to end, with a teacher review before release and the student’s own copy returned in red pen, Evalezy documents the most of the 14 capabilities in our research and publishes its prices (yearly plans of pages, or ₹1 a page pay as you go). For Indian-language answers inside a university on-screen marking workflow, Eklavvya. For evaluation APIs with reported Hindi results, CrazyGoldFish.
 
 Does Acadine publish its pricing? +
-No. As of 29 October 2026, Acadine’s website asks you to book a demo and lists no prices. Evalezy publishes its prices: yearly plans with AI credits included (1 credit checks 1 page) and extra credits sold separately, with failed, stopped and unreadable copies free.
+No. As of 29 October 2026, Acadine’s website asks you to book a demo and lists no prices. Evalezy publishes its prices: yearly plans of pages from ₹25,000 for 35,000 pages, or ₹1 a page pay as you go (excluding GST), with failed, stopped and unreadable copies free.
 
 Can teachers review AI marks before students see them? +
 In Evalezy, yes: every AI mark is a draft, the teacher reviews and edits, and students see nothing until the teacher presses Release Result. Acadine’s teacher guide says its AI evaluates answer sheets within 24 hours and publishes results to students automatically, after which students can challenge a grade; a review step before release is not described in its public docs.
@@ -7000,7 +7152,7 @@ On page 2, Q17 is answered correctly (“Egyptian Civilisation”) but Evalezy c
 - Review before release, always. One crossed right answer on 38 questions is small, but it matters to the student.
 - Diagrams and maps are judged by their labels and written explanation only, so check map work yourself.
 Where Evalezy fits
-Teachers upload a whole class’s copies at once , up to 200 PDFs, or scan them straight from the Evalezy app . Each student gets their own copy checked in red pen , emailed when you release results. 1 credit per page; failed and unreadable copies are free.
+Teachers upload a whole class’s copies at once , up to 200 PDFs, or scan them straight from the Evalezy app . Each student gets their own copy checked in red pen , emailed when you release results. You pay by the page checked; failed and unreadable copies are free.
 Read the other case study: one maths copy checked by a teacher and by AI .
 
 Book a demo
@@ -7063,15 +7215,15 @@ By the Evalezy team · Updated 9 November 2026· 6 min read
 - The Evalezy app is on the App Store for iPhone (Android coming soon). It puts Evalezy’s copy checking on a phone: no scanner, no laptop.
 - Four steps: create or pick the test, scan each student’s copy with the camera (or pick PDFs), check them all, and download the checked copies as one zip.
 - Each copy’s photos become one PDF; Evalezy reads the student’s name, matches the copy and checks it, the same as in the dashboard.
-- Same login, same tests and the same credits as the dashboard: 1 credit per page checked. Failed and unreadable copies are free.
+- Same login, same tests and the same pages as the dashboard: you pay by the page checked. Failed and unreadable copies are free.
 - You can now create the test from the question paper and set the AI’s pen in the app; reviewing and releasing marks stays in the Evalezy dashboard.
 
 The pile of copies after a test usually sits in a staff room, not next to a scanner. The Evalezy app is built for that moment: a teacher takes photos of each student’s copy on their phone, sends the whole class for AI checking, and gets every copy back checked in red pen.
 Now on iPhone
-The Evalezy app is live on the App Store for iPhone. Android is in testing and coming soon. Try it free for 3 days with no card: start your trial .
+The Evalezy app is live on the App Store for iPhone. Android is in testing and coming soon. Try it free for 7 days with no card: start your trial .
 
 ## What the app does
-The app is Evalezy’s copy-checking flow in your pocket. It uses the same login, the same tests and the same credits as the dashboard, and starts exactly the same check: Evalezy reads each student’s name and roll number, matches the copy to the class list, marks every answer against one scheme per question and writes the result back onto the copy in red pen.
+The app is Evalezy’s copy-checking flow in your pocket. It uses the same login, the same tests and the same pages as the dashboard, and starts exactly the same check: Evalezy reads each student’s name and roll number, matches the copy to the class list, marks every answer against one scheme per question and writes the result back onto the copy in red pen.
 
 ## How it works
 
@@ -7112,7 +7264,7 @@ Upload PDFs | Yes | Yes, up to 200 at a time |
 Run the AI check, see progress, match students | Yes | Yes |
 Review and edit marks, release results | No (do it in the dashboard) | Yes |
 Download checked copies | Yes, as one zip | Yes |
-Credits | 1 credit per page | 1 credit per page |
+Price | By the page checked | By the page checked |
 
 ## Tips for good scans
 
@@ -7131,7 +7283,7 @@ Where can I download the Evalezy app? +
 On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon; until then, Android users can use the same app in the browser at evalezy.vacademy.io.
 
 Does the app cost extra? +
-No. It uses the same account, plan and credits as the dashboard: 1 credit per page checked. Failed, stopped and unreadable copies are free.
+No. It uses the same account, plan and pages as the dashboard: you pay by the page checked. Failed, stopped and unreadable copies are free.
 
 Can I create a test or release results from the app? +
 You can create a test: tap New, enter the name and total marks and add the question paper as a PDF or photos; it is read into questions for you to check. Reviewing, editing and releasing marks is done in the Evalezy dashboard.
@@ -7155,7 +7307,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 How to Reduce Teachers' Workload With Automated Answer Sheet Checking
@@ -7252,7 +7404,7 @@ The quickest way to judge any AI exam evaluation system is to see it check answe
 Where Evalezy fits
 Evalezy is AI evaluation for handwritten answer sheets, built for schools, coaching institutes and colleges. You add the question paper (or import it from a PDF ), and Evalezy drafts a marking scheme per question that you can read, edit or replace with your own. You can add model answers too.
 You upload up to 200 PDFs at a time , one per student. Evalezy reads names and roll numbers, matches each copy to the right student and asks you when a match is unclear. Each copy comes back with question-wise marks in half-mark steps, feedback and the student’s own copy annotated in red pen , with the total circled on page one.
-Marks stay a draft until a teacher reviews them in teacher review and presses Release Result; students see nothing before that. A copy usually takes 1–8 minutes, and 100 copies take about 2–3 hours on current capacity. Each page checked uses 1 credit, credits come with every plan, and unreadable copies are not charged.
+Marks stay a draft until a teacher reviews them in teacher review and presses Release Result; students see nothing before that. A copy usually takes 1–8 minutes, and 100 copies take about 2–3 hours on current capacity. You pay by the page checked, from a yearly plan of pages or pay as you go, and unreadable copies are not charged.
 
 Book a demo
 
@@ -7393,7 +7545,7 @@ This is where teachers are clearly stronger: an unconventional method, an argume
 In manual checking the teacher is in control by default. In AI-assisted checking that control has to be built in: marks should arrive as a draft, students should see nothing until a teacher releases them, and the teacher should be able to change any mark.
 
 ### Cost of evaluation
-Manual checking costs teacher time, or evaluator fees if you pay external checkers. AI-assisted checking adds a software fee but cuts the hours. As an example, Evalezy uses 1 credit per page checked, with credits included in every plan: 100 copies of 8 pages is 800 credits, plus the teacher’s review time (see pricing ).
+Manual checking costs teacher time, or evaluator fees if you pay external checkers. AI-assisted checking adds a software fee but cuts the hours. As an example, Evalezy charges by the page checked, from a yearly plan of pages or pay as you go: 100 copies of 8 pages is 800 pages, plus the teacher’s review time (see pricing ).
 
 ## Advantages of manual answer sheet checking
 
@@ -7588,7 +7740,7 @@ Use only facts you can verify on the vendor’s own pages, and note the date you
 Where Evalezy fits
 Evalezy is built for one job: checking handwritten answer sheets. You add the question paper (or upload the question paper PDF and Evalezy reads it into questions), and Evalezy drafts a marking scheme for every question , with criteria that add up to the marks. You can edit it, write your own or add a model answer.
 You upload up to 200 PDFs at a time ; Evalezy reads names and roll numbers and matches each copy to the right student, asking you whenever a match is unclear. Each copy comes back with question-wise marks in half-mark steps and the student’s own copy annotated in red pen .
-Marks stay a draft until a teacher reviews them and presses Release Result; students see nothing before that. It is built and tested on English answer sheets. Its yearly plans include AI credits (1 credit checks 1 page), and failed and unreadable copies are free. See a real checked copy .
+Marks stay a draft until a teacher reviews them and presses Release Result; students see nothing before that. It is built and tested on English answer sheets. You pay by the page checked, on a yearly plan or pay as you go, and failed and unreadable copies are free. See a real checked copy .
 
 Book a demo
 
@@ -7637,7 +7789,7 @@ Can teachers edit AI-generated marks? +
 They should be able to, and you should not buy a tool where they cannot. In Evalezy every AI mark is a draft: the teacher can change any mark or comment before pressing Release Result, and a mark the teacher edits is never overwritten by a later AI run.
 
 How much does AI grading software cost? +
-Pricing models vary: per page, per copy or student, per teacher seat, or a subscription. Evalezy publishes yearly plans with AI credits included (1 credit checks 1 page, plus GST in India), with failed and unreadable copies free. For other tools, check their published prices or ask for a quote at your volume, and ask what is charged when a check fails or is repeated.
+Pricing models vary: per page, per copy or student, per teacher seat, or a subscription. Evalezy publishes yearly plans of pages and a pay-as-you-go price of ₹1 a page (plus GST in India), with failed and unreadable copies free. For other tools, check their published prices or ask for a quote at your volume, and ask what is charged when a check fails or is repeated.
 
 Is AI grading accurate enough for school examinations? +
 There is no single accuracy figure that carries over to your copies; results vary by subject, question type, handwriting and scan quality. Run a pilot on copies your teachers have already marked and keep a teacher review step. In Evalezy’s own side-by-side test on one maths copy, Evalezy caught 2 slips the teacher had ticked, and the teacher was right on 5 answers Evalezy misread, which is why a teacher always releases the marks.
@@ -7770,7 +7922,7 @@ For step 3, see our guide on how to write a marking scheme with worked 2, 3 and 
 Where Evalezy fits
 Evalezy is AI answer sheet checking for handwritten copies. You upload up to 200 PDFs at a time (up to 60 MB each, one per student). Evalezy reads each student’s name and roll number from the top of the first page and matches the copy to your class list. When a match is unclear, it asks you to pick the student instead of guessing.
 Every answer is marked against one marking scheme per question , which you can read and edit, in half-mark steps. You get question-wise marks, the answer as read, feedback and a criteria breakdown, and the student’s own copy checked in red pen , with the total circled on page one.
-Marks arrive as a draft. In teacher review you change anything you disagree with and press Release Result; a mark you edit is never overwritten by a later AI run. You get a bell alert and an email when a batch is done. A copy usually takes 1–8 minutes, and 100 copies take about 2–3 hours on current capacity. Each page checked uses 1 credit, credits come with every plan, and unreadable copies are not charged.
+Marks arrive as a draft. In teacher review you change anything you disagree with and press Release Result; a mark you edit is never overwritten by a later AI run. You get a bell alert and an email when a batch is done. A copy usually takes 1–8 minutes, and 100 copies take about 2–3 hours on current capacity. You pay by the page checked, from a yearly plan of pages or pay as you go, and unreadable copies are not charged.
 
 Book a demo
 
@@ -7838,7 +7990,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
@@ -8085,7 +8237,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
@@ -8205,7 +8357,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
@@ -8358,7 +8510,7 @@ Where Evalezy fits
 Evalezy does the first evaluation of handwritten answer sheets and returns the aspirant’s own copy checked in red pen: ticks, crosses, short margin notes, marks per question and the total circled on page 1.
 Your rubric, on every copy. Set criteria per question, or let Evalezy draft them and edit, and add a model answer. Every aspirant is marked to the same marking scheme , in half-mark steps. Answers are matched by content, so an aspirant who answers out of order is not marked zero.
 Mentors keep the final word. Marks land as a draft. Mentors see marks, the answer as read, feedback and the criteria breakdown per question, edit any mark and press Release Result. An edited mark is never overwritten by a later AI run. See teacher review .
-Built for daily batches. Upload up to 200 PDFs at a time, with names and roll numbers read from the page and matched to your aspirants, or check the answers aspirants upload themselves. A copy typically takes 1 to 8 minutes, first results arrive in about 10 minutes, and about 100 copies take 2 to 3 hours on current capacity. Each page uses 1 credit, so a 4-page answer uses 4 credits; credits come with every plan (pricing ). More on the UPSC answer-writing page .
+Built for daily batches. Upload up to 200 PDFs at a time, with names and roll numbers read from the page and matched to your aspirants, or check the answers aspirants upload themselves. A copy typically takes 1 to 8 minutes, first results arrive in about 10 minutes, and about 100 copies take 2 to 3 hours on current capacity. You pay by the page checked, so a 4-page answer uses 4 pages from your plan (pricing ). More on the UPSC answer-writing page .
 
 Book a demo
 
@@ -8403,7 +8555,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
@@ -8621,11 +8773,11 @@ The docs have the same flow in curl, Python and Node: the quickstart , the handw
 - Design for minutes, not seconds. A handwritten copy typically takes a few minutes, and longer copies take longer. Each submission carries an estimated ready time. Show progress, let the learner leave and notify them when the result is ready.
 - Handle failure honestly. When a copy fails as copy_unreadable, ask the learner for a clearer scan and send it with replace: true, rather than showing a zero. Failed copies are not charged.
 - Know the limits. One PDF per answer sheet, up to 50 MB; phone photos must be combined into a PDF first. English answers only for now. Diagrams, maps and graphs are judged by their labels and written explanation, not as drawings.
-- Budget per page. A 5-page copy is 5 credits, blank pages included, which is ₹5 or $0.05 at the standard rate. POST /credits/quote prices a whole exam before you submit it. Re-evaluating a copy is charged again, so re-evaluate deliberately.
+- Budget per page. A 5-page copy is 5 credits, blank pages included, which is ₹5 in India (excluding GST) or $0.05 elsewhere. POST /credits/quote prices a whole exam before you submit it. Re-evaluating a copy is charged again, so re-evaluate deliberately.
 Before your first real exam, run through the docs’ going-live checklist (keys, quotas and rate limits), and check the roadmap for what is not available yet.
 Where Evalezy fits
 Evalezy handles the reading, grading, annotation and review stages for you, in a dashboard or through the API. Upload a handwritten answer sheet as a PDF, or send typed answers, and get back per-question marks, criteria with reasons, feedback, the student’s answer as read and a red-pen checked PDF , as drafts until you finalize them.
-Same price as the dashboard. 1 credit per page, quoted before grading: ₹1 in India (excluding GST) or $0.01 elsewhere. Typed long answers are 1 credit each and objective answers are free. Failed and cancelled copies are not charged. See pricing .
+One price per page. 1 credit per page, quoted before grading: ₹1 in India (excluding GST) or $0.01 elsewhere. A typed answer counts as 1 page (1 credit) and objective answers are free. Failed and cancelled copies are not charged. See pricing .
 Your rubric, checked when you send it. Send your own criteria or a model answer for each question; criteria that do not add up to the question’s marks are refused, not quietly rescaled. Leave both out and a rubric is generated on the first copy and reused for every candidate, and you can read it back and replace it. See the API page , the API docs and the edtech platforms page .
 
 Book a demo
@@ -8653,7 +8805,7 @@ What does a graded submission return? +
 GET /submissions/{id}/result returns the totals and, for each question, the marks awarded out of the maximum, the marks and a reason for each rubric criterion, feedback, the text Evalezy read from the copy, a confidence from 0 to 1 and a needs_review flag. GET /submissions/{id}/checked-copy downloads the student’s PDF with the marks and notes on it. All marks are drafts until you call finalize.
 
 How is the API billed? +
-In credits, at a fixed price quoted before grading starts: 1 credit per page of a handwritten PDF, blank pages included, and 1 credit per non-blank typed long answer. Objective answers are free. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Credits are bought in the Vacademy dashboard. At the standard rate a page costs ₹1 in India (excluding GST) or $0.01 elsewhere, the same as the dashboard.
+In credits, at a fixed price quoted before grading starts: 1 credit per page of a handwritten PDF, blank pages included, and a typed answer counts as 1 page (1 credit) for each non-blank long answer. Objective answers are free. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Credits are bought in the Vacademy dashboard. 1 credit is 1 page and costs ₹1 in India (excluding GST) or $0.01 elsewhere.
 
 Is there a sandbox or test mode? +
 No. Every key is live and every graded copy is charged. Test with a small exam and one or two short copies. Typed submissions with only objective answers are free, so you can try exam setup and the submission flow without spending credits.
@@ -8870,7 +9022,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
@@ -9172,7 +9324,7 @@ Before you adopt any tool, check what it does with copies it cannot read, and ma
 Where Evalezy fits
 Evalezy checks scanned or photographed handwritten answer sheets and returns each student’s own copy checked in red pen : ticks, crosses, short notes, marks per question and the total circled on the first page. You can see a real checked copy .
 It works the way this guide recommends. One marking scheme per question , which you can read and edit, is used for every copy, and marks are given in half-mark steps. You can upload up to 200 PDFs at a time , one per student. Evalezy reads names and roll numbers and asks you to pick the student whenever a match is unclear. 100 copies take about 2–3 hours on current capacity.
-Marks arrive as a draft. In teacher review you see each answer with its marks, feedback and criteria breakdown, change anything you disagree with, and press Release Result. Each page checked uses 1 credit, credits come with every plan, and unreadable copies are not charged.
+Marks arrive as a draft. In teacher review you see each answer with its marks, feedback and criteria breakdown, change anything you disagree with, and press Release Result. You pay by the page checked, from a yearly plan of pages or pay as you go, and unreadable copies are not charged.
 
 Book a demo
 
@@ -9219,7 +9371,7 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 3-Day Trial
+Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Read
 Guides
 The Evalezy App: Scan and Check Answer Sheets From Your Phone
@@ -9340,9 +9492,9 @@ This matters if you run your own LMS, test platform or app. Ask: whether the API
 Where Evalezy fits
 Evalezy is our AI checking product for handwritten answer sheets. It returns each student’s own copy checked in red pen, with marks per question and the total circled; you can see a real checked copy . Here is how it answers the twelve questions.
 Unreadable copies: a mostly unreadable copy fails with a clear error, is not graded by guesswork and is not charged. Release: marks land as a draft, and students see “Results pending” until a teacher presses Release Result, enforced on the server. Student matching: it reads the name, roll number and class from the first page and never guesses; uncertain matches wait for a teacher to pick the student.
-Price: yearly plans with AI credits included , 1 credit per page checked, plus GST in India. Failed, cancelled and unreadable checks are free; a re-check is charged again. Data: see how we handle answer sheets ; Evalezy does not hold SOC 2 or ISO certification today. Overrides: a mark a teacher edits is never overwritten by a later AI run.
+Price: yearly plans of pages, or pay as you go at ₹1 a page , charged by the page actually checked, plus GST in India. Failed, cancelled and unreadable checks are free; a re-check is charged again. Data: see how we handle answer sheets ; Evalezy does not hold SOC 2 or ISO certification today. Overrides: a mark a teacher edits is never overwritten by a later AI run.
 Consistency: one marking scheme per question , generated once and used for every copy, which you can edit or replace; teacher review shows the criteria breakdown for every answer. Diagrams: judged by their labels and written explanation only, not as drawings. Languages: built and tested on English copies; for anything else, send us samples first.
-Maths: unclear maths lines get a second read by an equation reader, up to four per copy. Time: 1–8 minutes per copy, first results in about 10 minutes, and about 2–3 hours for 100 copies on current capacity, with a bell alert and an email when a batch is done. API: the Evaluation API is live now and is switched on per institute. It takes each copy as an uploaded PDF, not a link, and you poll for results, since webhooks are not available yet. The price per page is the same as the dashboard; the API docs have the details.
+Maths: unclear maths lines get a second read by an equation reader, up to four per copy. Time: 1–8 minutes per copy, first results in about 10 minutes, and about 2–3 hours for 100 copies on current capacity, with a bell alert and an email when a batch is done. API: the Evaluation API is live now and is switched on per institute. It takes each copy as an uploaded PDF, not a link, and you poll for results, since webhooks are not available yet. It is priced at 1 credit a page (₹1 in India, excluding GST, or $0.01 elsewhere); the API docs have the details.
 
 Book a demo
 If you are evaluating tools for a specific setting, our pages for schools , coaching institutes and colleges and universities show how the workflow fits, and our comparison with a general chatbot covers the question we hear most.

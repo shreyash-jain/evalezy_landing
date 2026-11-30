@@ -42,7 +42,7 @@ export const TUTORIALS: Tutorial[] = [
       "Enter your work email and tap Email me a code.",
       "Type the 6-digit code from your inbox and tap Verify email.",
       "Add your name, phone and a password, then your institute, its type, how many teachers, city and state.",
-      "Tap Start trial. You land in the app with free AI credits (1 credit checks 1 page).",
+      "Tap Start trial. You land in the app with free pages to check.",
     ],
   },
   {
@@ -54,7 +54,7 @@ export const TUTORIALS: Tutorial[] = [
       "On the home screen, tap New.",
       "Type the test name and the paper's total marks.",
       "Take photos of the paper, or tap Upload PDF or photos (page 1 first).",
-      "Check the page order and tap Use this page. The credits for reading the paper are shown first.",
+      "Check the page order and tap Use this page. On a plan, reading the paper is included. On the free trial or pay as you go it uses a few pages, shown first.",
       "Tap Create & read the paper. The questions are ready in a few minutes.",
     ],
   },
@@ -79,7 +79,7 @@ export const TUTORIALS: Tutorial[] = [
     steps: [
       "Open your test and scroll to Add copies.",
       "Tap Upload files. Each PDF is one copy; photos picked together make one copy.",
-      "Remove a copy with the bin icon. Pages and credits are shown before you start.",
+      "Remove a copy with the bin icon. The number of pages is shown before you start.",
       "Open Checking settings and add the subject and class / board.",
       "Tap Check copies.",
     ],

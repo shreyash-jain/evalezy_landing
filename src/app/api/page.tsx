@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, Coins, KeyRound, LayoutDashboard, RefreshCw, Shie
 import { PageShell, pageMetadata } from "@/components/PageShell";
 import { ApiTabs, CodeBlock } from "@/components/Interactive";
 import { ENDPOINTS, NOT_YET, SNIPPETS, STATUSES, docsUrl } from "@/content/api";
-import { API_BASE, DOCS_URL, SALES_EMAIL } from "@/lib/site";
+import { API_BASE, DOCS_URL, PRICE_INR, PRICE_USD, SALES_EMAIL } from "@/lib/site";
 import { TickList } from "@/components/Pen";
 
 const PATH = "/api/";
@@ -52,7 +52,7 @@ export default function Page() {
         { q: "Is there a sandbox?", a: "No. Every key is live and every graded copy is billed. Try things with a small exam of one or two short copies; failed and cancelled copies cost nothing." },
         { q: "Are there webhooks?", a: "Not yet; they are on the roadmap. Today you poll GET /submissions?updated_since= with a single worker, which the docs walk through step by step." },
         { q: "What can I upload?", a: "PDFs only, one per answer sheet, up to 50 MB each. Copies up to 40 pages are graded normally; 41 to 80 pages are graded and flagged for review; longer ones are refused before any charge. Phone photos must be combined into a PDF first." },
-        { q: "How is it priced?", a: "1 credit per page of a handwritten PDF, blank pages included, and 1 credit per non-blank typed long answer. Objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged; re-evaluating is charged again." },
+        { q: "How is it priced?", a: `The API counts in credits: 1 credit is 1 page, and a credit costs ₹${PRICE_INR} in India (excluding GST) or $${PRICE_USD} elsewhere. It is 1 credit per page of a handwritten PDF, blank pages included, and a typed answer counts as 1 page (1 credit) for each non-blank long answer. Objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged; re-evaluating is charged again.` },
         { q: "Do teachers have to use my app to review?", a: "No. Exams you create through the API also appear in the institute's Vacademy dashboard, tagged Source: API, where teachers can review and change marks. Their changes show up in your API results." },
         { q: "Which languages are supported?", a: "English answers only for now. Copies in Hindi or another regional language fail with language_not_supported and are not charged." },
       ]}

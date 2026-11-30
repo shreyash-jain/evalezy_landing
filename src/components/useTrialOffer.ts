@@ -14,7 +14,8 @@ export interface Offer {
 const BUILT: Offer = { days: TRIAL_DAYS, credits: TRIAL_CREDITS, plans: PLANS, months: PLAN_MONTHS, extra: EXTRA_CREDIT_INR };
 const count = (n: unknown, fallback: number) => (Number.isInteger(n) && (n as number) >= 0 ? (n as number) : fallback);
 const okPlan = (p: Partial<Plan>): p is Plan =>
-  typeof p?.key === "string" && typeof p?.name === "string" && [p.price_inr, p.credits, p.users].every((n) => Number.isInteger(n));
+  typeof p?.key === "string" && typeof p?.name === "string" && [p.price_inr, p.credits].every((n) => Number.isInteger(n)) &&
+  (p.users == null || Number.isInteger(p.users));
 
 let cached: Promise<Offer> | null = null;
 
@@ -25,7 +26,10 @@ export function useTrialOffer(): Offer {
     cached ??= fetch(OFFER_API)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((o): Offer => {
-        const plans = Array.isArray(o.plans) && o.plans.length > 0 && o.plans.every(okPlan) ? (o.plans as Plan[]) : PLANS;
+        const plans =
+          Array.isArray(o.plans) && o.plans.length > 0 && o.plans.every(okPlan)
+            ? (o.plans as Plan[]).map((p) => ({ ...p, users: p.users ?? null }))
+            : PLANS;
         return {
           days: count(o.trial_days, TRIAL_DAYS),
           credits: count(o.demo_credits, TRIAL_CREDITS),

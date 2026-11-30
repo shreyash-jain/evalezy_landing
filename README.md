@@ -37,7 +37,7 @@ on `main` (1 Oct 2026) and, for the API, from the live docs at https://docs.eval
 
 | What | Where |
 |---|---|
-| Site constants (price, WhatsApp, email, booking URL, login URL, API base, docs URL) | `src/lib/site.ts` |
+| Site constants (plans and pricing rules, OnSite add-on, WhatsApp, email, booking URL, login URL, API base, docs URL) | `src/lib/site.ts` |
 | Hand-written pages registry (titles + meta descriptions) | `PAGES` in `src/lib/site.ts` |
 | Every URL (sitemap + llms-full) | `src/lib/routes.ts` |
 | Audience pages `/for/<slug>/` (6) | `src/content/audiences.ts` → `src/app/for/[slug]` |
@@ -56,7 +56,7 @@ on `main` (1 Oct 2026) and, for the API, from the live docs at https://docs.eval
 
 SEO: every page has its own title, description, canonical and Open Graph tags, plus BreadcrumbList JSON-LD and, where it
 fits, FAQPage / HowTo / Product / ImageGallery / BlogPosting schema. Organization, WebSite and SoftwareApplication (with
-the ₹1 and $0.01 offers) are in `src/app/layout.tsx`.
+one offer per plan, pay as you go at ₹1 a page, and the API's $0.01 price outside India) are in `src/app/layout.tsx`.
 
 ## Brand
 
@@ -102,16 +102,15 @@ was created on 1 Oct 2026 to verify the audience. Delete it in Audience Manager.
 
 ## Before launch (owner to-dos)
 
-1. **Pricing vs billing.** The site says ₹1 / $0.01 per page. On 1 Oct 2026 the dashboard still bills
-   **1 + 0.2 credits per question per copy**; per-page billing lives only on `feat/copy-check-edit-and-per-page-credits`.
-   Move the rate card (`ai_tool_pricing.copy_check_evaluation`) to per page before ads go live, or customers will be
-   charged differently from what the site says. The API already charges per page (1 credit per handwritten page,
-   1 per non-blank typed long answer, objective answers free; https://docs.evalezy.com/platform/pricing). The docs say
-   credits are bought in the Vacademy dashboard and send developers to evalezy.com/pricing for the price of a credit,
-   so ₹1 / $0.01 per page there means ₹1 / $0.01 per credit: confirm that is what a credit costs. Also confirm:
-   everything else included (question paper import etc.), typed answers "priced per answer, ask us" (the API publishes
-   1 credit per non-blank long answer), GST exclusive, and the Volume tier promises (1,00,000+ pages/month, invoice
-   billing, named contact, help with schemes).
+1. **Pricing vs billing.** The site states the pricing the owner set on 30 Nov 2026 (`docs/PRODUCT_FACTS.md` →
+   "Pricing"): yearly plans that are pools of pages (Starter ₹25,000 / 35,000 pages up to Scale ₹5,00,000 /
+   11,00,000 pages, Enterprise from ₹10,00,000), pay as you go at ₹1 a page from 500 pages, billing by the page
+   actually checked with blank pages not counted, 20% carry-over on renewal, extra pages at the plan's per-page price
+   + 15%, a 7-day trial with 60 pages, and OnSite as an add-on (kit ₹49,000 once; visits ₹15,000 a day or 5 days for
+   ₹60,000). All prices exclude 18% GST. Before ads go live, confirm the app's checkout and billing do the same,
+   or customers will be charged differently from what the site says. The API is separate: it charges in credits
+   (1 credit per handwritten page, blank pages included; 1 per non-blank typed long answer; objective answers free;
+   https://docs.evalezy.com/platform/pricing), and 1 credit = 1 page = ₹1 in India (excluding GST) or $0.01 elsewhere.
 2. **API.** The Evaluation API is live (v1, launched 2 Oct 2026) at `https://api.evalezy.com/v1`, documented at
    https://docs.evalezy.com. The docs are the source of truth: `src/content/api.ts`, the `/api/` page and the API
    section of `docs/PRODUCT_FACTS.md` copy their endpoints, statuses, limits and prices from them. Keep all three in step

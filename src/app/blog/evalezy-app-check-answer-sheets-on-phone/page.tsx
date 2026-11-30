@@ -13,7 +13,7 @@ export default function Page() {
         "The Evalezy app is on the App Store for iPhone (Android coming soon). It puts Evalezy’s copy checking on a phone: no scanner, no laptop.",
         "Four steps: create or pick the test, scan each student’s copy with the camera (or pick PDFs), check them all, and download the checked copies as one zip.",
         "Each copy’s photos become one PDF; Evalezy reads the student’s name, matches the copy and checks it, the same as in the dashboard.",
-        "Same login, same tests and the same credits as the dashboard: 1 credit per page checked. Failed and unreadable copies are free.",
+        "Same login, same tests and the same pages as the dashboard: you pay by the page checked. Failed and unreadable copies are free.",
         "You can now create the test from the question paper and set the AI’s pen in the app; reviewing and releasing marks stays in the Evalezy dashboard.",
       ]}
       toc={[
@@ -30,7 +30,7 @@ export default function Page() {
         },
         {
           q: "Does the app cost extra?",
-          a: "No. It uses the same account, plan and credits as the dashboard: 1 credit per page checked. Failed, stopped and unreadable copies are free.",
+          a: "No. It uses the same account, plan and pages as the dashboard: you pay by the page checked. Failed, stopped and unreadable copies are free.",
         },
         {
           q: "Can I create a test or release results from the app?",
@@ -62,7 +62,7 @@ export default function Page() {
       <h2 id="what">What the app does</h2>
       <p>
         The app is Evalezy’s copy-checking flow in your pocket. It uses the same login, the same tests and the same
-        credits as the dashboard, and starts exactly the same check: Evalezy reads each student’s name and roll number,
+        pages as the dashboard, and starts exactly the same check: Evalezy reads each student’s name and roll number,
         matches the copy to the class list, marks every answer against one scheme per question and writes the result
         back onto the copy in red pen.
       </p>
@@ -113,7 +113,7 @@ export default function Page() {
           ["Run the AI check, see progress, match students", "Yes", "Yes"],
           ["Review and edit marks, release results", "No (do it in the dashboard)", "Yes"],
           ["Download checked copies", "Yes, as one zip", "Yes"],
-          ["Credits", "1 credit per page", "1 credit per page"],
+          ["Price", "By the page checked", "By the page checked"],
         ]}
       />
 

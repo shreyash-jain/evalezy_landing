@@ -146,7 +146,7 @@ export default function Page() {
           Evalezy checks scanned or phone-photographed copies and returns each student’s own copy{" "}
           <Link href="/checked-copy/">marked in a teacher-like pen</Link>. Every mark waits for{" "}
           <Link href="/teacher-review/">teacher review</Link>; edited marks are never overwritten, and results reach
-          students only when you release them. 1 credit per page; failed and unreadable copies are free. See{" "}
+          students only when you release them. You pay by the page checked; failed and unreadable copies are free. See{" "}
           <Link href="/pricing/">pricing</Link>.
         </p>
       </WhereEvalezyFits>
