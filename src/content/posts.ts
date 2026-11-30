@@ -92,6 +92,17 @@ export const POSTS: Post[] = [
     pages: ["/pricing/", "/onsite/", "/faq/"],
   },
   {
+    slug: "ai-copy-checking-price-per-page",
+    title: "AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan",
+    seoTitle: "AI Copy Checking Price per Page and per Copy (2026)",
+    description: `What AI answer sheet checking costs per page (${PAGE_LOW} to ${perPageText(EXTRA_CREDIT_INR)}) and per copy, what counts as a page, worked plan examples, and when pay as you go beats a plan.`,
+    category: "AI checking",
+    published: "2026-11-30",
+    readMins: 7,
+    keywords: ["AI copy checking price per page", "answer sheet checking cost per copy", "AI answer sheet evaluation cost", "copy checking software price", "AI grading cost per page", "Evalezy pay as you go", "how much does AI copy checking cost"],
+    pages: ["/pricing/", "/faq/", "/copy-checking-software/"],
+  },
+  {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
     title: "Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works",
     seoTitle: "ChatGPT vs AI Copy Checker for Answer Sheets (2026)",
