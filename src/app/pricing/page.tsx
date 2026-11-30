@@ -33,7 +33,7 @@ export const metadata = pageMetadata(PATH);
 
 const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 const num = (n: number) => Math.round(n).toLocaleString("en-IN");
-const paise = (n: number) => perPageText(Math.round(n * 100) / 100);
+const paise = (n: number) => perPageText(n);
 /** "~140", "~3,400": students a plan covers, to the nearest ten (rounded down to fifty from a thousand up). */
 const students = (pages: number, perStudent: number) => {
   const n = pages / perStudent;

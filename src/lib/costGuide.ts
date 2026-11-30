@@ -16,7 +16,7 @@ const oneDecimal = (n: number) => String(Math.round(n * 10) / 10);
 export const approx = (n: number) =>
   n >= 1e7 ? `₹${oneDecimal(n / 1e7)} crore` : n >= 1e5 ? `₹${oneDecimal(n / 1e5)} lakh` : inr(Math.round(n / 100) * 100);
 /** ₹0.55, ₹5.45, ₹1: a price with paise. */
-export const paise = (n: number) => perPageText(Math.round(n * 100) / 100);
+export const paise = (n: number) => perPageText(n);
 
 /** What a plan holder pays for one extra page: the plan's own price plus the top-up markup, never above pay as you go. */
 export const topUpRate = (p: Plan) => Math.min(EXTRA_CREDIT_INR, Math.round(perPage(p) * (100 + TOP_UP_MARKUP_PERCENT) * 100) / 10000);
