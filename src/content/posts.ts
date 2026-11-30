@@ -55,6 +55,17 @@ export const POSTS: Post[] = [
     pages: ["/pricing/", "/for/colleges-universities/"],
   },
   {
+    slug: "test-series-copy-checking-cost-coaching-institutes",
+    title: "Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student",
+    seoTitle: "Test Series Checking Cost for Coaching Institutes",
+    description: "What checking a coaching test series costs per test and per student: weekly tests, UPSC mains mocks and multi-centre batches, vs faculty time and turnaround.",
+    category: "Guides",
+    published: "2026-11-30",
+    readMins: 7,
+    keywords: ["test series checking cost", "coaching institute copy checking", "cost of checking answer sheets per student", "UPSC mains test series evaluation cost", "copy checker for coaching institute", "AI checking for coaching tests", "weekly test checking"],
+    pages: ["/pricing/", "/for/coaching-institutes/", "/for/upsc-answer-writing/"],
+  },
+  {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
     title: "Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works",
     seoTitle: "ChatGPT vs AI Copy Checker for Answer Sheets (2026)",
