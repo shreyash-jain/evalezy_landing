@@ -290,6 +290,8 @@ export default function Page() {
           ["Reading names and matching copies to students", "No"],
           ["Teacher edits to marks and remarks", "No"],
           ["A re-check of a copy", "Yes, again: it is a fresh check that replaces the marks"],
+          ["Reading a question paper", "Free on a yearly plan; on pay as you go and the trial, a few pages (shown before it starts)"],
+          ["AI reports for students and the class", "Free on a yearly plan; on pay as you go and the trial they use pages (10 for a class report)"],
         ]}
       />
 
