@@ -66,6 +66,17 @@ export const POSTS: Post[] = [
     pages: ["/pricing/", "/for/coaching-institutes/", "/for/upsc-answer-writing/"],
   },
   {
+    slug: "teacher-time-checking-answer-sheets-salary-cost",
+    title: "How Many Hours Teachers Spend Checking Copies, and What That Time Costs",
+    seoTitle: "Teacher Hours Spent Checking Copies: The Salary Cost",
+    description: "How many hours teachers spend checking answer sheets, what that time costs at Indian teacher salaries, and how much AI checking gives back after review.",
+    category: "Guides",
+    published: "2026-11-30",
+    readMins: 8,
+    keywords: ["teacher time checking answer sheets", "hours teachers spend checking copies", "teacher salary per hour India", "cost of checking answer sheets", "KV teacher salary per hour", "teacher workload copy checking", "AI checking time saved"],
+    pages: ["/pricing/", "/compare/manual-checking/", "/teacher-review/"],
+  },
+  {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
     title: "Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works",
     seoTitle: "ChatGPT vs AI Copy Checker for Answer Sheets (2026)",
