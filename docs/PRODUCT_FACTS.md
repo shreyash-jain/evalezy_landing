@@ -181,7 +181,8 @@ The Evalezy app (`io.evalezy.app`) is the dashboard's copy-checking flow in a ph
 
 - **iPhone: live on the App Store since 7 Nov 2026** as "Evalezy: AI Copy Checking":
   https://apps.apple.com/in/app/evalezy-ai-copy-checking/id6831890999 (iPhone only).
-- **Android: in closed testing on Google Play, not public yet.** Say "Android coming soon"; never link a Play page.
+- **Android: live on Google Play since 30 Nov 2026** as "Evalezy":
+  https://play.google.com/store/apps/details?id=io.evalezy.app
 - Web: the same app runs at https://evalezy.vacademy.io (sign in or start the free trial there).
 
 | Claim the site may make | Source |

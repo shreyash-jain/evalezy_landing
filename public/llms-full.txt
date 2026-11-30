@@ -8,7 +8,7 @@ Generated 2026-11-30 from https://evalezy.com. Short summary: https://evalezy.co
 # Evalezy: AI Copy Checking for Handwritten Answer Sheets
 URL: https://evalezy.com/
 
-New The Evalezy app is now on iPhone
+New The Evalezy app is now on iPhone and Android
 AI copy checking software
 
 # Handwritten copies, checked by AI in a teacher's red pen.
@@ -313,7 +313,7 @@ Question papers, OMR, LMS and analytics in one suite | No: Evalezy focuses on ch
 
 Evalezy vs Acadine, in full Best AI copy checking software 2026 All comparisons
 
-Evalezy app · Now on iPhone
+Evalezy app · iPhone and Android
 
 ## No scanner? Check the whole class from your phone.
 Photograph each student's copy, tap Next student, and send the class for checking. Every copy is matched to its student and comes back checked in red pen, ready to share as one zip. Same login, same plan and pages.
@@ -323,6 +323,7 @@ Photograph each student's copy, tap Next student, and send the class for checkin
 - 3 Check them all Names read, students matched
 - 4 Share checked copies One zip to WhatsApp, Drive or email
 See the app Use cases
+Download on the App Store Get it on Google Play
 
 Evaluation API
 
@@ -1246,11 +1247,12 @@ URL: https://evalezy.com/app/
 
 - Home
 - / Evalezy mobile app
-Evalezy app · Now on iPhone
+Evalezy app · iPhone and Android
 
 # Check a whole class’s copies from your phone.
-No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same pages as the dashboard. On the App Store for iPhone; Android coming soon.
-Book a demo Download on the App Store
+No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same pages as the dashboard. On the App Store for iPhone and on Google Play for Android.
+Book a demo
+Download on the App Store Get it on Google Play
 
 How it works
 
@@ -1272,8 +1274,9 @@ Point the camera at each page and tap the shutter; tap Next student before the n
 ### Every copy comes back checked.
 Evalezy reads the name and roll number, matches the copy to the student and checks every answer. The student’s own copy comes back in red pen with the total circled. Download them all as one zip.
 
-Download on the App Store Start 7-day free trial
-iPhone now. Android is in testing and coming soon.
+Download on the App Store Get it on Google Play
+Start 7-day free trial
+On iPhone and Android. Or use the same app in the browser at evalezy.vacademy.io.
 
 Use cases
 
@@ -1317,7 +1320,7 @@ Acadine’s column is read from acadine.ai and docs.acadine.ai on 29 October 202
 
 ## Frequently asked questions
 Where can I download it? +
-On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon. On any phone or computer you can also use the same app in the browser at evalezy.vacademy.io.
+On the App Store for iPhone, as “Evalezy: AI Copy Checking”, and on Google Play for Android, as “Evalezy”. On any phone or computer you can also use the same app in the browser at evalezy.vacademy.io.
 
 Can I try it free? +
 Yes. Start a 7-day free trial from the app or the website: 1 teacher, 60 free pages, no card. Sign up with Google on the web, or with your email and a one-time code.
@@ -2377,7 +2380,7 @@ URL: https://evalezy.com/tutorials/
 Video tutorials
 
 # Learn Evalezy in two minutes.
-Short videos with voice and captions for every step: sign up, create a test from the question paper, add the copies, check them with AI and download the checked copies. The same steps work on the website and in the iPhone app.
+Short videos with voice and captions for every step: sign up, create a test from the question paper, add the copies, check them with AI and download the checked copies. The same steps work on the website and in the iPhone and Android app.
 Book a demo Start free trial
 
 The full flow
@@ -2712,7 +2715,7 @@ Pick the pen Evalezy writes with before checking: 8 handwritings, red, blue, gre
 Guides
 
 ## The Evalezy App: Scan and Check Answer Sheets From Your Phone
-The Evalezy app, now on iPhone: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.
+The Evalezy app, on iPhone and Android: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.
 29 Oct 2026 · 6 min read
 Case studies
 
@@ -2880,7 +2883,7 @@ Can we fix the checked copy after changing marks? +
 Yes. After you change marks, remarks or pen notes in review, press Update checked copy. The PDF is drawn again with your corrections; everything else stays where it was. You can keep the original pen or pick another for that copy.
 
 Is there a mobile app? +
-Yes. The Evalezy app is on the App Store for iPhone; Android is coming soon. Create a test from the question paper, scan copies with the camera, check the whole class and share the checked copies as one zip.
+Yes. The Evalezy app is on the App Store for iPhone and on Google Play for Android. Create a test from the question paper, scan copies with the camera, check the whole class and share the checked copies as one zip.
 
 Can teachers change the AI's marks? +
 Yes, any mark on any question. The review screen shows the student's answer as read, the AI's feedback and the criteria breakdown. A mark a teacher edits is never overwritten, even if the copy is checked again.
@@ -4722,7 +4725,7 @@ Is Evalezy an Acadine alternative? +
 For checking handwritten answer sheets in English, yes: Evalezy marks every answer against a scheme per question, returns the student's own copy checked in red pen, matches copies to students by name and roll number and keeps the teacher in charge of release, with published prices. If you want one suite for question papers, OMR, online tests, analytics and a branded app, or need Hindi answers checked, Acadine covers more of that today.
 
 Does Evalezy have a mobile app like Acadine? +
-They are different apps. Acadine's app is a white-label app for students, teachers and admins. The Evalezy app, on iPhone now with Android coming soon, is a checking tool: a teacher scans each copy with the phone camera or picks PDFs, runs the AI check for the whole batch and downloads the checked copies. Students still get their checked copy by email when you release results.
+They are different apps. Acadine's app is a white-label app for students, teachers and admins. The Evalezy app, on iPhone and Android, is a checking tool: a teacher scans each copy with the phone camera or picks PDFs, runs the AI check for the whole batch and downloads the checked copies. Students still get their checked copy by email when you release results.
 
 Can I use both? +
 Yes. Some institutes keep their institute platform for timetables, tests and analytics and send handwritten copies to a specialist checker. Evalezy's Evaluation API takes each copy as a PDF and returns marks per question, reasons and the checked copy PDF, as drafts your teachers finalize.
@@ -5704,7 +5707,7 @@ Record the minutes per copy teachers spend in review, exam by exam. That is your
 
 ## What the price does not cover
 
-- Scanning. Copies go in as PDFs or phone photos, from a scanner or the Evalezy app (iPhone now, Android coming soon). For a printer that scans and prints the checked copies, Evalezy OnSite is an add-on kit at ₹49,000 once (+ GST).
+- Scanning. Copies go in as PDFs or phone photos, from a scanner or the Evalezy app (iPhone and Android). For a printer that scans and prints the checked copies, Evalezy OnSite is an add-on kit at ₹49,000 once (+ GST).
 - Teacher review time. It is in the hours above, not in the price.
 - Hindi and regional-language answers. Evalezy is built and tested on English copies. For other languages, send us samples first.
 - Drawings. Maps and diagrams are judged by their labels and written explanation, not as drawings, so teachers should look at those answers closely in review.
@@ -5981,7 +5984,7 @@ With Evalezy, the first results appear in about 10 minutes and 100 copies take a
 - Diagrams and maps: judged by their labels and written explanation, not as drawings.
 Comparing tools for UPSC answer evaluation? Read UPSC AI answer evaluation apps compared . For the same cost maths for schools and colleges, see what AI copy checking costs a school and answer script evaluation cost for colleges ; for the faculty-hour maths in detail, teacher time spent checking copies and what it costs .
 Where Evalezy fits
-You upload up to 200 PDFs at a time , one per student, or photograph copies in the Evalezy app (iPhone now, Android coming soon). Evalezy reads each name and roll number, matches the copy to your batch and asks you to pick when a match is unclear.
+You upload up to 200 PDFs at a time , one per student, or photograph copies in the Evalezy app (iPhone and Android). Evalezy reads each name and roll number, matches the copy to your batch and asks you to pick when a match is unclear.
 Each answer is marked against one marking scheme per question , in half-mark steps, on the student’s own copy in red pen. Marks stay a draft until faculty release them in review , and a mark a teacher edits is never overwritten by a later AI run.
 
 Book a demo
@@ -7825,7 +7828,7 @@ If you signed up with email, you set these once and use them to log in on the we
 - 3 Add your details
 A few details about you and your institute, and your trial account is ready.
 
-On iPhone you can also get the Evalezy app from the App Store and sign up there; Android is coming soon.
+You can also get the Evalezy app from the App Store on iPhone or Google Play on Android, and sign up there.
 
 ## Day 1: check one real test
 Pick a test you have already given, ideally one with a mix of short and long answers, and 5–10 student copies.
@@ -7896,7 +7899,7 @@ How many copies can I check in the trial? +
 You get 60 free pages: about 5 copies of 12 pages, or about 8 copies of 7 pages. Blank pages are not counted, and failed and unreadable copies do not count.
 
 Can I sign up on my phone? +
-Yes. Sign up on the web or in the Evalezy app (on the App Store for iPhone; Android is coming soon). Continue with Google is available on the web; in the app, sign up with your email.
+Yes. Sign up on the web or in the Evalezy app (on the App Store for iPhone and on Google Play for Android). Continue with Google is available on the web; in the app, sign up with your email.
 
 What happens to my checked copies when the trial ends? +
 Uploads stop, and your reports stay available for 30 days, so you can still look at the marks and download the checked copies while you decide on a plan.
@@ -8344,20 +8347,20 @@ URL: https://evalezy.com/blog/evalezy-app-check-answer-sheets-on-phone/
 Guides
 
 # The Evalezy App: Scan and Check Answer Sheets From Your Phone
-The Evalezy app, now on iPhone: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.
+The Evalezy app, on iPhone and Android: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.
 By the Evalezy team · Updated 30 November 2026· 6 min read
 
 ## Key takeaways
 
-- The Evalezy app is on the App Store for iPhone (Android coming soon). It puts Evalezy’s copy checking on a phone: no scanner, no laptop.
+- The Evalezy app is on the App Store for iPhone and on Google Play for Android. It puts Evalezy’s copy checking on a phone: no scanner, no laptop.
 - Four steps: create or pick the test, scan each student’s copy with the camera (or pick PDFs), check them all, and download the checked copies as one zip.
 - Each copy’s photos become one PDF; Evalezy reads the student’s name, matches the copy and checks it, the same as in the dashboard.
 - Same login, same tests and the same pages as the dashboard: you pay by the page checked. Failed and unreadable copies are free.
 - You can now create the test from the question paper and set the AI’s pen in the app; reviewing and releasing marks stays in the Evalezy dashboard.
 
 The pile of copies after a test usually sits in a staff room, not next to a scanner. The Evalezy app is built for that moment: a teacher takes photos of each student’s copy on their phone, sends the whole class for AI checking, and gets every copy back checked in red pen.
-Now on iPhone
-The Evalezy app is live on the App Store for iPhone. Android is in testing and coming soon. Try it free for 7 days with no card: start your trial .
+Now on iPhone and Android
+The Evalezy app is live on the App Store for iPhone and on Google Play for Android. Try it free for 7 days with no card: start your trial .
 
 ## What the app does
 The app is Evalezy’s copy-checking flow in your pocket. It uses the same login, the same tests and the same pages as the dashboard, and starts exactly the same check: Evalezy reads each student’s name and roll number, matches the copy to the class list, marks every answer against one scheme per question and writes the result back onto the copy in red pen.
@@ -8417,7 +8420,7 @@ Book a demo
 
 ## Frequently asked questions
 Where can I download the Evalezy app? +
-On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon; until then, Android users can use the same app in the browser at evalezy.vacademy.io.
+On the App Store for iPhone, as “Evalezy: AI Copy Checking”, and on Google Play for Android, as “Evalezy”. You can also use the same app in the browser at evalezy.vacademy.io.
 
 Does the app cost extra? +
 No. It uses the same account, plan and pages as the dashboard: you pay by the page checked. Failed, stopped and unreadable copies are free.

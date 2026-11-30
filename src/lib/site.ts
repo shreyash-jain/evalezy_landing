@@ -32,8 +32,10 @@ export const TRIAL_DAYS: number = trialOffer.trial_days;
 /** 1 credit checks 1 handwritten page. */
 export const TRIAL_CREDITS: number = trialOffer.demo_credits;
 export const OFFER_API = "https://backend-stage.vacademy.io/admin-core-service/public/product/v1/evalezy/offer";
-/** Evalezy app on the App Store (iPhone, live 7 Nov 2026). Android is in closed testing: no Play link yet. */
+/** Evalezy app on the App Store (iPhone, live 7 Nov 2026), listed as "Evalezy: AI Copy Checking". */
 export const APP_STORE_URL = "https://apps.apple.com/in/app/evalezy-ai-copy-checking/id6831890999";
+/** Evalezy app on Google Play (Android, public since 30 Nov 2026), listed as "Evalezy". */
+export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=io.evalezy.app";
 export interface Plan {
   key: string;
   name: string;
@@ -147,7 +149,7 @@ export const PAGES: SitePage[] = [
   { path: "/marking-scheme/", label: "AI marking scheme", group: "product", title: "AI Marking Scheme Generator or Your Own Rubric", description: "Evalezy drafts a marking scheme for every question, with criteria that add up to the marks. Edit it, replace it or add a model answer. One scheme for all." },
   { path: "/teacher-review/", label: "Teacher review & release", group: "product", title: "Teacher Review: Approve AI Marks Before Release", description: "AI marks land as a draft. Teachers see each answer, the feedback and the criteria, change any mark, then release results. Edited marks are never overwritten." },
   { path: "/typed-answers/", label: "Typed essays & long answers", group: "product", title: "AI Essay Grading for Online Long-Answer Questions", description: "Evalezy also grades essays, letters and emails typed in an online test, on format, content, organisation and language, with word limits and a teacher review." },
-  { path: "/app/", label: "Evalezy mobile app", group: "product", title: "Evalezy App: Check Answer Sheets on Your Phone", description: "The Evalezy app, on iPhone now and Android soon: create the test from the paper, photograph each copy, check the class with AI and share the checked copies." },
+  { path: "/app/", label: "Evalezy mobile app", group: "product", title: "Evalezy App: Check Answer Sheets on Your Phone", description: "The Evalezy app for iPhone and Android: create the test from the paper, photograph each copy, check the class with AI and share the checked copies." },
   { path: "/onsite/", label: "Evalezy OnSite", group: "product", title: "Evalezy OnSite: A Printer That Scans, AI Checks and Prints Copies", description: `Evalezy OnSite: an all-in-one printer for your school, added to any Evalezy plan for ₹${ONSITE.kit_inr.toLocaleString("en-IN")} once + GST. Scan answer sheets, Evalezy checks them, print the red-pen copies.` },
   { path: "/api/", label: "Evaluation API", group: "product", title: "Answer Sheet Evaluation API for Developers", description: "Grade handwritten copies and typed long answers from your own exam system: upload PDFs, read question-wise marks and the checked copy. Docs at docs.evalezy.com." },
   { path: "/pricing/", label: "Pricing", group: "product", title: `Pricing: Plans From ₹${cheapestPlan().price_inr.toLocaleString("en-IN")} a ${planPeriod()[0].toUpperCase()}${planPeriod().slice(1)}, or ₹${EXTRA_CREDIT_INR} a Page`, description: `Evalezy yearly plans include a pool of pages: ${PLANS.map((p) => `${p.name} ₹${p.price_inr.toLocaleString("en-IN")} for ${p.credits.toLocaleString("en-IN")} pages`).join(", ")}. Or pay as you go at ₹${EXTRA_CREDIT_INR} a page. Free ${TRIAL_DAYS}-day trial.` },

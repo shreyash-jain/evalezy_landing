@@ -17,6 +17,7 @@ import { COPY, count } from "@/content/sideBySide";
 import { ClientMarquee } from "@/components/ClientLogos";
 import { PhoneMock } from "@/components/AppMock";
 import { OnsiteCard } from "@/components/Onsite";
+import { StoreBadges } from "@/components/StoreBadges";
 
 const inrStr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 
@@ -63,7 +64,7 @@ export default function Home() {
             <div>
             <Link href="/app/" className="inline-flex animate-lift items-center gap-2 rounded-full border border-pen/30 bg-white px-3 py-1 text-sm font-semibold text-pen-700 hover:border-pen">
               <span className="rounded-full bg-pen px-2 py-0.5 text-[0.7rem] font-bold uppercase tracking-wide text-white">New</span>
-              The Evalezy app is now on iPhone <ArrowRight className="h-3.5 w-3.5" />
+              The Evalezy app is now on iPhone and Android <ArrowRight className="h-3.5 w-3.5" />
             </Link>
             </div>
             <p className="eyebrow mt-6 animate-lift">AI copy checking software</p>
@@ -393,7 +394,7 @@ export default function Home() {
       <section className="relative overflow-hidden border-y border-line bg-white">
         <div className="wrap grid gap-12 py-20 md:py-28 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
-            <p className="eyebrow">Evalezy app · Now on iPhone</p>
+            <p className="eyebrow">Evalezy app · iPhone and Android</p>
             <h2 className="h-section mt-3 text-ink">No scanner? Check the whole class from your phone.</h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
               Photograph each student&apos;s copy, tap Next student, and send the class for checking. Every copy is matched
@@ -419,6 +420,7 @@ export default function Home() {
               <Link href="/app/" className="btn btn-ink">See the app <ArrowRight className="h-4 w-4" /></Link>
               <Link href="/blog/evalezy-app-check-answer-sheets-on-phone/" className="btn btn-outline">Use cases</Link>
             </div>
+            <StoreBadges className="mt-5" />
           </div>
           <PhoneMock />
         </div>

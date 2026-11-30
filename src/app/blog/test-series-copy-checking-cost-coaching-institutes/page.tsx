@@ -210,7 +210,7 @@ export default function Page() {
       <WhereEvalezyFits>
         <p>
           You <Link href="/bulk-upload/">upload up to 200 PDFs at a time</Link>, one per student, or photograph copies in
-          the <Link href="/app/">Evalezy app</Link> (iPhone now, Android coming soon). Evalezy reads each name and roll
+          the <Link href="/app/">Evalezy app</Link> (iPhone and Android). Evalezy reads each name and roll
           number, matches the copy to your batch and asks you to pick when a match is unclear.
         </p>
         <p>

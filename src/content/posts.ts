@@ -260,7 +260,7 @@ export const POSTS: Post[] = [
     slug: "evalezy-app-check-answer-sheets-on-phone",
     title: "The Evalezy App: Scan and Check Answer Sheets From Your Phone",
     seoTitle: "Check Answer Sheets on Your Phone: Evalezy App",
-    description: "The Evalezy app, now on iPhone: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.",
+    description: "The Evalezy app, on iPhone and Android: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.",
     updated: "2026-11-30",
     category: "Guides",
     published: "2026-10-29",

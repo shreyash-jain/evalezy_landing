@@ -4,7 +4,8 @@ import { PhoneMock } from "@/components/AppMock";
 import { AppScrollDemo } from "@/components/AppScrollDemo";
 import { TickList } from "@/components/Pen";
 import { JsonLd } from "@/components/JsonLd";
-import { SITE, APP_STORE_URL, signupHref, TRIAL_CREDITS, TRIAL_DAYS } from "@/lib/site";
+import { StoreBadges } from "@/components/StoreBadges";
+import { SITE, APP_STORE_URL, PLAY_STORE_URL, signupHref, TRIAL_CREDITS, TRIAL_DAYS } from "@/lib/site";
 
 const PATH = "/app/";
 export const metadata = pageMetadata(PATH);
@@ -30,13 +31,14 @@ export default function Page() {
   return (
     <PageShell
       path={PATH}
-      eyebrow="Evalezy app · Now on iPhone"
+      eyebrow="Evalezy app · iPhone and Android"
       h1="Check a whole class’s copies from your phone."
-      lede="No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same pages as the dashboard. On the App Store for iPhone; Android coming soon."
+      lede="No scanner, no laptop. Photograph each student’s copy, send the class for AI checking, and get every copy back checked in red pen, ready to share. Same login, same tests and the same pages as the dashboard. On the App Store for iPhone and on Google Play for Android."
       visual={<PhoneMock />}
-      secondary={{ href: APP_STORE_URL, label: "Download on the App Store", track: "app_store" }}
+      secondary={null}
+      heroExtra={<StoreBadges className="mt-5" />}
       faqs={[
-        { q: "Where can I download it?", a: "On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon. On any phone or computer you can also use the same app in the browser at evalezy.vacademy.io." },
+        { q: "Where can I download it?", a: "On the App Store for iPhone, as “Evalezy: AI Copy Checking”, and on Google Play for Android, as “Evalezy”. On any phone or computer you can also use the same app in the browser at evalezy.vacademy.io." },
         { q: "Can I try it free?", a: `Yes. Start a ${TRIAL_DAYS}-day free trial from the app or the website: 1 teacher, ${TRIAL_CREDITS} free pages, no card. Sign up with Google on the web, or with your email and a one-time code.` },
         { q: "Does it cost extra?", a: "No. The app uses your institute’s Evalezy plan and pages, the same as the dashboard: you are charged for the pages actually checked, and blank pages are not counted. Failed, stopped and unreadable copies are free." },
         { q: "Can I create the test in the app?", a: "Yes. Tap New, give the test a name and total marks, and add the question paper as a PDF or photos. Evalezy reads it into questions; you check them and switch on AI checking. Reviewing, editing and releasing marks happen in the Evalezy dashboard." },
@@ -51,12 +53,12 @@ export default function Page() {
           "@context": "https://schema.org",
           "@type": "MobileApplication",
           name: "Evalezy",
-          operatingSystem: "iOS",
-          installUrl: APP_STORE_URL,
-          downloadUrl: APP_STORE_URL,
+          operatingSystem: "iOS, Android",
+          installUrl: [APP_STORE_URL, PLAY_STORE_URL],
+          downloadUrl: [APP_STORE_URL, PLAY_STORE_URL],
           offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
           applicationCategory: "EducationalApplication",
-          description: "AI copy checking on your phone: create the test from the question paper, scan students' handwritten answer copies with the camera, check the whole class with AI and download the checked copies. iPhone now, Android coming soon.",
+          description: "AI copy checking on your phone: create the test from the question paper, scan students' handwritten answer copies with the camera, check the whole class with AI and download the checked copies. On iPhone and Android.",
           url: `${SITE}${PATH}`,
           publisher: { "@type": "Organization", name: "Evalezy", url: SITE },
         }}
@@ -68,11 +70,11 @@ export default function Page() {
         <div className="mt-6 lg:mt-0">
           <AppScrollDemo />
         </div>
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-          <a href={APP_STORE_URL} className="btn btn-ink" rel="noopener" data-track="app_store">Download on the App Store</a>
-          <a href={signupHref()} className="btn btn-outline" data-track="trial_app_page">Start {TRIAL_DAYS}-day free trial</a>
+        <div className="mt-10 flex flex-wrap items-center gap-3">
+          <StoreBadges />
+          <a href={signupHref()} className="btn btn-outline btn-lg" data-track="trial_app_page">Start {TRIAL_DAYS}-day free trial</a>
         </div>
-        <p className="mt-3 text-sm text-slate-500">iPhone now. Android is in testing and coming soon.</p>
+        <p className="mt-3 text-sm text-slate-500">On iPhone and Android. Or use the same app in the browser at evalezy.vacademy.io.</p>
       </section>
 
       <section className="border-y border-line bg-white">

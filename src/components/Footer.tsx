@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
+import { StoreBadges } from "./StoreBadges";
 import { AUDIENCES } from "@/content/audiences";
 import { COMPARISONS } from "@/content/comparisons";
 import { PRODUCT_NAV } from "@/lib/nav";
@@ -69,6 +70,8 @@ export function Footer() {
               <a href={whatsappHref()} className="hover:text-ink" data-track="whatsapp" rel="noopener" target="_blank">WhatsApp {WHATSAPP_DISPLAY}</a>
             </li>
           </ul>
+          <p className="mt-8 text-sm font-bold text-ink">Get the Evalezy app</p>
+          <StoreBadges size="sm" className="mt-3" />
         </div>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
           {cols.map((c) => (
