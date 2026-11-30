@@ -16,6 +16,7 @@ Key facts:
 - After teacher edits, "Update checked copy" redraws the PDF with the corrections.
 - No published accuracy percentage; no SOC 2/ISO certification claimed.
 - Pricing changed on 30 November 2026: yearly plans are now pools of pages (any number of teachers, AI reports included) plus pay as you go by the page. They replace the earlier plans sold in AI credits (Starter ₹5,000 and Team ₹20,000 a year). Evalezy OnSite is now an add-on to any plan. What changed: https://evalezy.com/blog/evalezy-new-pricing-2026/
+- On a yearly plan only the pages of checked copies are counted; reading a question paper and AI reports are included. On pay as you go and the free trial, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages.
 
 Also called: AI copy checking software, AI copy checker, answer sheet checking app, AI answer sheet evaluation, AI exam paper checker, automated answer script evaluation, handwritten answer grading. ("Copy checking" in India means marking students' answer copies; Evalezy is not a plagiarism or AI-content checker.)
 

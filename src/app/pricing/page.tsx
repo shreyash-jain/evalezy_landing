@@ -33,7 +33,7 @@ export const metadata = pageMetadata(PATH);
 
 const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 const num = (n: number) => Math.round(n).toLocaleString("en-IN");
-const paise = (n: number) => perPageText(Math.round(n * 100) / 100);
+const paise = (n: number) => perPageText(n);
 /** "~140", "~3,400": students a plan covers, to the nearest ten (rounded down to fifty from a thousand up). */
 const students = (pages: number, perStudent: number) => {
   const n = pages / perStudent;
@@ -43,7 +43,7 @@ const lowestPerPage = Math.min(...PLANS.map(perPage));
 const payg = `₹${EXTRA_CREDIT_INR}`;
 
 const RULES: [string, string][] = [
-  ["You pay for pages checked", "A plan is a pool of pages. Each page of a copy that Evalezy checks takes one page from it. Nothing else is counted."],
+  ["You pay for pages checked", "A plan is a pool of pages. Each page of a copy that Evalezy checks takes one page from it; on a yearly plan nothing else is counted. On pay as you go and the free trial, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages."],
   ["Blank pages are not counted", "A page with no writing on it, such as an empty back or an unused sheet, is not charged."],
   [`A copy is ${PAGES_PER_COPY} pages, only as a guide`, `We show plans in copies of ${PAGES_PER_COPY} pages (front and back counted) so you can picture them. A 6-page copy uses 6 pages; a 20-page copy uses 20.`],
   ["Pages last 12 months", `A plan's pages are valid for a ${planPeriod()} from the day you pay. When you renew, up to ${ROLLOVER_PERCENT}% of the pages you did not use carry over.`],

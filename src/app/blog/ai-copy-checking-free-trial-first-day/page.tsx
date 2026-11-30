@@ -155,7 +155,7 @@ export default function Page() {
           ["Pay as you go", "Any number, from 500", perPageText(EXTRA_CREDIT_INR), "No yearly fee"],
         ]}
       />
-      <p>You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free.</p>
+      <p>You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free. On the trial and on pay as you go, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages; on a yearly plan they are included.</p>
       <TrialCta label="Start free trial" />
 
       <WhereEvalezyFits>

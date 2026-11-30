@@ -91,7 +91,12 @@ prices exclude 18% GST.
 - **Free trial: 7 days, 60 free pages (about 5 copies), 1 teacher, no card.** Sign-up with Google, or email with OTP
   plus username and password. After it ends uploads stop and reports stay for 30 days (owner, 4 Nov 2026,
   `Self_Signup_Flow_Plan`).
-- Everything else in the flow is included (question paper import, marking schemes, name reading and matching,
+- **Paper reading and AI reports (checked in prod, 30 Nov 2026):** included on yearly plans (plan items for question
+  generation and learner analytics are INCLUDED). On pay as you go and the free trial they use pages: reading a
+  question paper costs a few pages (2 to 5 by question count, plus half a page per scanned page; the app shows it
+  before reading) and a class AI report 10 pages. Say "a few pages, shown before it starts" and "10 pages for a class
+  report"; never write "nothing else is counted" without "on a yearly plan".
+- On yearly plans everything else in the flow is included (question paper import, marking schemes, name reading and matching,
   teacher review, release emails). **(owner — confirm)**
 - **Words:** say "pages" (and "copies" where it helps). Do not say "AI credits" or "credits" in customer-facing copy,
   except on the API pages and sections, where the API's unit is still a credit (see "API" below).

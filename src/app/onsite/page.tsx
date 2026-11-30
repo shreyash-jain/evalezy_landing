@@ -159,7 +159,7 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-3 text-xs text-slate-500">
-              Before GST. The kit is paid once; the plan renews each {planPeriod()}. On {starter.name} a page costs {perPageText(Math.round(perPage(starter) * 100) / 100)}.
+              Before GST. The kit is paid once; the plan renews each {planPeriod()}. On {starter.name} a page costs {perPageText(perPage(starter))}.
             </p>
           </div>
         </div>
