@@ -27,7 +27,7 @@ export function pageMetadata(path: string): Metadata {
  */
 export function PageShell({
   path, eyebrow, h1, lede, visual, faqs, faqTitle = "Frequently asked questions", children, hideCta = false,
-  secondary = { href: "/sample/", label: "See a real checked copy", track: "view_sample" }, primary, crumbs, meta,
+  secondary = { href: "/sample/", label: "See a real checked copy", track: "view_sample" }, primary, heroExtra, crumbs, meta,
 }: {
   path: string;
   eyebrow: string;
@@ -41,6 +41,8 @@ export function PageShell({
   secondary?: { href: string; label: string; track: string } | null;
   /** Replaces the default "Book a demo" button (e.g. a form further down the same page). */
   primary?: { href: string; label: string; track: string };
+  /** Shown under the hero buttons (e.g. the App Store and Google Play buttons). */
+  heroExtra?: React.ReactNode;
   crumbs?: { label: string; href?: string }[];
   /** For data-driven pages not in PAGES (audiences, comparisons): their own URL, title and description. */
   meta?: { path: string; title: string; description: string };
@@ -81,6 +83,7 @@ export function PageShell({
                   <Link href={secondary.href} className="btn btn-outline btn-lg" data-track={secondary.track}>{secondary.label}</Link>
                 ))}
             </div>
+            {heroExtra}
           </div>
           {visual && <div>{visual}</div>}
         </div>
