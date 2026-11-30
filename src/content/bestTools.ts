@@ -8,7 +8,7 @@ import type { Faq } from "./types";
 
 export const BEST_PATH = "/best-ai-copy-checking-software/";
 export const BEST_PUBLISHED = "2026-10-23";
-export const BEST_UPDATED = "2026-10-29";
+export const BEST_UPDATED = "2026-11-30";
 
 export interface Pick {
   /** Must match a vendor name in landscape.json. */
