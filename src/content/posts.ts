@@ -22,6 +22,17 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-copy-checking-software-india-price-support-compared",
+    title: "AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)",
+    seoTitle: "AI Copy Checking Software in India: Prices Compared",
+    description: "Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy compared on published price, cost per student, free trial and support. Sourced, Nov 2026.",
+    category: "Compare",
+    published: "2026-11-30",
+    readMins: 10,
+    keywords: ["AI copy checking software India price", "AI answer sheet checking price comparison", "Acadine vs Eklavvya vs Evalezy", "EddyOwl pricing", "Chanakya AI answer sheet evaluation", "DeepGrade Smartail pricing", "AI answer sheet evaluation cost India", "copy checking software support"],
+    pages: ["/compare/", "/compare/acadine/", "/compare/eklavvya/", "/pricing/", "/best-ai-copy-checking-software/"],
+  },
+  {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
     title: "Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works",
     seoTitle: "ChatGPT vs AI Copy Checker for Answer Sheets (2026)",
