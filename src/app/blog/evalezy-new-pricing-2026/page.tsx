@@ -165,6 +165,7 @@ export default function Page() {
         <li><strong>A typed long answer counts as 1 page</strong> when Evalezy grades an online test in the dashboard.</li>
         <li><strong>Free:</strong> failed, stopped and unreadable copies, reading names and matching copies to students, and teacher edits.</li>
         <li><strong>Charged again:</strong> a re-check, because it is a fresh check that replaces the marks.</li>
+        <li><strong>Included on a yearly plan only:</strong> reading a question paper and AI reports. On pay as you go and the free trial they use pages: a few pages to read a paper (shown before it starts) and 10 pages for a class report.</li>
       </ul>
       <p>
         Plan pages are valid for {PLAN_MONTHS} months, and up to {ROLLOVER_PERCENT}% of the pages you did not use carry over when

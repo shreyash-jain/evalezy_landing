@@ -1895,7 +1895,7 @@ Total for the year
 Buy Basic Or try it free for 7 days first
 
 ## How billing works
-You pay for pages checkedA plan is a pool of pages. Each page of a copy that Evalezy checks takes one page from it. Nothing else is counted.
+You pay for pages checkedA plan is a pool of pages. Each page of a copy that Evalezy checks takes one page from it; on a yearly plan nothing else is counted. On pay as you go and the free trial, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages.
 Blank pages are not countedA page with no writing on it, such as an empty back or an unused sheet, is not charged.
 A copy is 12 pages, only as a guideWe show plans in copies of 12 pages (front and back counted) so you can picture them. A 6-page copy uses 6 pages; a 20-page copy uses 20.
 Pages last 12 monthsA plan's pages are valid for a year from the day you pay. When you renew, up to 20% of the pages you did not use carry over.
@@ -2009,7 +2009,7 @@ Is a re-check charged? +
 Yes. Re-checking a copy runs a fresh check and replaces the marks, so it is billed again. Teacher edits are free and are kept.
 
 Are AI reports charged separately? +
-No. AI reports for each student and for the class are included in every plan.
+Not on a yearly plan: AI reports for each student and for the class are included. On pay as you go and the free trial they use pages, for example 10 pages for a class report, and so does reading a question paper.
 
 How many teachers can use a plan? +
 Any number. A plan is a pool of pages, and no plan limits the number of teachers. The free trial is for 1 teacher.
@@ -2932,7 +2932,7 @@ Is a re-check charged? +
 Yes. Re-checking a copy runs a fresh check and replaces the marks, so it is billed again. Teacher edits are free and are kept.
 
 Are AI reports charged separately? +
-No. AI reports for each student and for the class are included in every plan.
+Not on a yearly plan: AI reports for each student and for the class are included. On pay as you go and the free trial they use pages, for example 10 pages for a class report, and so does reading a question paper.
 
 How many teachers can use a plan? +
 Any number. A plan is a pool of pages, and no plan limits the number of teachers. The free trial is for 1 teacher.
@@ -6244,6 +6244,7 @@ Once you check more than 25,000 pages a year, Starter costs less: ₹25,000 buys
 - A typed long answer counts as 1 page when Evalezy grades an online test in the dashboard.
 - Free: failed, stopped and unreadable copies, reading names and matching copies to students, and teacher edits.
 - Charged again: a re-check, because it is a fresh check that replaces the marks.
+- Included on a yearly plan only: reading a question paper and AI reports. On pay as you go and the free trial they use pages: a few pages to read a paper (shown before it starts) and 10 pages for a class report.
 Plan pages are valid for 12 months, and up to 20% of the pages you did not use carry over when you renew. If you run short, add pages at your plan’s own price a page plus 15% (₹0.82 a page on Starter), or move up to a bigger plan during the year and pay only the difference.
 
 ## Evalezy OnSite is now an add-on
@@ -6443,6 +6444,8 @@ Failed, stopped and unreadable copies | No |
 Reading names and matching copies to students | No |
 Teacher edits to marks and remarks | No |
 A re-check of a copy | Yes, again: it is a fresh check that replaces the marks |
+Reading a question paper | Free on a yearly plan; on pay as you go and the trial, a few pages (shown before it starts) |
+AI reports for students and the class | Free on a yearly plan; on pay as you go and the trial they use pages (10 for a class report) |
 
 Count your own pages
 Try 7 days free with 60 pages, then size a plan from what you checked.
@@ -7875,7 +7878,7 @@ Scale | 11,00,000 | ₹0.45 | ₹5,00,000 |
 Enterprise | 25,00,000+ | From ₹0.40 | From ₹10,00,000: talk to us |
 Pay as you go | Any number, from 500 | ₹1 | No yearly fee |
 
-You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free.
+You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free. On the trial and on pay as you go, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages; on a yearly plan they are included.
 Check your own copies free for 7 days
 No card needed. 1 teacher, 60 free pages.
 
