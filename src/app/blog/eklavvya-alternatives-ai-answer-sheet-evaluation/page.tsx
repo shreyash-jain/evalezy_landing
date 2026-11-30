@@ -60,7 +60,7 @@ export default function Page() {
       <Callout title="How we compared" tone="info">
         <p>
           Facts about other tools come from their public pages, read in October 2026 for our{" "}
-          <Link href="/research/ai-answer-sheet-evaluation-landscape-2026/">evaluation landscape research</Link> (38
+          <Link href="/research/ai-answer-sheet-evaluation-landscape-2026/">evaluation landscape research</Link> (41
           tools, 14 capabilities). “Not described” means we could not find it, not that it cannot be done. We make
           Evalezy; check our claims on the <Link href="/sample/">sample copy</Link>.
         </p>
