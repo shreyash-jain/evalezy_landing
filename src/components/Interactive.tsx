@@ -226,7 +226,7 @@ function NumberField({ id, label, value, onChange, min = 1, max = 100000, suffix
 }
 
 /** ₹1 or ₹0.93: a price that can have paise. */
-const rupees = (n: number) => (Number.isInteger(n) ? `₹${n.toLocaleString("en-IN")}` : `₹${n.toFixed(2)}`);
+const rupees = (n: number) => (Number.isInteger(n) ? `₹${n.toLocaleString("en-IN")}` : perPageText(n));
 const inrRound = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 const num = (n: number) => Math.round(n).toLocaleString("en-IN");
 /** A plan sold as a pool of pages: no teacher limit. Older plans carried a user count. */
@@ -333,7 +333,7 @@ export function PlanCalculator() {
               <p className="text-sm text-slate-500">Total for the year</p>
               <p className="h-display text-4xl text-pen" data-testid="calc-total">{inrRound(best.total)}</p>
               <p className="mt-1 text-sm text-slate-500">
-                {inrRound(best.total * (1 + GST_PERCENT / 100))} with GST{need > 0 ? ` · ${rupees(Math.round((best.total / need) * 100) / 100)} a page` : ""}
+                {inrRound(best.total * (1 + GST_PERCENT / 100))} with GST{need > 0 ? ` · ${rupees(best.total / need)} a page` : ""}
               </p>
               {best.plan && saving > 0 && (
                 <p className="mt-2 text-sm font-semibold text-pen-700" data-testid="calc-saving">{inrRound(saving)} less than pay as you go ({inrRound(paygTotal)})</p>
@@ -386,7 +386,7 @@ function PlanCard({ p, first, period, payg }: { p: Plan; first: Plan; period: st
         <span className="text-lg text-slate-500"> / {period}{pool ? " + GST" : ""}</span>
       </p>
       <p className="mt-1 text-sm font-semibold text-pen-700">
-        {pool ? `${num(p.credits)} pages · ${perPageText(Math.round(perPage(p) * 100) / 100)} a page` : `${num(p.credits)} pages included`}
+        {pool ? `${num(p.credits)} pages · ${perPageText(perPage(p))} a page` : `${num(p.credits)} pages included`}
       </p>
       <TickList
         className="mt-6 flex-1"

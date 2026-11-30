@@ -30,7 +30,7 @@ export const metadata = postMetadata(SLUG);
 
 const num = (n: number) => Math.round(n).toLocaleString("en-IN");
 const inr = (n: number) => `₹${num(n)}`;
-const paise = (n: number) => perPageText(Math.round(n * 100) / 100);
+const paise = (n: number) => perPageText(n);
 const year = planPeriod();
 const cheapest = cheapestPlan();
 const biggest = PLANS.reduce((a, b) => (b.price_inr > a.price_inr ? b : a), PLANS[0]);

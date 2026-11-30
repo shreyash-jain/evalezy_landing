@@ -74,8 +74,14 @@ export const copiesFor = (pages: number): number => {
 };
 /** A plan's price for one page, in rupees. */
 export const perPage = (p: Pick<Plan, "price_inr" | "credits">): number => (p.credits > 0 ? p.price_inr / p.credits : 0);
-/** ₹0.71, ₹1: a per-page price. */
-export const perPageText = (rupees: number): string => (Number.isInteger(rupees) ? `₹${rupees}` : `₹${rupees.toFixed(2)}`);
+/**
+ * ₹0.71, ₹1: a per-page price, rounded half up to the paisa. Rounds on (rupees × 100) cleaned to 6 places,
+ * because 0.5 × 1.15 is stored as 0.57499… and toFixed(2) would show ₹0.57 for a ₹0.575 top-up.
+ */
+export const perPageText = (rupees: number): string => {
+  const p = Math.round(Number((rupees * 100).toFixed(6)));
+  return p % 100 === 0 ? `₹${p / 100}` : `₹${(p / 100).toFixed(2)}`;
+};
 export const PLAN_MONTHS: number = trialOffer.plan_validity_months;
 export const EXTRA_CREDIT_INR: number = trialOffer.extra_credit_price_inr;
 /** "year" for 12 months, else "N months". */
