@@ -1811,7 +1811,7 @@ About 33,300 copies a year
 - 4,00,000 pages checked, valid for a year
 - Any number of teachers
 - AI reports for every student and class
-- Add pages at ₹0.57 each when you need more
+- Add pages at ₹0.58 each when you need more
 Buy Pro Create your account, then pay securely.
 
 ## Scale
@@ -1994,10 +1994,10 @@ Can we upgrade in the middle of the year? +
 Yes. When you upgrade in the middle of the year you pay only the difference.
 
 Is there a free trial? +
-Yes. 7 days, with no card needed, for 1 teacher and 60 free pages (about 5 copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.
+Yes. 7 days, with no card needed, for 1 teacher and 60 free pages (about 5 copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay for 30 days.
 
 What happens when the trial ends? +
-Checking stops when the 7 days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan or pages in the app at any time to carry on.
+Checking stops when the 7 days end. Your tests, checked copies and reports stay in your account for 30 days; buy a plan or pages in the app within that time to carry on from where you stopped.
 
 Does my trial work carry over when I buy a plan? +
 Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's pages are added as soon as the payment goes through.
@@ -2917,10 +2917,10 @@ Can we upgrade in the middle of the year? +
 Yes. When you upgrade in the middle of the year you pay only the difference.
 
 Is there a free trial? +
-Yes. 7 days, with no card needed, for 1 teacher and 60 free pages (about 5 copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay available.
+Yes. 7 days, with no card needed, for 1 teacher and 60 free pages (about 5 copies). Sign up with Google or your email. When the trial ends, checking stops and your reports stay for 30 days.
 
 What happens when the trial ends? +
-Checking stops when the 7 days end. Nothing is deleted: your tests, checked copies and reports stay in your account, and you can buy a plan or pages in the app at any time to carry on.
+Checking stops when the 7 days end. Your tests, checked copies and reports stay in your account for 30 days; buy a plan or pages in the app within that time to carry on from where you stopped.
 
 Does my trial work carry over when I buy a plan? +
 Yes. You buy the plan from the same account, so every test, checked copy and report from the trial stays where it is. The plan's pages are added as soon as the payment goes through.
@@ -5951,11 +5951,11 @@ Excludes GST. Change students, tests or pages in the pricing calculator.Institut
 
 A: weekly test, one centre (300 students, 40 tests, 8 pages) | 12,000 | 96,000 | Basic plan | ₹60,000 | ₹5 |
 B: UPSC mains test series (400 students, 20 tests, 30 pages) | 8,000 | 2,40,000 | Growth plan + 20,000 pages at ₹0.63 | ₹1,32,546 | ₹16.57 |
-C: weekly test, several centres (2,000 students, 40 tests, 8 pages) | 80,000 | 6,40,000 | Pro plan + 2,40,000 pages at ₹0.57 | ₹3,38,000 | ₹4.22 |
+C: weekly test, several centres (2,000 students, 40 tests, 8 pages) | 80,000 | 6,40,000 | Pro plan + 2,40,000 pages at ₹0.58 | ₹3,38,000 | ₹4.23 |
 
 - A: one centre, weekly test. 300 students write an 8-page subjective test every week for 40 weeks: 96,000 pages, the Basic plan, ₹60,000 a year.
 - B: UPSC mains test series. 400 aspirants write 20 full-length mocks, which we assume run to 30 written pages: 2,40,000 pages, the Growth plan + 20,000 pages at ₹0.63. For daily answer writing at scale, see UPSC answer writing evaluation at scale .
-- C: several centres. 2,000 students on the same weekly test: 6,40,000 pages, the Pro plan + 2,40,000 pages at ₹0.57. Larger plans cost less a page, so per test the bigger institute pays less.
+- C: several centres. 2,000 students on the same weekly test: 6,40,000 pages, the Pro plan + 2,40,000 pages at ₹0.58. Larger plans cost less a page, so per test the bigger institute pays less.
 
 ## AI checking cost vs faculty time and paid copy checkers
 We assume 8 minutes to check an 8-page weekly test by hand and 30 minutes for a full-length mock. With AI checking, a faculty member still reviews every copy before results go out; we assume 3 and 10 minutes for that review, about a third. Time your own first batch; if review takes longer, the saving is smaller.
@@ -6396,7 +6396,7 @@ Up to 25,000 | Pay as you go | ₹1 a page (500 pages or more at a time) |
 About 25,000 to 77,600 | Starter, adding pages above 35,000 | ₹25,000, + ₹0.82 a page above 35,000 |
 About 77,600 to 1,86,900 | Basic, adding pages above 1,00,000 | ₹60,000, + ₹0.69 a page above 1,00,000 |
 About 1,86,900 to 3,47,500 | Growth, adding pages above 2,20,000 | ₹1,20,000, + ₹0.63 a page above 2,20,000 |
-About 3,47,500 to 9,21,700 | Pro, adding pages above 4,00,000 | ₹2,00,000, + ₹0.57 a page above 4,00,000 |
+About 3,47,500 to 9,21,700 | Pro, adding pages above 4,00,000 | ₹2,00,000, + ₹0.58 a page above 4,00,000 |
 About 9,21,700 to 25,00,000 | Scale, adding pages above 11,00,000 | ₹5,00,000, + ₹0.52 a page above 11,00,000 |
 25,00,000 or more | Enterprise | From ₹0.40 a page, agreed with us |
 
@@ -6430,7 +6430,7 @@ Upgrade cost = the difference between the two plan prices, before GST.Your plan 
 Starter | ₹0.82 a page | Basic | ₹35,000 | 42,600 more pages |
 Basic | ₹0.69 a page | Growth | ₹60,000 | 86,900 more pages |
 Growth | ₹0.63 a page | Pro | ₹80,000 | 1,27,500 more pages |
-Pro | ₹0.57 a page | Scale | ₹3,00,000 | 5,21,700 more pages |
+Pro | ₹0.58 a page | Scale | ₹3,00,000 | 5,21,700 more pages |
 
 ## Unused pages and renewal
 Plan pages are valid for 12 months. When you renew, up to 20% of the pages you did not use carry over: finish a year with 7,000 of Starter’s 35,000 pages unused, and up to 1,400 move into the next year. Pages bought as pay as you go do not expire. So size a plan to the pages you are sure to check, and add pages if a heavy term comes.
