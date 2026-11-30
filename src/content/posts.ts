@@ -44,6 +44,17 @@ export const POSTS: Post[] = [
     pages: ["/pricing/", "/for/schools/"],
   },
   {
+    slug: "answer-script-evaluation-cost-colleges-universities",
+    title: "Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration",
+    seoTitle: "Answer Script Evaluation Cost for Colleges (2026)",
+    description: "Answer script evaluation cost for colleges and universities: examiner fees, faculty hours and AI checking for 3,000 and 20,000+ students, worked out in rupees.",
+    category: "Guides",
+    published: "2026-11-30",
+    readMins: 8,
+    keywords: ["answer script evaluation cost", "remuneration for evaluation of answer scripts", "university answer sheet evaluation cost", "AI answer script evaluation for universities", "examiner remuneration per script", "college internal exam checking", "controller of examinations evaluation budget"],
+    pages: ["/pricing/", "/for/colleges-universities/"],
+  },
+  {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
     title: "Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works",
     seoTitle: "ChatGPT vs AI Copy Checker for Answer Sheets (2026)",
