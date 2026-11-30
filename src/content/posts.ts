@@ -33,6 +33,17 @@ export const POSTS: Post[] = [
     pages: ["/compare/", "/compare/acadine/", "/compare/eklavvya/", "/pricing/", "/best-ai-copy-checking-software/"],
   },
   {
+    slug: "ai-copy-checking-cost-for-schools",
+    title: "What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students",
+    seoTitle: "AI Copy Checking Cost for Schools: A Yearly Budget",
+    description: "What AI answer sheet checking costs a CBSE or state-board school in a year: pages per student, the plan that fits 1,000 or 1,500 students, teacher hours saved.",
+    category: "Guides",
+    published: "2026-11-30",
+    readMins: 8,
+    keywords: ["AI copy checking cost for schools", "answer sheet checking cost per student", "AI answer sheet checking price school", "CBSE school copy checking software cost", "teacher hours checking copies", "AI copy checking budget", "copy checking software for schools India"],
+    pages: ["/pricing/", "/for/schools/"],
+  },
+  {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
     title: "Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works",
     seoTitle: "ChatGPT vs AI Copy Checker for Answer Sheets (2026)",
