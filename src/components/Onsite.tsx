@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Cloud, Printer, ScanLine } from "lucide-react";
 import { TickList } from "./Pen";
-import { EXTRA_CREDIT_INR, ONSITE } from "@/lib/site";
+import { ONSITE } from "@/lib/site";
 
 const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
@@ -154,27 +154,27 @@ export function OnsitePhoto() {
   );
 }
 
-/** The OnSite plan as one wide card, under the online plans on /pricing/ and in the home page's pricing section. */
+/** OnSite as one wide card (an add-on to any plan), on /pricing/ and in the home page's pricing section. */
 export function OnsiteCard({ as: Heading = "h2", className = "" }: { as?: "h2" | "h3"; className?: string }) {
   return (
     <div className={`mx-auto grid max-w-5xl gap-8 rounded-[1.25rem] border-2 border-ink bg-white p-7 md:grid-cols-[1fr_1.1fr_auto] md:items-center ${className}`}>
       <div>
         <div className="flex flex-wrap items-center gap-2">
           <Heading className="h-card text-xl text-ink">{ONSITE.name}</Heading>
-          <span className="rounded-full bg-ink px-3 py-1 text-xs font-bold text-white">New · Printer included</span>
+          <span className="rounded-full bg-ink px-3 py-1 text-xs font-bold text-white">Add-on · Printer included</span>
         </div>
-        <p className="mt-1 text-sm text-slate-500">Scanning and printing at your school</p>
-        <p className="h-display mt-4 text-5xl text-ink">{inr(ONSITE.price_inr)}<span className="text-xl text-slate-500"> + GST</span></p>
-        <p className="mt-1 text-sm font-semibold text-pen-700">{ONSITE.credits.toLocaleString("en-IN")} AI credits included</p>
-        <p className="mt-3 text-sm text-slate-600">On-site support: <strong className="text-ink">+{inr(ONSITE.onsite_support_inr)}</strong></p>
+        <p className="mt-1 text-sm text-slate-500">Scanning and printing at your school, with any plan</p>
+        <p className="h-display mt-4 text-5xl text-ink">{inr(ONSITE.kit_inr)}<span className="text-xl text-slate-500"> once + GST</span></p>
+        <p className="mt-1 text-sm font-semibold text-pen-700">Included with Scale and Enterprise</p>
+        <p className="mt-3 text-sm text-slate-600">Our team at your school: <strong className="text-ink">{inr(ONSITE.visit_inr)}</strong> a day</p>
       </div>
       <TickList
         items={[
-          "An all-in-one printer (scan + print) for your school",
-          `${ONSITE.credits.toLocaleString("en-IN")} pages checked (1 credit = 1 page)`,
+          "An all-in-one printer (scan + print) for your school, with setup",
           "Scan the copies in, print the checked copies out",
+          "Uses your plan's pages: nothing extra per page",
           "Online support included",
-          `Extra credits ₹${EXTRA_CREDIT_INR} each`,
+          `${ONSITE.visit_pack.days} visit days for ${inr(ONSITE.visit_pack.price_inr)}`,
         ]}
       />
       <div className="flex flex-col gap-3 md:w-56">

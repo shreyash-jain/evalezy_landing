@@ -22,7 +22,7 @@ export const COMPARISONS: Comparison[] = [
       { aspect: "Feedback on the copy", evalezy: "A tick, cross or note on every answer, with the correct answer where it was wrong", them: "Depends on the teacher's time" },
       { aspect: "Half marks", evalezy: "0.5-mark steps against criteria", them: "Yes" },
       { aspect: "Diagrams and drawings", evalezy: "Judged by labels and written explanation only", them: "Fully judged" },
-      { aspect: "Cost", evalezy: "Yearly plan with AI credits (1 credit = 1 page)", them: "Teacher time, or ₹/copy to outside checkers" },
+      { aspect: "Cost", evalezy: "By the page checked: a yearly plan of pages, or ₹1 a page pay as you go", them: "Teacher time, or ₹/copy to outside checkers" },
       { aspect: "Unreadable handwriting", evalezy: "Flagged for review, never guessed, not charged", them: "Teacher deciphers it" },
     ],
     whenThem: [
@@ -61,7 +61,7 @@ export const COMPARISONS: Comparison[] = [
       { aspect: "Consistency", evalezy: "Same criteria applied to every script", them: "Depends on each evaluator, plus moderation" },
       { aspect: "Output for students", evalezy: "The script itself, annotated in red pen", them: "Usually marks only" },
       { aspect: "Student matching", evalezy: "Names and roll numbers read from the script and matched automatically", them: "Usually barcodes or manual entry" },
-      { aspect: "Pricing", evalezy: "Published yearly plans with AI credits", them: "Varies; often licences or per-script fees, plus evaluator time" },
+      { aspect: "Pricing", evalezy: "Published: yearly plans of pages, or ₹1 a page pay as you go", them: "Varies; often licences or per-script fees, plus evaluator time" },
     ],
     whenThem: [
       "You need a mature, fully human evaluation workflow with barcoded booklets and evaluator panels",
@@ -136,7 +136,7 @@ function rowsFor(them: Vendor): Comparison["rows"] {
   };
   return [
     { aspect: "Made for", evalezy: us.target ?? "", them: them.target ?? "Not documented" },
-    { aspect: "Entry price", evalezy: `${formatEntryPrice(us)} ($0.01 outside India); failed and unreadable copies free`, them: `${formatEntryPrice(them)}${them.pricing.entry_price?.notes ? `. ${them.pricing.entry_price.notes}` : ""}` },
+    { aspect: "Entry price", evalezy: `${formatEntryPrice(us)} for 35,000 pages, or ₹1 a page pay as you go; failed and unreadable copies free`, them: `${formatEntryPrice(them)}${them.pricing.entry_price?.notes ? `. ${them.pricing.entry_price.notes}` : ""}` },
     ...ALL_CAPS.map((k) => ({ aspect: CAP_LABELS[k], evalezy: cell(us, k), them: cell(them, k) })),
   ];
 }
@@ -186,7 +186,7 @@ export const VENDOR_COMPARISONS: Comparison[] = [
       { heading: "What students receive", text: "Evalezy returns each student's own pages with ticks, crosses, the correct answer where it was wrong, a short note where marks were lost, marks per question and the total circled. Eklavvya lets students view their scanned evaluated scripts; AI annotation on the page is not described." },
     ],
     faqs: [
-      { q: "Which is cheaper, Evalezy or Eklavvya?", a: "Evalezy publishes its prices: yearly plans with AI credits included (1 credit per page), with failed and unreadable copies free. Eklavvya does not publish prices, and its AI evaluation is an Enterprise feature enabled per organisation plan, so you need a quote to compare." },
+      { q: "Which is cheaper, Evalezy or Eklavvya?", a: "Evalezy publishes its prices: yearly plans of pages from ₹25,000 for 35,000 pages, or ₹1 a page pay as you go (excluding GST), with failed and unreadable copies free. Eklavvya does not publish prices, and its AI evaluation is an Enterprise feature enabled per organisation plan, so you need a quote to compare." },
       { q: "Can Evalezy check Hindi answer sheets like Eklavvya?", a: "Not yet. Evalezy grades English answers only; Hindi and regional-language copies are refused and not charged. Students' names written in other scripts are still read and transliterated for matching. If most of your answers are in an Indian language, Eklavvya documents that today." },
     ],
   }),
@@ -214,7 +214,7 @@ export const VENDOR_COMPARISONS: Comparison[] = [
       { heading: "The difference in one line", text: "Acadine is an institute operating system with AI checking inside it. Evalezy is a copy-checking engine: it does not schedule your lectures, but it documents 12 of the 14 checking capabilities in our research to Acadine's 8, and it plugs into the Vacademy platform or your own system through the API." },
       { heading: "Who releases the marks", text: "In Acadine's teacher guide, admins upload the sheets, AI evaluates them within 24 hours and results are published to students automatically; students can then challenge a grade. In Evalezy every AI mark lands as a draft, the teacher reviews the reasons per question, edits what they disagree with and presses Release Result. A teacher's edit is never overwritten by a later AI run." },
       { heading: "Accuracy claims", text: "Acadine's homepage claims 98%+ accuracy, benchmarked against faculty. Evalezy publishes no accuracy percentage. Instead we published one maths copy checked by a teacher and by Evalezy, page by page: Evalezy caught 2 slips the teacher ticked and misread 5 answers the teacher got right. That is why our marks wait for a teacher. Ask any vendor, us included, to check a batch your teachers have already marked." },
-      { heading: "Price", text: "Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans with AI credits included (1 credit checks 1 page) and sells extra credits separately, with no setup fee, and nothing for failed, stopped or unreadable copies." },
+      { heading: "Price", text: "Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages, and pay as you go at ₹1 a page (excluding GST), with no setup fee, and nothing for failed, stopped or unreadable copies." },
     ],
     faqs: [
       { q: "Is Evalezy an Acadine alternative?", a: "For checking handwritten answer sheets in English, yes: Evalezy marks every answer against a scheme per question, returns the student's own copy checked in red pen, matches copies to students by name and roll number and keeps the teacher in charge of release, with published prices. If you want one suite for question papers, OMR, online tests, analytics and a branded app, or need Hindi answers checked, Acadine covers more of that today." },
@@ -270,7 +270,7 @@ export const VENDOR_COMPARISONS: Comparison[] = [
     ],
     body: [
       { heading: "The difference in one line", text: "CoGrader grades an essay against a rubric and sends feedback to the LMS. Evalezy checks an answer sheet: it finds every answer, marks each against its own scheme, and writes the result back onto the student's pages." },
-      { heading: "Pricing", text: "CoGrader charges per teacher: a free Starter plan, then $15 a month billed annually, with schools and districts quoted. Evalezy sells yearly plans with AI credits used per page checked, with up to 15 users on the Team plan, which suits institutes whose volumes swing between test weeks." },
+      { heading: "Pricing", text: "CoGrader charges per teacher: a free Starter plan, then $15 a month billed annually, with schools and districts quoted. Evalezy charges by the page checked, from a yearly plan of pages or pay as you go, with any number of teachers on a plan, which suits institutes whose volumes swing between test weeks." },
     ],
     faqs: [
       { q: "Can CoGrader or Evalezy grade handwritten work?", a: "Both read handwriting from scans or photos. CoGrader is built for essays and written assignments against a rubric. Evalezy is built for full answer sheets: many questions, maths working, half marks per question, and the checked copy returned to the student." },
@@ -291,7 +291,7 @@ export const VENDOR_COMPARISONS: Comparison[] = [
     whenEvalezy: [
       "Teachers need to upload 200 copies, have them matched to students and review the marks themselves",
       "Students should receive their own copy checked in red pen",
-      "You want published prices (yearly plans with AI credits) and public API documentation at docs.evalezy.com",
+      "You want published prices (yearly plans of pages, or ₹1 a page) and public API documentation at docs.evalezy.com",
     ],
     body: [
       { heading: "The difference in one line", text: "CrazyGoldFish is an evaluation engine that platforms build on. Evalezy is both: a dashboard teachers use end to end, and an Evaluation API with public docs for platforms." },

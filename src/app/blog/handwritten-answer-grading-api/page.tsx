@@ -137,7 +137,7 @@ export default function Page() {
         },
         {
           q: "How is the API billed?",
-          a: "In credits, at a fixed price quoted before grading starts: 1 credit per page of a handwritten PDF, blank pages included, and 1 credit per non-blank typed long answer. Objective answers are free. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Credits are bought in the Vacademy dashboard. At the standard rate a page costs ₹1 in India (excluding GST) or $0.01 elsewhere, the same as the dashboard.",
+          a: "In credits, at a fixed price quoted before grading starts: 1 credit per page of a handwritten PDF, blank pages included, and a typed answer counts as 1 page (1 credit) for each non-blank long answer. Objective answers are free. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Credits are bought in the Vacademy dashboard. 1 credit is 1 page and costs ₹1 in India (excluding GST) or $0.01 elsewhere.",
         },
         {
           q: "Is there a sandbox or test mode?",
@@ -423,8 +423,8 @@ export default function Page() {
           explanation, not as drawings.
         </li>
         <li>
-          <strong>Budget per page.</strong> A 5-page copy is 5 credits, blank pages included, which is ₹5 or $0.05 at the
-          standard rate. <code>POST /credits/quote</code> prices a whole exam before you submit it. Re-evaluating a copy is
+          <strong>Budget per page.</strong> A 5-page copy is 5 credits, blank pages included, which is ₹5 in India (excluding GST) or $0.05
+          elsewhere. <code>POST /credits/quote</code> prices a whole exam before you submit it. Re-evaluating a copy is
           charged again, so re-evaluate deliberately.
         </li>
       </ul>
@@ -443,8 +443,8 @@ export default function Page() {
           drafts until you finalize them.
         </p>
         <p>
-          <strong>Same price as the dashboard.</strong> 1 credit per page, quoted before grading: ₹1 in India (excluding
-          GST) or $0.01 elsewhere. Typed long answers are 1 credit each and objective answers are free. Failed and
+          <strong>One price per page.</strong> 1 credit per page, quoted before grading: ₹1 in India (excluding
+          GST) or $0.01 elsewhere. A typed answer counts as 1 page (1 credit) and objective answers are free. Failed and
           cancelled copies are not charged. See <Link href="/pricing/">pricing</Link>.
         </p>
         <p>

@@ -253,8 +253,8 @@ export default function Page() {
           teacher to pick the student.
         </p>
         <p>
-          <strong>Price:</strong> <Link href="/pricing/">yearly plans with AI credits included</Link>, 1 credit per
-          page checked, plus GST in India. Failed, cancelled and unreadable checks are free; a re-check is charged again.{" "}
+          <strong>Price:</strong> <Link href="/pricing/">yearly plans of pages, or pay as you go at ₹1 a page</Link>, charged by the
+          page actually checked, plus GST in India. Failed, cancelled and unreadable checks are free; a re-check is charged again.{" "}
           <strong>Data:</strong> see <Link href="/security/">how we handle answer sheets</Link>; Evalezy does not hold
           SOC 2 or ISO certification today. <strong>Overrides:</strong> a mark a teacher edits is never overwritten by a
           later AI run.
@@ -271,8 +271,8 @@ export default function Page() {
           <strong>Time:</strong> 1–8 minutes per copy, first results in about 10 minutes, and about 2–3 hours for 100
           copies on current capacity, with a bell alert and an email when a batch is done. <strong>API:</strong> the{" "}
           <Link href="/api/">Evaluation API</Link> is live now and is switched on per institute. It takes each copy as an
-          uploaded PDF, not a link, and you poll for results, since webhooks are not available yet. The price per page is
-          the same as the dashboard; the <a href={DOCS_URL} data-track="open_docs">API docs</a> have the details.
+          uploaded PDF, not a link, and you poll for results, since webhooks are not available yet. It is priced at 1 credit a page
+          (₹1 in India, excluding GST, or $0.01 elsewhere); the <a href={DOCS_URL} data-track="open_docs">API docs</a> have the details.
         </p>
       </WhereEvalezyFits>
 

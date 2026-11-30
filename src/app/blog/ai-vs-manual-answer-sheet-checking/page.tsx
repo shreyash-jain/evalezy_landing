@@ -148,8 +148,8 @@ export default function Page() {
       <h3>Cost of evaluation</h3>
       <p>
         Manual checking costs teacher time, or evaluator fees if you pay external checkers. AI-assisted checking adds a
-        software fee but cuts the hours. As an example, Evalezy uses 1 credit per page checked, with credits included in
-        every plan: 100 copies of 8 pages is 800 credits, plus the teacher’s review time (see{" "}
+        software fee but cuts the hours. As an example, Evalezy charges by the page checked, from a yearly plan of pages or
+        pay as you go: 100 copies of 8 pages is 800 pages, plus the teacher’s review time (see{" "}
         <Link href="/pricing/">pricing</Link>).
       </p>
 

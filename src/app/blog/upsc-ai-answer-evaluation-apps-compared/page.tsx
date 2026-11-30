@@ -46,7 +46,7 @@ export default function Page() {
         },
         {
           q: "Is Evalezy for individual aspirants?",
-          a: `Evalezy is built for institutes and mentors who check many copies. Plans start at ${START} with AI credits included, and there is a free trial. An individual aspirant who wants quick feedback on daily answers will usually find an aspirant app simpler.`,
+          a: `Evalezy is built for institutes and mentors who check many copies. Yearly plans start at ${START} for ${cheapestPlan().credits.toLocaleString("en-IN")} pages, pay as you go is ₹1 a page, and there is a free trial. An individual aspirant who wants quick feedback on daily answers will usually find an aspirant app simpler.`,
         },
       ]}
     >
@@ -81,7 +81,7 @@ export default function Page() {
           ["PrepAiro", "Individual aspirants", "₹999/year for AI evaluation", "Estimated mark range and percentile", "Yes, Hindi + English", "Sold separately, ₹100–200 per answer"],
           ["Likhit", "Individual Mains aspirants", "Free (3 a month); Pro ₹299/month", "Fixed: intro, content, structure, conclusion (each /5)", "Not mentioned", "Not described"],
           ["CollectorBabu", "Aspirants wanting mentorship", "₹39,999 till next Mains (mentorship + evaluation)", "Not described", "Not mentioned", "1:1 mentorship included"],
-          ["Evalezy", "Institutes and test-series programmes", `From ${START}, credits included`, "Your own scheme per question", "No, English only for now", "Yes: mentor reviews and releases"],
+          ["Evalezy", "Institutes and test-series programmes", `From ${START}, or ₹1 a page`, "Your own scheme per question", "No, English only for now", "Yes: mentor reviews and releases"],
         ]}
       />
 

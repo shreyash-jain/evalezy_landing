@@ -42,7 +42,7 @@ const INTEREST_LABEL: Record<Interest, string> = {
   dashboard: "Checking in the dashboard",
   api: "API access",
   both: "Dashboard + API",
-  onsite: "OnSite plan (printer)",
+  onsite: "OnSite (printer for the school)",
 };
 
 /** One readable line for the CRM, e.g. "Evalezy · API access · 5,000–20,000 pages/mo · src: google/cpc · …". */

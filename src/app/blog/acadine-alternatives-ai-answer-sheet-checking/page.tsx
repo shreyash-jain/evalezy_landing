@@ -27,11 +27,11 @@ export default function Page() {
       faqs={[
         {
           q: "What is the best alternative to Acadine for checking answer sheets?",
-          a: "It depends on the job. For checking English handwritten copies end to end, with a teacher review before release and the student’s own copy returned in red pen, Evalezy documents the most of the 14 capabilities in our research and publishes its prices (yearly plans with AI credits, 1 credit per page). For Indian-language answers inside a university on-screen marking workflow, Eklavvya. For evaluation APIs with reported Hindi results, CrazyGoldFish.",
+          a: "It depends on the job. For checking English handwritten copies end to end, with a teacher review before release and the student’s own copy returned in red pen, Evalezy documents the most of the 14 capabilities in our research and publishes its prices (yearly plans of pages, or ₹1 a page pay as you go). For Indian-language answers inside a university on-screen marking workflow, Eklavvya. For evaluation APIs with reported Hindi results, CrazyGoldFish.",
         },
         {
           q: "Does Acadine publish its pricing?",
-          a: "No. As of 29 October 2026, Acadine’s website asks you to book a demo and lists no prices. Evalezy publishes its prices: yearly plans with AI credits included (1 credit checks 1 page) and extra credits sold separately, with failed, stopped and unreadable copies free.",
+          a: "No. As of 29 October 2026, Acadine’s website asks you to book a demo and lists no prices. Evalezy publishes its prices: yearly plans of pages from ₹25,000 for 35,000 pages, or ₹1 a page pay as you go (excluding GST), with failed, stopped and unreadable copies free.",
         },
         {
           q: "Can teachers review AI marks before students see them?",
@@ -95,7 +95,7 @@ export default function Page() {
         caption="From each vendor’s public pages, October 2026. Full sources in our landscape research."
         head={["Tool", "Best for", "Teacher review before release", "Student’s copy marked up", "Indian-language answers", "Published price"]}
         rows={[
-          ["Evalezy", "Checking English handwritten copies end to end", "Yes: drafts until a teacher releases", "Yes, in red pen", "No, English only for now", "Yes: yearly plans with credits"],
+          ["Evalezy", "Checking English handwritten copies end to end", "Yes: drafts until a teacher releases", "Yes, in red pen", "No, English only for now", "Yes: yearly plans of pages, or ₹1 a page"],
           ["Acadine", "One suite for coaching: checking, papers, tests, analytics, app", "Not described (results publish automatically; students can challenge)", "Not described", "Yes (English, Hindi, Sanskrit)", "No"],
           ["Eklavvya", "University on-screen marking with AI, blind evaluation", "Yes: accept, override, moderate", "Not described", "Yes (8 languages)", "No"],
           ["CrazyGoldFish", "Evaluation infrastructure and APIs for platforms and programmes", "Yes: teacher is final", "Not described", "Yes (Hindi results reported)", "No"],
@@ -112,7 +112,7 @@ export default function Page() {
         Evalezy reads each student’s name and roll number from page one and matches the copy to your list, never
         guessing. Every answer is marked in half-mark steps with a reason, and the student’s own copy comes back{" "}
         <Link href="/checked-copy/">checked in red pen</Link> with the total circled. Marks are drafts until a teacher
-        releases them. Price: published yearly plans with AI credits (1 credit per page); failed and unreadable copies are free. A public{" "}
+        releases them. Price: published yearly plans of pages, or ₹1 a page pay as you go; failed and unreadable copies are free. A public{" "}
         <Link href="/api/">Evaluation API</Link> is documented at docs.evalezy.com.
       </p>
       <p><strong>Watch for:</strong> English answers only for now; diagrams are judged by their labels and written explanation; no plagiarism checks; no published accuracy figure.</p>
@@ -156,7 +156,7 @@ export default function Page() {
           ["Existing question paper", "Upload the PDF; it is read into questions", "Generate or build the paper in Acadine"],
           ["Languages", "English only for now", "English, Hindi, Sanskrit (22 languages claimed)"],
           ["Accuracy claim", "None published; one copy checked by teacher and AI published instead", "98%+ (“faculty benchmarked”)"],
-          ["Price", "Published: yearly plans with AI credits", "Not published"],
+          ["Price", "Published: yearly plans of pages, or ₹1 a page", "Not published"],
           ["API", "Public Evaluation API with docs", "Not documented"],
           ["Beyond checking", "Part of the Vacademy platform", "Question papers, OMR, CBT tests, analytics, LMS, white-label app"],
         ]}
@@ -169,7 +169,7 @@ export default function Page() {
         <p>
           Evalezy fits institutes that check English handwritten copies after every test and want teachers to stay in
           charge: <strong>AI does the first check, the teacher reviews and releases</strong>, and each student gets
-          their own copy back in red pen. Each page uses 1 credit from your plan, and copies that fail cost nothing.
+          their own copy back in red pen. You pay by the page checked, and copies that fail cost nothing.
         </p>
         <p>
           See it on a real copy: the <Link href="/sample/">Class IX Social Science sample</Link>, or the{" "}

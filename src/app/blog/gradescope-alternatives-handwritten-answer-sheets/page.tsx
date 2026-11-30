@@ -1,6 +1,6 @@
 import { BlogShell, postMetadata, Callout, Table, WhereEvalezyFits, Sources } from "@/components/BlogShell";
 import Link from "next/link";
-import { EXTRA_CREDIT_INR, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, planPeriod } from "@/lib/site";
+import { EXTRA_CREDIT_INR, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, perPageText, planPeriod } from "@/lib/site";
 
 const SLUG = "gradescope-alternatives-handwritten-answer-sheets";
 export const metadata = postMetadata(SLUG);
@@ -38,7 +38,7 @@ export default function Page() {
         },
         {
           q: "Is there a free Gradescope alternative?",
-          a: `Gradescope itself has a free Basic plan. EssayGrader has a free plan for essays. Evalezy has a ${TRIAL_DAYS}-day free trial with ${TRIAL_CREDITS} AI credits and no card; after that, plans start at ${START} with AI credits included.`,
+          a: `Gradescope itself has a free Basic plan. EssayGrader has a free plan for essays. Evalezy has a ${TRIAL_DAYS}-day free trial with ${TRIAL_CREDITS} free pages and no card; after that, yearly plans start at ${START}, or you pay as you go at ${perPageText(EXTRA_CREDIT_INR)} a page.`,
         },
         {
           q: "Which Gradescope alternative works for maths answer sheets?",
@@ -113,8 +113,8 @@ export default function Page() {
         teacher <Link href="/teacher-review/">reviews and releases</Link> them.
       </p>
       <p>
-        <strong>Price:</strong> plans from {START} with AI credits included (1 credit checks 1 page), extra credits ₹
-        {EXTRA_CREDIT_INR} each; failed and unreadable copies are free. See <Link href="/pricing/">pricing</Link>.{" "}
+        <strong>Price:</strong> plans from {START} for {cheapestPlan().credits.toLocaleString("en-IN")} pages, or pay as you go at{" "}
+        {perPageText(EXTRA_CREDIT_INR)} a page; failed and unreadable copies are free. See <Link href="/pricing/">pricing</Link>.{" "}
         <strong>Watch for:</strong> English answers only for now; diagrams are judged by labels and written explanation;
         no plagiarism checks; no LMS integration through LTI.
       </p>

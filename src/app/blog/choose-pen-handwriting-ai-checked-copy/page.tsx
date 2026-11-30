@@ -176,8 +176,8 @@ export default function Page() {
           Evalezy checks scanned or phone-photographed answer copies and returns each student’s own copy, marked in the
           pen you chose. <strong>AI does the first check, the teacher reviews and releases.</strong> Look through a{" "}
           <Link href="/sample/">real checked copy</Link>, check copies from your phone with the{" "}
-          <Link href="/app/">Evalezy app</Link>, or see <Link href="/pricing/">pricing</Link>: 1 credit per page checked,
-          credits included in every plan, and failed or unreadable copies are free.
+          <Link href="/app/">Evalezy app</Link>, or see <Link href="/pricing/">pricing</Link>: you pay by the page checked,
+          on a yearly plan or pay as you go, and failed or unreadable copies are free.
         </p>
       </WhereEvalezyFits>
     </BlogShell>

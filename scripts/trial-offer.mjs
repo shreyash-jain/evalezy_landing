@@ -15,16 +15,21 @@ const get = async (url) => {
   return res.json();
 };
 const isCount = (n) => Number.isInteger(n) && n >= 0 && n <= 100000;
+// Plan prices and pages run to lakhs; users is empty on a plan with any number of teachers.
+const isAmount = (n) => Number.isInteger(n) && n >= 0 && n <= 100000000;
+// OFFER_SKIP=1: build from the file in git (a preview of plans not yet on the health dashboard).
+const SKIP = process.env.OFFER_SKIP === "1";
 
 let next = { ...current };
 let source = "file in git";
 try {
+  if (SKIP) throw new Error("OFFER_SKIP=1");
   const o = await get(OFFER);
   if (isCount(o.trial_days)) next.trial_days = o.trial_days;
   if (isCount(o.demo_credits)) next.demo_credits = o.demo_credits;
-  const okPlan = (p) => p && /^[a-z0-9-]{1,30}$/.test(p.key) && typeof p.name === "string" && [p.price_inr, p.credits, p.users].every(isCount);
+  const okPlan = (p) => p && /^[a-z0-9-]{1,30}$/.test(p.key) && typeof p.name === "string" && [p.price_inr, p.credits].every(isAmount) && (p.users == null || isCount(p.users));
   if (Array.isArray(o.plans) && o.plans.length > 0 && o.plans.every(okPlan)) {
-    next.plans = o.plans.map(({ key, name, price_inr, credits, users }) => ({ key, name, price_inr, credits, users }));
+    next.plans = o.plans.map(({ key, name, price_inr, credits, users }) => ({ key, name, price_inr, credits, users: users ?? null }));
   }
   if (isCount(o.plan_validity_months) && o.plan_validity_months > 0) next.plan_validity_months = o.plan_validity_months;
   if (typeof o.extra_credit_price_inr === "number" && o.extra_credit_price_inr >= 0) next.extra_credit_price_inr = o.extra_credit_price_inr;
@@ -32,6 +37,7 @@ try {
 } catch (e) {
   // Offer API not live yet: trial days still come from the sign-up config.
   try {
+    if (SKIP) throw new Error("OFFER_SKIP=1");
     const c = await get(CONFIG);
     if (isCount(c.trial_days)) next.trial_days = c.trial_days;
     source = "health dashboard (sign-up config); credits from the file in git";
@@ -46,14 +52,16 @@ const LLMS = new URL("../public/llms.txt", import.meta.url);
 const llms = readFileSync(LLMS, "utf8");
 const rs = (n) => `₹${n.toLocaleString("en-IN")}`;
 const period = next.plan_validity_months === 12 ? "year" : `${next.plan_validity_months} months`;
+const perPage = (p) => (p.credits > 0 ? `₹${(p.price_inr / p.credits).toFixed(2)} a page` : "");
 const planText = next.plans
-  .map((p) => `${p.name} ${rs(p.price_inr)} a ${period} (${p.users === 1 ? "1 user" : `${p.users} users`}, ${p.credits.toLocaleString("en-IN")} AI credits)`)
+  .map((p) => `${p.name} ${rs(p.price_inr)} a ${period} for ${p.credits.toLocaleString("en-IN")} pages (${perPage(p)}${p.users == null ? "" : p.users === 1 ? ", 1 user" : `, ${p.users} users`})`)
   .join(", ");
-const priceSentence = `Price: plans with AI credits included: ${planText}; 1 credit checks 1 page; extra credits ${rs(next.extra_credit_price_inr)} each; failed, stopped and unreadable copies are free; ${next.trial_days}-day free trial without a card (1 teacher, ${next.demo_credits} free AI credits) at https://evalezy.vacademy.io/signup/start.`;
+const payg = `pay as you go ${rs(next.extra_credit_price_inr)} a page with no yearly fee`;
+const priceSentence = `Price: yearly plans that include a pool of pages: ${planText}; ${payg}; you are charged for the pages actually checked, blank pages are not counted, and failed, stopped and unreadable copies are free; prices exclude 18% GST; ${next.trial_days}-day free trial without a card (1 teacher, ${next.demo_credits} free pages) at https://evalezy.vacademy.io/signup/start.`;
 const fixed = llms
   .replace(/Price: [^\n]*?signup\/start\./, priceSentence)
-  .replace(/^- \[Pricing\]\(https:\/\/evalezy\.com\/pricing\/\): .*$/m, `- [Pricing](https://evalezy.com/pricing/): ${planText}; 1 credit checks 1 page; extra credits ${rs(next.extra_credit_price_inr)}; ${next.trial_days}-day free trial`)
+  .replace(/^- \[Pricing\]\(https:\/\/evalezy\.com\/pricing\/\): .*$/m, `- [Pricing](https://evalezy.com/pricing/): ${planText}; ${payg}; ${next.trial_days}-day free trial`)
   .replace(/\b\d+-day (free )?trial/g, (_m, free) => `${next.trial_days}-day ${free ?? ""}trial`)
-  .replace(/\b\d+ free AI credits/g, `${next.demo_credits} free AI credits`);
+  .replace(/\b\d+ free (AI credits|pages)/g, `${next.demo_credits} free pages`);
 if (fixed !== llms) writeFileSync(LLMS, fixed);
 console.log(`trial offer: ${next.trial_days} days, ${next.demo_credits} credits (${source})`);

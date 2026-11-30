@@ -60,7 +60,7 @@ export default function Page() {
         },
         {
           q: "Is there a free way to check a class of answer sheets with AI?",
-          a: `Evalezy has a ${TRIAL_DAYS}-day free trial with ${TRIAL_CREDITS} AI credits and no card; 1 credit checks 1 handwritten page, so you can check a real test before paying. A chatbot’s free plan can check single answers but limits how many images you can upload.`,
+          a: `Evalezy has a ${TRIAL_DAYS}-day free trial with ${TRIAL_CREDITS} free pages and no card, so you can check a real test before paying. A chatbot’s free plan can check single answers but limits how many images you can upload.`,
         },
       ]}
     >
@@ -150,7 +150,7 @@ export default function Page() {
           ["Matching to students", "Typed by hand", "Name and roll number read from page one and matched to your list; unsure matches wait for the teacher"],
           ["What students get", "Nothing, unless you copy the text out", "Their own copy checked in red pen, total circled, emailed when you release"],
           ["Who releases marks", "Whoever copies them out", "Marks are drafts until a teacher reviews and presses Release Result"],
-          ["Cost", "Chatbot plan; your time", "1 credit per page from your plan; failed and unreadable copies free"],
+          ["Cost", "Chatbot plan; your time", "By the page checked, from your plan or pay as you go; failed and unreadable copies free"],
         ]}
       />
       <p>
@@ -178,7 +178,7 @@ export default function Page() {
           in red pen.
         </p>
         <p>
-          Try it on one real test: <a href={signupHref()} rel="nofollow">start the {TRIAL_DAYS}-day free trial</a> ({TRIAL_CREDITS} free credits, no card),
+          Try it on one real test: <a href={signupHref()} rel="nofollow">start the {TRIAL_DAYS}-day free trial</a> ({TRIAL_CREDITS} free pages, no card),
           or see the <Link href="/sample/">sample checked copy</Link> first.
         </p>
       </WhereEvalezyFits>

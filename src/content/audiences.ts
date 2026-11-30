@@ -37,7 +37,7 @@ export const AUDIENCES: Audience[] = [
       { q: "Does it work for CBSE, ICSE and state-board papers?", a: "Yes. Evalezy marks against the questions and marking scheme you give it, so the board does not matter. Upload your paper, check the drafted scheme against your board's marking guidelines, and edit any criterion before you run the check." },
       { q: "Our teachers check in notebooks, not answer booklets. Will phone photos work?", a: "Yes. The sample copy on this site is a phone photo of a spiral notebook. Pages are straightened and cleaned before reading. Very dark, blurred or cut-off photos fail with a clear message and are not charged, so you can re-scan them." },
       { q: "Can students see marks before the teacher checks them?", a: "No. AI marks are a draft. Students see \"Results pending\" until a teacher presses Release Result, and that rule is enforced on the server, not just hidden in the app." },
-      { q: "What does it cost a school?", a: "Each page checked uses 1 credit, and credits come with every yearly plan (see the pricing page). A section of 40 students writing an 8-page copy uses 320 credits for that paper. Failed and unreadable copies are free." },
+      { q: "What does it cost a school?", a: "You are charged for the pages actually checked, from a yearly plan of pages or pay as you go (see the pricing page). A section of 40 students writing an 8-page copy uses 320 pages for that paper. Blank pages are not counted, and failed and unreadable copies are free." },
     ],
   },
   {
@@ -64,7 +64,7 @@ export const AUDIENCES: Audience[] = [
       "Test more often without hiring more checkers",
       "One marking standard across batches, centres and faculty",
       "Checked copies students and parents can read line by line",
-      "1 credit a page, so a 6-page test uses 6 credits a student",
+      "Charged by the page, so a 6-page test uses 6 pages a student",
     ],
     example: { copies: 300, pages: 6, label: "a 300-student weekly test, 6 pages a copy" },
     faqs: [
@@ -164,7 +164,7 @@ export const AUDIENCES: Audience[] = [
       "Identical criteria applied to every script",
       "Per-question record: what was read, the marks, the reasons, who edited",
       "Unreadable scripts routed back, not guessed",
-      "Per-page pricing that scales with volume",
+      "Per-page pricing that falls as volume grows",
     ],
     example: { copies: 10000, pages: 12, label: "10,000 candidates, 12-page scripts" },
     faqs: [
@@ -198,7 +198,7 @@ export const AUDIENCES: Audience[] = [
       "The student's own copy checked in red pen, as a PDF to show learners",
       "A needs_review flag on the answers a teacher should look at",
       "Teacher review without building a screen: API exams appear in the Vacademy dashboard",
-      "₹1 / $0.01 per handwritten page, quoted before grading; failed and cancelled copies are free",
+      "1 credit per handwritten page (₹1 in India, $0.01 elsewhere), quoted before grading; failed and cancelled copies are free",
     ],
     example: { copies: 20000, pages: 5, label: "20,000 answer sheets a month, 5 pages each" },
     faqs: [
@@ -206,7 +206,7 @@ export const AUDIENCES: Audience[] = [
       { q: "Is it synchronous?", a: "No. A handwritten copy usually takes a few minutes, so grading is asynchronous: the submit call returns 202 straight away with the submission id, its place in the queue, an estimated ready time and the fixed price. Poll GET /submissions/{id}, or the GET /submissions?updated_since= feed when many copies are in flight. Webhooks are not available yet." },
       { q: "What do I get back?", a: "The status and totals, and for each question: marks awarded out of the maximum, each rubric criterion with its marks and reason, feedback, the answer as read, a confidence score and a needs_review flag. For handwritten copies, GET /submissions/{id}/checked-copy returns the red-pen PDF. Marks are drafts until you call finalize." },
       { q: "What can I send?", a: "Handwritten copies as PDFs only, one per candidate, up to 50 MB; phone photos must be combined into a PDF first, and the API does not yet split a bundled scan or match copies by name. Copies up to 40 pages are graded normally; 41 to 80 pages are graded and flagged for review. Typed tests send each answer as plain text. Questions go in as JSON, not as a question-paper PDF. English answers only for now." },
-      { q: "How is the API priced?", a: "1 credit per page of a handwritten PDF, blank pages included, and 1 credit per non-blank typed long answer; objective answers are free. At the standard rate a handwritten page costs ₹1 in India (excluding GST) or $0.01 elsewhere, the same as in the dashboard. The price is fixed and quoted before grading. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing." },
+      { q: "How is the API priced?", a: "1 credit per page of a handwritten PDF, blank pages included, and a typed answer counts as 1 page (1 credit) for each non-blank long answer; objective answers are free. 1 credit is 1 page and costs ₹1 in India (excluding GST) or $0.01 elsewhere. The price is fixed and quoted before grading. Failed and cancelled copies are not charged; re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing." },
     ],
   },
 ];

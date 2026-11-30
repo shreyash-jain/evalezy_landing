@@ -140,7 +140,7 @@ export default function Page() {
         OMR is cheaper per sheet for objective tests; there is no reason to use AI for a pure bubble sheet. For written
         answers the comparison is with teacher time. A class of 40 copies of 8 pages is 320 pages; at the typical
         speeds above, AI checking runs in the background for a few hours while the teacher spends their time reviewing
-        rather than reading every line. In Evalezy, 1 credit checks 1 handwritten page, and failed or unreadable copies
+        rather than reading every line. In Evalezy you pay by the handwritten page checked, and failed or unreadable copies
         are free; current plans are on the <Link href="/pricing/">pricing page</Link>. See also{" "}
         <Link href="/blog/how-to-check-answer-sheets-faster/">how to check answer sheets faster</Link>.
       </p>
@@ -152,7 +152,7 @@ export default function Page() {
           reviewing before release. It works on phone photos too, through the <Link href="/app/">Evalezy app</Link>.
         </p>
         <p>
-          Try it on one written test: <a href={signupHref()} rel="nofollow">{TRIAL_DAYS}-day free trial</a>, {TRIAL_CREDITS} credits, no card.
+          Try it on one written test: <a href={signupHref()} rel="nofollow">{TRIAL_DAYS}-day free trial</a>, {TRIAL_CREDITS} free pages, no card.
         </p>
       </WhereEvalezyFits>
 

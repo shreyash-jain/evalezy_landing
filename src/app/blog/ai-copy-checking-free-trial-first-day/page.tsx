@@ -1,7 +1,7 @@
 import { BlogShell, postMetadata, Callout, Steps, Table, WhereEvalezyFits } from "@/components/BlogShell";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { EXTRA_CREDIT_INR, PLANS, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, planPeriod, signupHref } from "@/lib/site";
+import { ENTERPRISE, EXTRA_CREDIT_INR, PLANS, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, copiesFor, perPage, perPageText, planPeriod, signupHref } from "@/lib/site";
 
 const SLUG = "ai-copy-checking-free-trial-first-day";
 export const metadata = postMetadata(SLUG);
@@ -14,7 +14,7 @@ function TrialCta({ label = `Start your ${TRIAL_DAYS}-day free trial` }: { label
     <div className="my-8 flex flex-col gap-3 rounded-2xl border border-pen-100 bg-pen-50/60 p-6 sm:flex-row sm:items-center sm:justify-between">
       <div>
         <p className="!mt-0 font-bold text-ink">Check your own copies free for {TRIAL_DAYS} days</p>
-        <p className="!mt-1 text-sm text-slate-600">No card needed. 1 teacher, {TRIAL_CREDITS} free AI credits.</p>
+        <p className="!mt-1 text-sm text-slate-600">No card needed. 1 teacher, {TRIAL_CREDITS} free pages.</p>
       </div>
       <a href={signupHref()} className="btn btn-pen shrink-0 !text-white !no-underline" rel="nofollow" data-track="cta_trial_click">
         {label} <ArrowRight className="h-4 w-4" />
@@ -28,11 +28,11 @@ export default function Page() {
     <BlogShell
       slug={SLUG}
       takeaways={[
-        `You can try Evalezy’s AI copy checking free for ${TRIAL_DAYS} days, with no card: 1 teacher and ${TRIAL_CREDITS} free AI credits, which check ${TRIAL_CREDITS} pages of real answer copies.`,
+        `You can try Evalezy’s AI copy checking free for ${TRIAL_DAYS} days, with no card: 1 teacher and ${TRIAL_CREDITS} free pages of real answer copies.`,
         "Sign up with Google on the web, or with your email (a one-time code) plus a username and password, on the web or in the app.",
         `Spend day one on one real test: import the question paper, check the marking scheme, pick the pen, then check about ${Math.max(1, Math.floor(TRIAL_CREDITS / 7))} real copies.`,
         "Review the AI marks, correct what needs correcting, update the checked copies and download or release them, so you judge the whole workflow, not a demo.",
-        `When the trial ends, uploads stop and your reports stay for 30 days. Plans start at ${inr(cheapestPlan().price_inr)} a ${planPeriod()} with AI credits included; extra credits are ₹${EXTRA_CREDIT_INR} each.`,
+        `When the trial ends, uploads stop and your reports stay for 30 days. Yearly plans start at ${inr(cheapestPlan().price_inr)} for ${cheapestPlan().credits.toLocaleString("en-IN")} pages, or pay as you go at ${perPageText(EXTRA_CREDIT_INR)} a page.`,
       ]}
       toc={[
         { id: "what-you-get", label: "What the free trial includes" },
@@ -44,11 +44,11 @@ export default function Page() {
       faqs={[
         {
           q: "Is the Evalezy free trial really free?",
-          a: `Yes. ${TRIAL_DAYS} days, no card needed, for 1 teacher and ${TRIAL_CREDITS} free AI credits. You are not charged when the trial ends.`,
+          a: `Yes. ${TRIAL_DAYS} days, no card needed, for 1 teacher and ${TRIAL_CREDITS} free pages. You are not charged when the trial ends.`,
         },
         {
           q: "How many copies can I check in the trial?",
-          a: `You get ${TRIAL_CREDITS} AI credits, and 1 credit checks 1 handwritten page, so about ${TRIAL_CREDITS} pages: for example about ${Math.floor(TRIAL_CREDITS / 7)} copies of 7 pages. Failed and unreadable copies do not count.`,
+          a: `You get ${TRIAL_CREDITS} free pages: about ${copiesFor(TRIAL_CREDITS)} copies of 12 pages, or about ${Math.floor(TRIAL_CREDITS / 7)} copies of 7 pages. Blank pages are not counted, and failed and unreadable copies do not count.`,
         },
         {
           q: "Can I sign up on my phone?",
@@ -66,7 +66,7 @@ export default function Page() {
     >
       <p>
         The best way to judge AI copy checking is on your own answer sheets. Evalezy’s free trial gives you{" "}
-        <strong>{TRIAL_DAYS} days, 1 teacher and {TRIAL_CREDITS} free AI credits</strong>, with no card. This guide shows what to do on day
+        <strong>{TRIAL_DAYS} days, 1 teacher and {TRIAL_CREDITS} free pages</strong>, with no card. This guide shows what to do on day
         one so that, by the end of the trial, you know whether it works for your school or coaching institute.
       </p>
       <TrialCta />
@@ -77,7 +77,7 @@ export default function Page() {
         rows={[
           ["Length", `${TRIAL_DAYS} days`],
           ["Teachers", "1"],
-          ["AI credits", `${TRIAL_CREDITS} (1 credit checks 1 handwritten page)`],
+          ["Free pages", `${TRIAL_CREDITS} (about ${copiesFor(TRIAL_CREDITS)} copies)`],
           ["Card", "Not needed"],
           ["Features", "The full flow: question paper import, marking schemes, name reading and matching, the red-pen checked copy, teacher review and release"],
           ["Where", "On the web, and in the Evalezy app"],
@@ -112,9 +112,9 @@ export default function Page() {
           { title: "Download or release", body: "Download the checked copies (in the app, as one zip through the share sheet), or release results so each student is emailed their copy." },
         ]}
       />
-      <Callout title={`Make ${TRIAL_CREDITS} credits count`} tone="tip">
+      <Callout title={`Make ${TRIAL_CREDITS} pages count`} tone="tip">
         <p>
-          Each page of a handwritten copy uses one credit of your trial. Choose copies that show your real range, a good
+          Each page checked uses one page of your trial; blank pages are not counted. Choose copies that show your real range, a good
           one, a weak one, an untidy one, rather than many copies from the same student group. Failed and unreadable
           copies do not count.
         </p>
@@ -144,17 +144,18 @@ export default function Page() {
       <h2 id="after">After the trial</h2>
       <p>
         When the {TRIAL_DAYS} days end, uploads stop and your reports stay for 30 days. To keep checking, pick a plan:
-        every plan includes AI credits for a {planPeriod()}, and extra credits cost ₹{EXTRA_CREDIT_INR} each. Current plans are on the{" "}
+        every plan is a pool of pages for a {planPeriod()}, for any number of teachers, or pay as you go at {perPageText(EXTRA_CREDIT_INR)} a page. Current plans are on the{" "}
         <Link href="/pricing/">pricing page</Link>:
       </p>
       <Table
-        head={["Plan", "Users", "AI credits included", `Price (per ${planPeriod()}, before GST)`]}
+        head={["Plan", `Pages for the ${planPeriod()}`, "Price per page", `Price (per ${planPeriod()}, before GST)`]}
         rows={[
-          ...PLANS.map((p) => [p.name, p.users === 1 ? "1" : `Up to ${p.users}`, p.credits.toLocaleString("en-IN"), inr(p.price_inr)]),
-          ["Enterprise", `More than ${Math.max(...PLANS.map((p) => p.users))}`, "Custom", "Talk to us"],
+          ...PLANS.map((p) => [p.name, p.credits.toLocaleString("en-IN"), perPageText(perPage(p)), inr(p.price_inr)]),
+          ["Enterprise", `${ENTERPRISE.pages.toLocaleString("en-IN")}+`, `From ${perPageText(ENTERPRISE.from_per_page_inr)}`, `From ${inr(ENTERPRISE.from_price_inr)}: talk to us`],
+          ["Pay as you go", "Any number, from 500", perPageText(EXTRA_CREDIT_INR), "No yearly fee"],
         ]}
       />
-      <p>1 credit checks 1 page; extra credits are ₹{EXTRA_CREDIT_INR} each. No setup fee. Failed and unreadable copies are free.</p>
+      <p>You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free.</p>
       <TrialCta label="Start free trial" />
 
       <WhereEvalezyFits>

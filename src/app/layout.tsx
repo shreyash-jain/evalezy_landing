@@ -6,7 +6,7 @@ import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Tracking } from "@/components/Tracking";
-import { COMPANY, DOCS_URL, SALES_EMAIL, SITE, SITE_NAME, WHATSAPP_NUMBER, PLANS, TRIAL_CREDITS, TRIAL_DAYS, EXTRA_CREDIT_INR, planPeriod } from "@/lib/site";
+import { COMPANY, DOCS_URL, SALES_EMAIL, SITE, SITE_NAME, WHATSAPP_NUMBER, PLANS, PLAN_MONTHS, PRICE_USD, TRIAL_CREDITS, TRIAL_DAYS, EXTRA_CREDIT_INR, MIN_TOP_UP_PAGES, cheapestPlan, perPage, perPageText, planPeriod } from "@/lib/site";
 
 /*
  * Fonts are self-hosted (src/fonts/*.woff2, latin + latin-ext + ₹ and maths symbols, cut from the Google Fonts
@@ -31,7 +31,7 @@ const GTM_ID = "GTM-5C4DDJ6W";
 const GA4_ID = "G-5PTM41JPLC";
 
 const DESCRIPTION =
-  "Evalezy is AI copy checking software for handwritten answer sheets. It returns each student's copy checked in red pen: ticks, crosses, notes, marks per question and the total circled. Bulk upload, automatic student matching, teacher review. Free trial, then yearly plans with AI credits.";
+  `Evalezy is AI copy checking software for handwritten answer sheets. It returns each student's copy checked in red pen: ticks, crosses, notes, marks per question and the total circled. Bulk upload, automatic student matching, teacher review. Free trial, then yearly plans of pages from ₹${cheapestPlan().price_inr.toLocaleString("en-IN")}, or pay as you go at ${perPageText(EXTRA_CREDIT_INR)} a page.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -129,10 +129,10 @@ const jsonLd = {
         "Evaluation API for developers",
       ],
       offers: [
-        { "@type": "Offer", name: "Free trial", price: "0", priceCurrency: "INR", description: `${TRIAL_DAYS}-day free trial, no card: 1 teacher, ${TRIAL_CREDITS} free AI credits (1 credit checks 1 page)` },
-        ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} (${planPeriod()})`, price: String(p.price_inr), priceCurrency: "INR", description: `${p.users === 1 ? "1 user" : `Up to ${p.users} users`}, ${p.credits} AI credits included; extra credits ₹${EXTRA_CREDIT_INR} each; excluding GST` })),
-        { "@type": "Offer", name: "Extra credit (India)", price: String(EXTRA_CREDIT_INR), priceCurrency: "INR", description: "One extra AI credit (checks 1 answer-sheet page) after a plan\u2019s credits, excluding GST" },
-        { "@type": "Offer", name: "Per page checked", price: "0.01", priceCurrency: "USD", description: "$0.01 per answer-sheet page checked" },
+        { "@type": "Offer", name: "Free trial", price: "0", priceCurrency: "INR", description: `${TRIAL_DAYS}-day free trial, no card: 1 teacher, ${TRIAL_CREDITS} free pages` },
+        ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} (${planPeriod()})`, price: String(p.price_inr), priceCurrency: "INR", description: `${p.credits.toLocaleString("en-IN")} pages checked, valid for ${PLAN_MONTHS} months (${perPageText(perPage(p))} a page); any number of teachers; AI reports included; excluding GST` })),
+        { "@type": "Offer", name: "Pay as you go (per page)", price: String(EXTRA_CREDIT_INR), priceCurrency: "INR", description: `${perPageText(EXTRA_CREDIT_INR)} per answer-sheet page checked, no yearly fee; buy any number of pages from ${MIN_TOP_UP_PAGES}; these pages do not expire; excluding GST` },
+        { "@type": "Offer", name: "Evaluation API, outside India (per page)", price: String(PRICE_USD), priceCurrency: "USD", description: `Evaluation API price outside India: $${PRICE_USD} per credit; 1 credit is 1 answer-sheet page` },
       ],
       publisher: { "@id": `${SITE}/#org` },
     },

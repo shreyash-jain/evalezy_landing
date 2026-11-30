@@ -1,9 +1,42 @@
 {
-  "trial_days": 3,
-  "demo_credits": 50,
+  "trial_days": 7,
+  "demo_credits": 60,
   "plans": [
-    { "key": "starter", "name": "Starter", "price_inr": 5000, "credits": 100, "users": 1 },
-    { "key": "team", "name": "Team", "price_inr": 20000, "credits": 2000, "users": 15 }
+    {
+      "key": "starter",
+      "name": "Starter",
+      "price_inr": 25000,
+      "credits": 35000,
+      "users": null
+    },
+    {
+      "key": "basic",
+      "name": "Basic",
+      "price_inr": 60000,
+      "credits": 100000,
+      "users": null
+    },
+    {
+      "key": "growth",
+      "name": "Growth",
+      "price_inr": 120000,
+      "credits": 220000,
+      "users": null
+    },
+    {
+      "key": "pro",
+      "name": "Pro",
+      "price_inr": 200000,
+      "credits": 400000,
+      "users": null
+    },
+    {
+      "key": "scale",
+      "name": "Scale",
+      "price_inr": 500000,
+      "credits": 1100000,
+      "users": null
+    }
   ],
   "plan_validity_months": 12,
   "extra_credit_price_inr": 1

@@ -12,7 +12,7 @@ export const OG_IMAGES = [{ url: "/og.png", width: 1200, height: 630, alt: "An a
 export const COMPANY = "Vidyayatan Technologies LLP";
 export const TAGLINE = "AI answer-sheet checking that looks like a teacher's red pen.";
 
-/** Price per checked page. Owner decision 2026-10-01 (see docs/PRODUCT_FACTS.md). */
+/** Pay-as-you-go price per checked page, and the API's price outside India (see docs/PRODUCT_FACTS.md). */
 export const PRICE_INR = 1;
 export const PRICE_USD = 0.01;
 
@@ -39,28 +39,63 @@ export interface Plan {
   name: string;
   /** Price for one plan period, in rupees, before GST. */
   price_inr: number;
-  /** AI credits included for the plan period; 1 credit checks 1 page. */
+  /** Pages included for the plan period (1 AI credit checks 1 page). */
   credits: number;
-  users: number;
+  /** Teachers who can use it; null = any number (every page-pool plan). */
+  users: number | null;
 }
 /** Paid plans, plan length and extra-credit price: set on the health dashboard (Products → Evalezy → Pricing). */
 export const PLANS: Plan[] = trialOffer.plans;
+
+/*
+ * Pricing rules (owner, 30 Nov 2026; docs/PRODUCT_FACTS.md "Pricing"). Plans are yearly pools of
+ * pages; billing is by the page actually checked. These are not on the health dashboard.
+ */
+/** A "copy" is shown as this many pages (front and back counted), only to picture what a plan covers. */
+export const PAGES_PER_COPY = 12;
+/** A plan holder adds pages at the plan's own per-page price plus this much. */
+export const TOP_UP_MARKUP_PERCENT = 15;
+/** Fewest pages one pay-as-you-go or top-up purchase can be. */
+export const MIN_TOP_UP_PAGES = 500;
+/** Up to this share of a plan's unused pages carries over when the plan is renewed. */
+export const ROLLOVER_PERCENT = 20;
+export const GST_PERCENT = 18;
+/** Enterprise: a price agreed with us, never bought online. */
+export const ENTERPRISE = { from_per_page_inr: 0.4, from_price_inr: 1000000, pages: 2500000 } as const;
+/** Pages a student writes in a year, for the "how many students" estimates on /pricing/. */
+export const PAGES_PER_STUDENT = { school: 250, college: 320, coaching: 320 } as const;
+
+/** About how many 12-page copies a number of pages checks, rounded down. */
+export const copiesFor = (pages: number): number => {
+  const copies = Math.floor(pages / PAGES_PER_COPY);
+  if (copies >= 1000) return Math.floor(copies / 100) * 100;
+  if (copies >= 100) return Math.floor(copies / 10) * 10;
+  return Math.max(0, copies);
+};
+/** A plan's price for one page, in rupees. */
+export const perPage = (p: Pick<Plan, "price_inr" | "credits">): number => (p.credits > 0 ? p.price_inr / p.credits : 0);
+/** ₹0.71, ₹1: a per-page price. */
+export const perPageText = (rupees: number): string => (Number.isInteger(rupees) ? `₹${rupees}` : `₹${rupees.toFixed(2)}`);
 export const PLAN_MONTHS: number = trialOffer.plan_validity_months;
 export const EXTRA_CREDIT_INR: number = trialOffer.extra_credit_price_inr;
 /** "year" for 12 months, else "N months". */
 export const planPeriod = (months: number = PLAN_MONTHS) => (months === 12 ? "year" : months === 1 ? "month" : `${months} months`);
 export const cheapestPlan = (plans: Plan[] = PLANS) => plans.reduce((a, b) => (b.price_inr < a.price_inr ? b : a), plans[0]);
 /**
- * Evalezy OnSite (owner, 21 Nov 2026): an all-in-one printer (scan + print) for the school plus AI credits.
- * Sold through a demo, not online, so it is NOT on the health dashboard's Pricing form: plans saved there get
- * an online Buy button, and that checkout never asks for a delivery address. Facts: docs/PRODUCT_FACTS.md.
+ * Evalezy OnSite (owner, 30 Nov 2026): an add-on to any plan, not a plan of its own. The kit is an
+ * all-in-one printer (scan + print) with setup, paid once; a visit is a member of our team at the
+ * school for a day. Sold through a demo, not online (the online checkout never asks for a delivery
+ * address). Facts: docs/PRODUCT_FACTS.md.
  */
 export const ONSITE = {
   name: "Evalezy OnSite",
-  price_inr: 40000,
-  credits: 5000,
-  /** The price includes online support. This much more adds on-site support: a member of our team at the school. */
-  onsite_support_inr: 10000,
+  /** The kit, once, on top of any plan. */
+  kit_inr: 49000,
+  /** Plans (by key) that include the kit at no extra cost; Enterprise does too. */
+  kit_included_in: ["scale"] as readonly string[],
+  /** One day of our team at the school: scanning, checking and printing. */
+  visit_inr: 15000,
+  visit_pack: { days: 5, price_inr: 60000 },
 } as const;
 /** source= on app links when the visit has no known source (a direct visit). */
 export const DEFAULT_SOURCE = "website";
@@ -107,9 +142,9 @@ export const PAGES: SitePage[] = [
   { path: "/teacher-review/", label: "Teacher review & release", group: "product", title: "Teacher Review: Approve AI Marks Before Release", description: "AI marks land as a draft. Teachers see each answer, the feedback and the criteria, change any mark, then release results. Edited marks are never overwritten." },
   { path: "/typed-answers/", label: "Typed essays & long answers", group: "product", title: "AI Essay Grading for Online Long-Answer Questions", description: "Evalezy also grades essays, letters and emails typed in an online test, on format, content, organisation and language, with word limits and a teacher review." },
   { path: "/app/", label: "Evalezy mobile app", group: "product", title: "Evalezy App: Check Answer Sheets on Your Phone", description: "The Evalezy app, on iPhone now and Android soon: create the test from the paper, photograph each copy, check the class with AI and share the checked copies." },
-  { path: "/onsite/", label: "Evalezy OnSite", group: "product", title: "Evalezy OnSite: A Printer That Scans, AI Checks and Prints Copies", description: `Evalezy OnSite: ₹${ONSITE.price_inr.toLocaleString("en-IN")} + GST for an all-in-one printer at your school and ${ONSITE.credits.toLocaleString("en-IN")} AI credits. Scan answer sheets, Evalezy checks them, print the red-pen copies.` },
+  { path: "/onsite/", label: "Evalezy OnSite", group: "product", title: "Evalezy OnSite: A Printer That Scans, AI Checks and Prints Copies", description: `Evalezy OnSite: an all-in-one printer for your school, added to any Evalezy plan for ₹${ONSITE.kit_inr.toLocaleString("en-IN")} once + GST. Scan answer sheets, Evalezy checks them, print the red-pen copies.` },
   { path: "/api/", label: "Evaluation API", group: "product", title: "Answer Sheet Evaluation API for Developers", description: "Grade handwritten copies and typed long answers from your own exam system: upload PDFs, read question-wise marks and the checked copy. Docs at docs.evalezy.com." },
-  { path: "/pricing/", label: "Pricing", group: "product", title: `Pricing: From ₹${cheapestPlan().price_inr.toLocaleString("en-IN")} a ${planPeriod()[0].toUpperCase()}${planPeriod().slice(1)}, AI Credits Included`, description: `Evalezy plans include AI credits: ${PLANS.map((p) => `${p.name} ₹${p.price_inr.toLocaleString("en-IN")} with ${p.credits.toLocaleString("en-IN")} credits`).join(", ")}. 1 credit checks 1 page; extra credits ₹${EXTRA_CREDIT_INR}. Free ${TRIAL_DAYS}-day trial.` },
+  { path: "/pricing/", label: "Pricing", group: "product", title: `Pricing: Plans From ₹${cheapestPlan().price_inr.toLocaleString("en-IN")} a ${planPeriod()[0].toUpperCase()}${planPeriod().slice(1)}, or ₹${EXTRA_CREDIT_INR} a Page`, description: `Evalezy yearly plans include a pool of pages: ${PLANS.map((p) => `${p.name} ₹${p.price_inr.toLocaleString("en-IN")} for ${p.credits.toLocaleString("en-IN")} pages`).join(", ")}. Or pay as you go at ₹${EXTRA_CREDIT_INR} a page. Free ${TRIAL_DAYS}-day trial.` },
   { path: "/side-by-side/", label: "AI vs teacher: one copy", group: "product", title: "AI vs Teacher: One Answer Copy, Checked Twice", description: "One maths copy checked by a teacher and by Evalezy, page by page. Evalezy caught 2 slips the teacher ticked; the teacher caught 5 answers it misread." },
   { path: "/sample/", label: "See a checked copy", group: "product", title: "Sample: A Real Answer Sheet Checked by Evalezy", description: "A real 7-page Class IX Social Science copy checked by Evalezy: ticks, crosses, corrections, half marks, margin notes and a circled total of 38/80." },
   // Resources

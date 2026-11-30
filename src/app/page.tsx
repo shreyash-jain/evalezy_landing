@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, FileStack, ScanLine, Search, ShieldCheck, Sigma, Timer, UserRoundCheck } from "lucide-react";
-import { DOCS_URL, EXTRA_CREDIT_INR, PLANS, SITE, TRIAL_CREDITS, TRIAL_DAYS, bookHref, cheapestPlan, demoHref, planPeriod } from "@/lib/site";
+import { DOCS_URL, ENTERPRISE, EXTRA_CREDIT_INR, GST_PERCENT, PLANS, SITE, TRIAL_CREDITS, TRIAL_DAYS, bookHref, cheapestPlan, demoHref, perPage, perPageText, planPeriod } from "@/lib/site";
 
 import { AUDIENCES } from "@/content/audiences";
 import { HOME_FAQS } from "@/content/faqs";
@@ -367,7 +367,7 @@ export default function Home() {
                 ["Student gets their own copy back, checked", "Yes, in red pen, total circled", "Not described: scorecards and feedback", "Depends on the teacher's time"],
                 ["Copies matched to students by name and roll number", "Yes, never guessed", "Not described", "By hand"],
                 ["Same marking scheme for every copy", "Yes, one per question", "Yes, standard rubrics", "Drifts with fatigue"],
-                ["Published price", "Yes, yearly plans with credits; failed copies free", "No, book a demo", "Teacher hours"],
+                ["Published price", "Yes: yearly plans of pages, or ₹1 a page; failed copies free", "No, book a demo", "Teacher hours"],
                 ["Public grading API", "Yes, docs.evalezy.com", "Not documented", "—"],
                 ["Hindi and regional-language answers", "Not yet: English only", "Yes: English, Hindi, Sanskrit", "Yes"],
                 ["Question papers, OMR, LMS and analytics in one suite", "No: Evalezy focuses on checking (part of Vacademy)", "Yes", "—"],
@@ -397,7 +397,7 @@ export default function Home() {
             <h2 className="h-section mt-3 text-ink">No scanner? Check the whole class from your phone.</h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
               Photograph each student&apos;s copy, tap Next student, and send the class for checking. Every copy is matched
-              to its student and comes back checked in red pen, ready to share as one zip. Same login, same credits.
+              to its student and comes back checked in red pen, ready to share as one zip. Same login, same plan and pages.
             </p>
             <ol className="mt-8 grid gap-3 sm:grid-cols-2">
               {[
@@ -463,18 +463,19 @@ export default function Home() {
           <div className="max-w-3xl">
             <p className="eyebrow">Pricing</p>
             <h2 className="h-section mt-3 text-ink">
-              Plans from {inrStr(cheapestPlan().price_inr)} a {planPeriod()}, extra pages <PenCircle>₹{EXTRA_CREDIT_INR}</PenCircle>.
+              Plans from {inrStr(cheapestPlan().price_inr)} a {planPeriod()}, or pay as you go at <PenCircle>{perPageText(EXTRA_CREDIT_INR)}</PenCircle> a page.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
-              {PLANS.map((p) => `${p.name}: ${inrStr(p.price_inr)} a ${planPeriod()} with ${p.credits.toLocaleString("en-IN")} AI credits for ${p.users === 1 ? "1 user" : `up to ${p.users} users`}`).join(". ")}. 1 credit checks 1 page; extra credits ₹{EXTRA_CREDIT_INR} each. Try it free for {TRIAL_DAYS} days with {TRIAL_CREDITS} free AI credits, no card needed. API: ₹1 a page, no plan needed.
+              Each plan is a pool of pages for the {planPeriod()}, for any number of teachers, with AI reports included.{" "}
+              {PLANS.map((p) => `${p.name}: ${inrStr(p.price_inr)} for ${p.credits.toLocaleString("en-IN")} pages (${perPageText(perPage(p))} a page)`).join(". ")}. You are charged for the pages actually checked, and blank pages are not counted. Try it free for {TRIAL_DAYS} days with {TRIAL_CREDITS} free pages, no card needed. Prices exclude {GST_PERCENT}% GST.
             </p>
             <TickList
               className="mt-6"
               items={[
                 "Question paper import, marking schemes, name matching and teacher review included",
                 "Failed, stopped and unreadable copies are not charged",
-                "A 7-page copy uses 7 credits",
-                "Volume plans for exam bodies and platforms",
+                "A 7-page copy uses 7 pages; blank pages are not counted",
+                `Enterprise for ${ENTERPRISE.pages.toLocaleString("en-IN")}+ pages a ${planPeriod()}, from ${perPageText(ENTERPRISE.from_per_page_inr)} a page: talk to us`,
               ]}
             />
             <Link href="/pricing/" className="mt-8 inline-flex items-center gap-1 font-semibold text-pen-700">Full pricing <ArrowRight className="h-4 w-4" /></Link>

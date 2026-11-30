@@ -55,38 +55,65 @@ Evalezy is the AI copy-checking engine of the Vacademy platform (Vidyayatan Tech
 
 ## Pricing **(owner)**
 
-- **Plans with AI credits included (owner, 9 Nov 2026).** Starter ₹5,000 a year: 1 user, 100 AI credits. Team
-  ₹20,000 a year: up to 15 users, 2,000 AI credits. 1 credit checks 1 handwritten page. A plan and its credits last
-  1 year. After the credits are used, extra credits are ₹1 each. No monthly option. Enterprise custom above 15 users or
-  1,00,000+ pages a month. No setup fee. The API stays ₹1 / $0.01 a page with no plan. All of these numbers (plans,
-  months, extra-credit price, trial days, trial credits) are set on the health dashboard (Products → Evalezy → Pricing
-  and Trial) and read by the site at build (`scripts/trial-offer.mjs` → `src/content/trialOffer.json`, llms.txt) and
-  live on the pricing cards, calculators and nav. Never hardcode them in copy; in old posts say "1 credit per page,
-  credits included in every plan" and link /pricing/. (Replaces "yearly fee + ₹1 per page", 4 Nov, and "no
-  subscription", 1 Oct.)
-  - Not enforced yet: user limits per plan, plan purchase online, plan expiry. Plans are sold by talking to us; the
-    site's plan buttons start the trial.
-- **Free trial: 3 days, no card, 1 teacher, 50 free AI credits (1 credit checks 1 handwritten page).** Owner, 9 Nov 2026. Days and credits are set on the health dashboard (Products → Evalezy: Trial days, Credits for each new sign-up); the site reads them at build (`scripts/trial-offer.mjs` → `src/content/trialOffer.json`) and the nav/calculator trial buttons read them live. Never hardcode either number in copy. Sign-up with Google, or email with OTP plus username and password.
-  After it ends uploads stop and reports stay for 30 days. Owner, 4 Nov 2026 (`Self_Signup_Flow_Plan`).
+**Owner decision 30 Nov 2026.** Plans are yearly pools of pages; billing is by the page actually checked. This
+replaces "plans with AI credits included" (Starter ₹5,000 / 100 credits / 1 user, Team ₹20,000 / 2,000 credits /
+15 users, extra credits ₹1 each; 9 Nov), "yearly fee + ₹1 per page" (4 Nov) and "no subscription" (1 Oct). All
+prices exclude 18% GST.
+
+- **Yearly plans.** Each is a pool of pages valid 12 months, for any number of teachers, with AI reports (student
+  and class) included:
+
+  | Plan | Price a year | Pages | Per page | About (12-page copies) |
+  |---|---|---|---|---|
+  | Starter | ₹25,000 | 35,000 | ₹0.71 | 2,900 copies |
+  | Basic | ₹60,000 | 1,00,000 | ₹0.60 | 8,300 copies |
+  | Growth | ₹1,20,000 | 2,20,000 | ₹0.55 | 18,300 copies |
+  | Pro | ₹2,00,000 | 4,00,000 | ₹0.50 | 33,300 copies |
+  | Scale | ₹5,00,000 | 11,00,000 | ₹0.45 | 91,600 copies |
+
+- **Enterprise:** from ₹10,00,000 a year for 25,00,000+ pages, from ₹0.40 a page. Agreed with us ("talk to us"),
+  never bought online.
+- **Pay as you go:** ₹1 a page, no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way
+  do not expire.
+- **What is charged:** the pages actually checked. Blank pages are not counted (dashboard and app). A typed long
+  answer in the dashboard counts as 1 page.
+- **A "copy" is 12 pages** (front and back counted), only to picture what a plan covers, e.g. 35,000 pages ≈ 2,900
+  copies.
+- **Validity and carry-over:** plan pages are valid for 12 months; up to 20% of unused pages carry over when the plan
+  is renewed.
+- **More pages on a plan:** a plan holder adds pages at the plan's per-page price + 15%.
+- **Upgrading mid-year:** you pay only the difference.
+- **Free:** failed, stopped and unreadable copies; reading names and matching. **Charged again:** a re-check (it is
+  a fresh check). Teacher edits are free.
+- **No plan limits teachers.** Never write "for one teacher", "up to 15 teachers" or "more than 15 teachers".
+- **How it is bought:** plans and pages are bought online in the app, paid through Razorpay (UPI, cards, net
+  banking), with a GST invoice. No setup fee.
+- **Free trial: 7 days, 60 free pages (about 5 copies), 1 teacher, no card.** Sign-up with Google, or email with OTP
+  plus username and password. After it ends uploads stop and reports stay for 30 days (owner, 4 Nov 2026,
+  `Self_Signup_Flow_Plan`).
 - Everything else in the flow is included (question paper import, marking schemes, name reading and matching,
   teacher review, release emails). **(owner — confirm)**
-- Same rate on the API. **(owner)**
-- Prices exclude GST in India.
-- Dashboard and app bill **1 credit per page** of a handwritten copy since platform #3674 (merged 4 Nov 2026, V646);
-  a typed long answer is 1 credit. Before that the dashboard billed 1 credit + 0.2 per question per copy.
-- Yearly plans cannot be bought online yet (Phase 2): plan buttons start the free trial; credits are recharged in
-  the dashboard. Say "start free trial" / "talk to us", never "buy now".
+- **Words:** say "pages" (and "copies" where it helps). Do not say "AI credits" or "credits" in customer-facing copy,
+  except on the API pages and sections, where the API's unit is still a credit (see "API" below).
+- **Where the numbers live:** plans, plan months, the pay-as-you-go price, trial days and trial pages are set on the
+  health dashboard (Products → Evalezy → Pricing and Trial) and read by the site at build (`scripts/trial-offer.mjs`
+  → `src/content/trialOffer.json`, llms.txt) and live on the pricing cards, calculators and nav. The rules that are
+  not on the health dashboard are constants in `src/lib/site.ts`: `PAGES_PER_COPY` (12), `TOP_UP_MARKUP_PERCENT`
+  (15), `MIN_TOP_UP_PAGES` (500), `ROLLOVER_PERCENT` (20), `GST_PERCENT` (18), `ENTERPRISE`. Use the helpers
+  (`PLANS`, `perPage`, `perPageText`, `copiesFor`, `cheapestPlan`) in code; plain prose such as blog posts may state
+  the numbers but must match this section.
 
-## Evalezy OnSite **(owner, 21 Nov 2026)**
+## Evalezy OnSite **(owner, 30 Nov 2026)**
 
-- **What it is:** a plan with an all-in-one printer (it scans and prints) for the school plus **5,000 AI credits**
-  (1 credit checks 1 page), for **₹40,000 + GST**. Extra credits ₹1 each, as on every plan. Price and credits live in
-  `ONSITE` in `src/lib/site.ts`; page `/onsite/`.
-- **Support (owner, 21 Nov 2026):** the ₹40,000 includes **online support**. For **₹10,000 more (+ GST)** we add
-  **on-site support**: a member of our team at the school who does the scanning, checking and printing. Teachers still
-  review and release marks. `ONSITE.onsite_support_inr`.
-- **Sold through a demo, not online.** It is deliberately NOT on the health dashboard's Pricing form: plans saved there
-  get an online Buy button, and that checkout never asks for a delivery address. CTAs say "Book an OnSite demo".
+- **What it is:** an **add-on to any plan**, not a plan of its own. (Replaces the 21 Nov bundle: ₹40,000 with 5,000
+  credits, +₹10,000 on-site support.) Numbers live in `ONSITE` in `src/lib/site.ts`; page `/onsite/`.
+- **OnSite kit:** an all-in-one printer (it scans and prints), with setup, for **₹49,000 once (+ GST)**, on top of any
+  plan. **Included at no extra cost with Scale and Enterprise.** `ONSITE.kit_inr`, `ONSITE.kit_included_in`.
+- **Visit:** a member of our team at the school for a day, doing the scanning, checking and printing: **₹15,000 a
+  day, or 5 days for ₹60,000 (+ GST)**. Teachers still review and release marks. `ONSITE.visit_inr`,
+  `ONSITE.visit_pack`.
+- **Sold through a demo call, not online.** It is deliberately NOT on the health dashboard's Pricing form: plans saved
+  there get an online Buy button, and that checkout never asks for a delivery address. CTAs say "Book an OnSite demo".
 - **Flow the site may describe** (today's product): scan each student's copy to a PDF on the printer → upload the PDFs
   in Evalezy (bulk upload, 200 at a time, 60 MB each) → name matching and AI checking → teacher review and release →
   download the checked copies and print them on the same printer.
@@ -96,10 +123,10 @@ Evalezy is the AI copy-checking engine of the Vacademy platform (Vidyayatan Tech
   (`standee-evalezy-36x72in.pdf`) and is illustrative, not the model supplied. The in/out copies are the
   /side-by-side/ maths copy, unchecked and checked by Evalezy, cropped above Q28 (the standee's checked render shows
   missing-glyph boxes in the Q28 note). Never name a printer brand or model from the photo.
-- **Not decided yet (never claim until the owner sets them):** for on-site support, how many days or visits, for
-  how long and in which cities, and what online support covers (channels, hours, reply time); plan length, number of users, printer make/model,
-  warranty, who keeps the printer after the plan, delivery cities and time, installation or training, renewal price,
-  and scans going from the printer into Evalezy by themselves (no such link exists today).
+- **Not decided yet (never claim until the owner sets them):** in which cities visits are offered, what online
+  support covers (channels, hours, reply time), printer make/model, warranty, who keeps the printer if the plan is
+  not renewed, delivery cities and time, training, and scans going from the printer into Evalezy by themselves (no
+  such link exists today).
 
 ## API (live since 2 Oct 2026, docs at https://docs.evalezy.com)
 
@@ -122,10 +149,13 @@ The Evaluation API is live (v1, changelog "2026-10-02 launch"). The docs are the
   (0–1), `needs_review` (e.g. confidence < 0.60), `source` (`ai`, `ai_reviewed`, `auto`); totals; checked copy PDF.
 - Copies up to 40 pages graded normally; 41–80 graded and flagged for review; > 80 refused (`too_many_pages`).
 - English only: Hindi/regional copies fail with `language_not_supported` and are not charged.
-- Pricing (API): **1 credit per page** of a handwritten PDF (blank pages included); **1 credit per non-blank typed
-  long answer**; objective answers free; fixed and quoted before grading (`POST /credits/quote`); failed and
-  cancelled not charged; re-evaluate charged again; overrides free. Credits are bought in the Vacademy dashboard; the
-  docs point to evalezy.com/pricing for the currency price (site: ₹1 / $0.01 per credit-page).
+- Pricing (API): the API's unit is still called a **credit**. **1 credit = 1 page = ₹1 in India (excluding GST) or
+  $0.01 elsewhere.** **1 credit per page** of a handwritten PDF, **blank pages included** (unlike the dashboard and
+  app: the API charges the pages it quotes at upload); **1 credit per non-blank typed long answer** (word it as "a
+  typed answer counts as 1 page / 1 credit"); objective answers free; fixed and quoted before grading
+  (`POST /credits/quote`); failed and cancelled not charged; re-evaluate charged again; overrides free. Credits are
+  bought in the Vacademy dashboard; the docs point to evalezy.com/pricing for the currency price. The yearly page
+  plans above are stated for the dashboard and app only, so do not write "the same price as the dashboard" for the API.
 - Exams created via the API appear in the Vacademy dashboard tagged "Source: API" so teachers can review there;
   dashboard-created exams are NOT visible to API keys.
 - Idempotency-Key on every POST (48 h); rate limits and a daily copy quota per institute (429 + Retry-After).
@@ -151,7 +181,7 @@ The Evalezy app (`io.evalezy.app`) is the dashboard's copy-checking flow in a ph
 
 | Claim the site may make | Source |
 |---|---|
-| Same login, same assessments, same credits and price (₹1 / page) as the dashboard | EVALEZY_APP.md intro |
+| Same login, same assessments, same plan and pages as the dashboard (billed by the page checked) | EVALEZY_APP.md intro |
 | Pick an assessment, add copies, check them all, download the checked copies: four steps | EVALEZY_APP.md steps 1–4 |
 | Scan with the phone camera page by page, tapping **Next student** between copies | step 2 |
 | Or upload files: each PDF is one copy; photos picked together make one copy (or one copy per photo) | step 2 |
@@ -163,7 +193,7 @@ The Evalezy app (`io.evalezy.app`) is the dashboard's copy-checking flow in a ph
 
 | Create a test in the app: name, total marks and the question paper (PDF or photos); the paper is read into questions, the teacher reviews and enables AI checking (#3629, merged 3 Nov 2026) | `routes/evalezy/new.tsx` |
 | Evaluation settings inside the app: pen, where remarks go, instructions for the AI, spelling and grammar highlight; every check follows them (#3680) | `routes/evalezy/settings.tsx` |
-| AI credit balance in the header, a credits page with usage history; recharge on web and Android (hidden on iPhone) | `routes/evalezy/credits.tsx` |
+| Balance in the header, a page with usage history; recharge on web and Android (hidden on iPhone) | `routes/evalezy/credits.tsx` |
 | Free trial sign-up from the app or the web: Continue with Google (web), or email OTP plus username and password | #3667, #3676 |
 
 Not in the app yet (never claim): reviewing and releasing marks in the app (do that in the dashboard), offline

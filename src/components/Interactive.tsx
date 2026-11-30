@@ -2,7 +2,24 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Check, Copy, Download, ExternalLink } from "lucide-react";
-import { PRICE_INR, PRICE_USD, buyHref, demoHref, planPeriod, signupHref, type Plan } from "@/lib/site";
+import {
+  ENTERPRISE,
+  GST_PERCENT,
+  MIN_TOP_UP_PAGES,
+  ONSITE,
+  PAGES_PER_COPY,
+  PRICE_INR,
+  PRICE_USD,
+  TOP_UP_MARKUP_PERCENT,
+  buyHref,
+  copiesFor,
+  demoHref,
+  perPage,
+  perPageText,
+  planPeriod,
+  signupHref,
+  type Plan,
+} from "@/lib/site";
 import { useTrialOffer } from "./useTrialOffer";
 import { TickList } from "./Pen";
 import { track } from "@/lib/track";
@@ -208,89 +225,134 @@ function NumberField({ id, label, value, onChange, min = 1, max = 100000, suffix
   );
 }
 
-/** Total for one plan period on the pricing page: the cheapest plan for the team and the pages, plus credits beyond what it includes. */
+/** ₹1 or ₹0.93: a price that can have paise. */
+const rupees = (n: number) => (Number.isInteger(n) ? `₹${n.toLocaleString("en-IN")}` : `₹${n.toFixed(2)}`);
+const inrRound = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
+const num = (n: number) => Math.round(n).toLocaleString("en-IN");
+/** A plan sold as a pool of pages: no teacher limit. Older plans carried a user count. */
+const isPagePool = (p: Plan) => p.users == null;
+/** What a plan holder pays for one extra page: the plan's own price plus the top-up markup, never above pay-as-you-go. */
+const topUpPrice = (p: Plan, payg: number) => Math.min(payg, Math.round(perPage(p) * (100 + TOP_UP_MARKUP_PERCENT) * 100) / 10000);
+
+const PRESETS = [
+  { key: "school", label: "School", students: 400, copies: 25, pages: 10, note: "about 25 copies of 10 pages a student, a year" },
+  { key: "college", label: "College", students: 300, copies: 16, pages: 20, note: "about 16 copies of 20 pages a student, a year" },
+  { key: "coaching", label: "Coaching", students: 300, copies: 40, pages: 8, note: "about 40 tests of 8 pages a student, a year" },
+] as const;
+
+/**
+ * "What will I pay?" on /pricing/: students × copies × pages = pages a year, then the cheapest way to
+ * buy them: pay as you go, or a plan (plus pages added at the plan's top-up price when the pool runs short).
+ */
 export function PlanCalculator() {
   const offer = useTrialOffer();
-  const maxUsers = Math.max(...offer.plans.map((p) => p.users));
-  const [teachers, setTeachers] = useState(1);
-  const [pages, setPages] = useState(300);
-  // Plan credits cover the whole plan period, so a month's pages are counted for every month of it.
-  const pagesPeriod = pages * offer.months;
-  const quote = (p: Plan) => {
-    const extraPages = Math.max(0, pagesPeriod - p.credits);
-    return { plan: p, extraPages, extraCost: extraPages * offer.extra, total: p.price_inr + extraPages * offer.extra };
+  const [preset, setPreset] = useState<(typeof PRESETS)[number]["key"]>("school");
+  const [students, setStudents] = useState<number>(PRESETS[0].students);
+  const [copies, setCopies] = useState<number>(PRESETS[0].copies);
+  const [pages, setPages] = useState<number>(PRESETS[0].pages);
+  const need = Math.max(0, Math.round(students * copies * pages));
+  const payg = offer.extra;
+  const choose = (key: (typeof PRESETS)[number]["key"]) => {
+    const p = PRESETS.find((x) => x.key === key) ?? PRESETS[0];
+    setPreset(key);
+    setStudents(p.students);
+    setCopies(p.copies);
+    setPages(p.pages);
   };
-  const fits = offer.plans.filter((p) => p.users >= teachers);
-  const pool = fits.length > 0 ? fits : offer.plans.filter((p) => p.users === maxUsers);
-  const { plan, extraPages, extraCost, total } = pool.map(quote).reduce((a, b) => (b.total < a.total ? b : a));
-  const period = planPeriod(offer.months);
-  const perPeriod = offer.months === 1 ? "a month" : `a ${period}`;
-  const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
-  const num = (n: number) => n.toLocaleString("en-IN");
+  const options = [
+    { key: "payg", name: "Pay as you go", plan: null as Plan | null, base: 0, extraPages: Math.max(need, need > 0 ? MIN_TOP_UP_PAGES : 0), extraRate: payg },
+    ...offer.plans.filter(isPagePool).map((p) => ({ key: p.key, name: p.name, plan: p as Plan | null, base: p.price_inr, extraPages: Math.max(0, need - p.credits), extraRate: topUpPrice(p, payg) })),
+  ].map((o) => ({ ...o, total: o.base + o.extraPages * o.extraRate }));
+  const best = options.reduce((a, b) => (b.total < a.total ? b : a));
+  const enterprise = need >= ENTERPRISE.pages;
+  const paygTotal = options[0].total;
+  const saving = paygTotal - best.total;
   return (
     <div className="grid overflow-hidden rounded-[1.75rem] border border-line bg-white shadow-paper md:grid-cols-2">
-      <div className="flex flex-col gap-6 p-6">
+      <div className="flex flex-col gap-5 p-6">
         <div>
-          <p className="h-card text-lg text-ink">What will I pay?</p>
-          <p className="mt-1 text-sm text-slate-500">Move the sliders. We pick the plan that costs you least.</p>
+          <p className="h-card text-lg text-ink">What will I pay in a year?</p>
+          <p className="mt-1 text-sm text-slate-500">Pick the closest match, then put in your own numbers.</p>
         </div>
-        <label className="block">
-          <span className="flex justify-between text-sm font-medium text-slate-700">
-            Teachers <strong className="text-ink">{teachers}</strong>
-          </span>
-          <input type="range" min={1} max={maxUsers} step={1} value={teachers} onChange={(e) => setTeachers(Number(e.target.value))} className="mt-2 w-full accent-pen" />
-        </label>
-        <label className="block">
-          <span className="flex justify-between text-sm font-medium text-slate-700">
-            Pages checked a month <strong className="text-ink">{num(pages)} pages</strong>
-          </span>
-          <input type="range" min={0} max={10000} step={50} value={pages} onChange={(e) => setPages(Number(e.target.value))} className="mt-2 w-full accent-pen" />
-          {offer.months > 1 && (
-            <span className="mt-2 block text-xs text-slate-500">
-              That is {num(pagesPeriod)} pages {perPeriod} ({num(pages)} × {offer.months} months). 1 page = 1 credit.
-            </span>
-          )}
-        </label>
+        <div role="tablist" aria-label="Type of institute" className="flex flex-wrap gap-1.5">
+          {PRESETS.map((p) => (
+            <button
+              key={p.key}
+              role="tab"
+              type="button"
+              aria-selected={preset === p.key}
+              onClick={() => choose(p.key)}
+              className={`rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${preset === p.key ? "bg-ink text-white" : "bg-white text-slate-600 ring-1 ring-line hover:text-ink"}`}
+            >
+              {p.label}
+            </button>
+          ))}
+        </div>
+        <p className="-mt-2 text-xs text-slate-500">{PRESETS.find((p) => p.key === preset)?.note}</p>
+        <NumberField id="calc-students" label="Students" value={students} onChange={setStudents} max={200000} />
+        <div className="grid grid-cols-2 gap-4">
+          <NumberField id="calc-copies" label="Copies a student, a year" value={copies} onChange={setCopies} max={500} />
+          <NumberField id="calc-pages" label="Pages a copy" value={pages} onChange={setPages} max={80} suffix="pages" />
+        </div>
+        <p className="text-sm text-slate-600" data-testid="calc-need">
+          That is <strong className="text-ink">{num(need)} pages</strong> a year, about {num(copiesFor(need))} copies of {PAGES_PER_COPY} pages.
+        </p>
       </div>
       <div className="flex flex-col gap-3 border-t border-line bg-paper-2 p-6 md:border-l md:border-t-0">
-        <p className="text-sm text-slate-600">Your plan: <strong className="text-ink">{plan.name}</strong> ({plan.users === 1 ? "1 user" : `up to ${plan.users} users`})</p>
-        <p className="flex justify-between gap-4 text-sm text-slate-600" data-testid="plan-pages">
-          <span>Pages {perPeriod}{offer.months > 1 ? ` (${num(pages)} × ${offer.months})` : ""}</span>
-          <span>{num(pagesPeriod)}</span>
-        </p>
-        <p className="flex justify-between gap-4 text-sm text-slate-600">
-          <span>{plan.name} plan, {num(plan.credits)} credits for the {period}</span>
-          <span>{inr(plan.price_inr)}</span>
-        </p>
-        <p className="flex justify-between gap-4 text-sm text-slate-600" data-testid="plan-extra">
-          {extraPages > 0 ? (
-            <>
-              <span>{num(extraPages)} extra pages ({num(pagesPeriod)} − {num(plan.credits)} included) × {rupees(offer.extra)}</span>
-              <span>{inr(extraCost)}</span>
-            </>
-          ) : (
-            <>
-              <span>Extra pages: none, the included credits cover it</span>
-              <span>{inr(0)}</span>
-            </>
-          )}
-        </p>
-        <div className="mt-2 border-t border-line pt-3">
-          <p className="text-sm text-slate-500">Total {perPeriod}</p>
-          <p className="h-display text-4xl text-pen" data-testid="plan-total">{inr(total)}</p>
-          <p className="mt-1 text-sm text-slate-500">{inr(total * 1.18)} with GST</p>
-        </div>
-        <a href={buyHref(plan.key)} className="btn btn-pen mt-2 w-full" rel="nofollow" data-track="cta_buy_click">Buy {plan.name}</a>
-        <a href={signupHref()} className="text-center text-sm font-semibold text-pen-700 underline" rel="nofollow" data-track="cta_trial_click">
-          Or try it free for {offer.days} days first
-        </a>
+        {enterprise ? (
+          <>
+            <p className="text-sm text-slate-600">For this volume: <strong className="text-ink">Enterprise</strong></p>
+            <p className="h-display text-4xl text-pen" data-testid="calc-total">From {rupees(ENTERPRISE.from_per_page_inr)} a page</p>
+            <p className="text-sm text-slate-600">{num(ENTERPRISE.pages)} pages a year or more: the price and terms are agreed with you.</p>
+            <a href="/demo/" className="btn btn-pen mt-2 w-full" data-track="book_demo">Talk to us</a>
+          </>
+        ) : (
+          <>
+            <p className="text-sm text-slate-600">Cheapest for you: <strong className="text-ink">{best.name}</strong></p>
+            {best.plan && (
+              <p className="flex justify-between gap-4 text-sm text-slate-600">
+                <span>{best.plan.name} plan: {num(best.plan.credits)} pages for the year</span>
+                <span>{inrRound(best.plan.price_inr)}</span>
+              </p>
+            )}
+            {best.extraPages > 0 && (
+              <p className="flex justify-between gap-4 text-sm text-slate-600" data-testid="calc-extra">
+                <span>
+                  {best.plan ? `${num(best.extraPages)} more pages at ${rupees(best.extraRate)} (plan price + ${TOP_UP_MARKUP_PERCENT}%)` : `${num(best.extraPages)} pages at ${rupees(best.extraRate)}`}
+                </span>
+                <span>{inrRound(best.extraPages * best.extraRate)}</span>
+              </p>
+            )}
+            {best.plan && best.extraPages === 0 && (
+              <p className="flex justify-between gap-4 text-sm text-slate-600">
+                <span>Pages left over at the end of the year</span>
+                <span>{num(best.plan.credits - need)}</span>
+              </p>
+            )}
+            <div className="mt-2 border-t border-line pt-3">
+              <p className="text-sm text-slate-500">Total for the year</p>
+              <p className="h-display text-4xl text-pen" data-testid="calc-total">{inrRound(best.total)}</p>
+              <p className="mt-1 text-sm text-slate-500">
+                {inrRound(best.total * (1 + GST_PERCENT / 100))} with GST{need > 0 ? ` · ${rupees(Math.round((best.total / need) * 100) / 100)} a page` : ""}
+              </p>
+              {best.plan && saving > 0 && (
+                <p className="mt-2 text-sm font-semibold text-pen-700" data-testid="calc-saving">{inrRound(saving)} less than pay as you go ({inrRound(paygTotal)})</p>
+              )}
+            </div>
+            {best.plan ? (
+              <a href={buyHref(best.plan.key)} className="btn btn-pen mt-2 w-full" rel="nofollow" data-track="cta_buy_click">Buy {best.plan.name}</a>
+            ) : (
+              <a href={signupHref()} className="btn btn-pen mt-2 w-full" rel="nofollow" data-track="cta_trial_click">Start with the free trial</a>
+            )}
+            <a href={signupHref()} className="text-center text-sm font-semibold text-pen-700 underline" rel="nofollow" data-track="cta_trial_click">
+              Or try it free for {offer.days} days first
+            </a>
+          </>
+        )}
       </div>
     </div>
   );
 }
-
-/** ₹1 or ₹0.93: the extra-credit price can have paise (set on the health dashboard). */
-const rupees = (n: number) => (Number.isInteger(n) ? `₹${n.toLocaleString("en-IN")}` : `₹${n.toFixed(2)}`);
 
 const STEPS = ["Choose plan", "Create account", "Pay"];
 
@@ -309,60 +371,101 @@ export function BuySteps() {
   );
 }
 
-/** Free trial plus the paid plans on the pricing page, from the health dashboard (live, with the build's values first). */
+/** One yearly plan: a pool of pages (or, for a plan that still carries a user count, the older credits wording). */
+function PlanCard({ p, first, period, payg }: { p: Plan; first: Plan; period: string; payg: number }) {
+  const pool = isPagePool(p);
+  const onsiteIncluded = ONSITE.kit_included_in.includes(p.key);
+  return (
+    <div className="card flex flex-col p-7">
+      <h2 className="h-card text-xl text-ink">{p.name}</h2>
+      <p className="mt-1 text-sm text-slate-500">
+        {pool ? `About ${num(copiesFor(p.credits))} copies a ${period}` : p.users === 1 ? "1 user" : `Up to ${p.users} users`}
+      </p>
+      <p className="h-display mt-4 text-4xl text-ink">
+        {inrRound(p.price_inr)}
+        <span className="text-lg text-slate-500"> / {period}{pool ? " + GST" : ""}</span>
+      </p>
+      <p className="mt-1 text-sm font-semibold text-pen-700">
+        {pool ? `${num(p.credits)} pages · ${perPageText(Math.round(perPage(p) * 100) / 100)} a page` : `${num(p.credits)} pages included`}
+      </p>
+      <TickList
+        className="mt-6 flex-1"
+        items={
+          pool
+            ? [
+                `${num(p.credits)} pages checked, valid for a ${period}`,
+                "Any number of teachers",
+                "AI reports for every student and class",
+                `Add pages at ${rupees(topUpPrice(p, payg))} each when you need more`,
+                ...(onsiteIncluded ? [`${ONSITE.name} kit included`] : []),
+              ]
+            : [
+                `${num(p.credits)} pages checked, valid for a ${period}`,
+                `Extra pages ${rupees(payg)} each`,
+                p.users === 1 ? "For one teacher" : `Shared by up to ${p.users} teachers`,
+                ...(p.key !== first.key ? [`Everything in ${first.name}`] : ["Checked copies, reports and result emails"]),
+              ]
+        }
+      />
+      <a href={buyHref(p.key)} className="btn btn-pen mt-8 w-full" rel="nofollow" data-track="cta_buy_click">Buy {p.name}</a>
+      <p className="mt-3 text-center text-xs text-slate-500">Create your account, then pay securely.</p>
+    </div>
+  );
+}
+
+/** The yearly plans, Enterprise, then the free trial and pay as you go: from the health dashboard (live, with the build's values first). */
 export function PlanCards() {
   const offer = useTrialOffer();
-  const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
   const period = planPeriod(offer.months);
-  const popular = offer.plans.length > 1 ? offer.plans[offer.plans.length - 1].key : null;
   const days = `${offer.days} day${offer.days === 1 ? "" : "s"}`;
+  const first = offer.plans[0];
   return (
-    <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-3">
-      <div className="card flex flex-col p-7">
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="h-card text-xl text-ink">Free Trial</h2>
-          <span className="rounded-full bg-paper-2 px-3 py-1 text-xs font-bold text-ink ring-1 ring-line">No card needed</span>
+    <div className="mx-auto max-w-6xl">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {offer.plans.map((p) => (
+          <PlanCard key={p.key} p={p} first={first} period={period} payg={offer.extra} />
+        ))}
+        <div className="flex flex-col rounded-[1.25rem] border-2 border-ink bg-ink p-7 text-white">
+          <h2 className="h-card text-xl">Enterprise</h2>
+          <p className="mt-1 text-sm text-slate-400">Universities, exam bodies, large groups</p>
+          <p className="h-display mt-4 text-4xl">From {rupees(ENTERPRISE.from_per_page_inr)}<span className="text-lg text-slate-400"> / page</span></p>
+          <p className="mt-1 text-sm font-semibold text-pen-300">{num(ENTERPRISE.pages)} pages a year or more</p>
+          <TickList
+            dark
+            className="mt-6 flex-1"
+            items={["A price and terms agreed with you", "Invoice billing", `${ONSITE.name} kit included`, "Everything in the plans"]}
+          />
+          <a href="/demo/" className="btn btn-pen mt-8 w-full" data-track="book_demo">Talk to us</a>
         </div>
-        <p className="mt-1 text-sm text-slate-500">Try Evalezy before you pay</p>
-        <p className="h-display mt-4 text-5xl text-ink">₹0<span className="text-xl text-slate-500"> for {days}</span></p>
-        <p className="mt-1 text-sm font-semibold text-pen-700">{offer.credits.toLocaleString("en-IN")} AI credits to try</p>
-        <TickList
-          className="mt-6 flex-1"
-          items={[
-            `${offer.credits.toLocaleString("en-IN")} AI credits (1 credit = 1 page)`,
-            "For one teacher",
-            "Checked copies, reports and result emails",
-            `Credits are for the ${days} of the trial`,
-          ]}
-        />
-        <a href={signupHref()} className="btn btn-outline mt-8 w-full" rel="nofollow" data-track="cta_trial_click">Start free trial</a>
-        <p className="mt-3 text-center text-xs text-slate-500">Your work stays if you buy a plan later.</p>
-        <a href={demoHref("pricing")} className="mt-2 text-center text-xs font-semibold text-pen-700 underline" rel="nofollow" data-track="cta_demo_click">
-          Or open an instant demo: just name, email and phone
-        </a>
       </div>
-      {offer.plans.map((p, i) => (
-        <div key={p.key} className={p.key === popular ? "flex flex-col rounded-[1.25rem] border-2 border-pen bg-white p-7" : "card flex flex-col p-7"}>
+      <div className="mt-6 grid gap-6 md:grid-cols-2">
+        <div className="card flex flex-col p-7">
           <div className="flex items-center justify-between gap-2">
-            <h2 className="h-card text-xl text-ink">{p.name}</h2>
-            {p.key === popular && <span className="rounded-full bg-pen px-3 py-1 text-xs font-bold text-white">Most popular</span>}
+            <h2 className="h-card text-xl text-ink">Free trial</h2>
+            <span className="rounded-full bg-paper-2 px-3 py-1 text-xs font-bold text-ink ring-1 ring-line">No card needed</span>
           </div>
-          <p className="mt-1 text-sm text-slate-500">{p.users === 1 ? "1 user" : `Up to ${p.users} users`}</p>
-          <p className="h-display mt-4 text-5xl text-ink">{inr(p.price_inr)}<span className="text-xl text-slate-500"> / {period}</span></p>
-          <p className="mt-1 text-sm font-semibold text-pen-700">{p.credits.toLocaleString("en-IN")} AI credits included</p>
+          <p className="h-display mt-4 text-4xl text-ink">₹0<span className="text-lg text-slate-500"> for {days}</span></p>
+          <p className="mt-1 text-sm font-semibold text-pen-700">
+            {num(offer.credits)} free pages{copiesFor(offer.credits) > 0 ? `, about ${num(copiesFor(offer.credits))} copies` : ""}
+          </p>
+          <TickList className="mt-6 flex-1" items={["For one teacher", "Checked copies, reports and result emails", "Your work stays when you buy a plan"]} />
+          <a href={signupHref()} className="btn btn-outline mt-8 w-full" rel="nofollow" data-track="cta_trial_click">Start free trial</a>
+          <a href={demoHref("pricing")} className="mt-3 text-center text-xs font-semibold text-pen-700 underline" rel="nofollow" data-track="cta_demo_click">
+            Or open an instant demo: just name, email and phone
+          </a>
+        </div>
+        <div className="card flex flex-col p-7">
+          <h2 className="h-card text-xl text-ink">Pay as you go</h2>
+          <p className="h-display mt-4 text-4xl text-ink">{rupees(offer.extra)}<span className="text-lg text-slate-500"> / page + GST</span></p>
+          <p className="mt-1 text-sm font-semibold text-pen-700">No yearly fee</p>
           <TickList
             className="mt-6 flex-1"
-            items={[
-              `${p.credits.toLocaleString("en-IN")} pages checked, valid for a ${period}`,
-              `Extra credits ${rupees(offer.extra)} each (1 credit = 1 page)`,
-              p.users === 1 ? "For one teacher" : `Shared by up to ${p.users} teachers`,
-              ...(i > 0 ? [`Everything in ${offer.plans[0].name}`] : ["Checked copies, reports and result emails"]),
-            ]}
+            items={[`Buy ${num(MIN_TOP_UP_PAGES)} pages or more, whenever you need them`, "Pages you buy do not expire", "Checked copies, reports and result emails"]}
           />
-          <a href={buyHref(p.key)} className="btn btn-pen mt-8 w-full" rel="nofollow" data-track="cta_buy_click">Buy {p.name}</a>
-          <p className="mt-3 text-center text-xs text-slate-500">Create your account, then pay securely.</p>
+          <a href={signupHref()} className="btn btn-outline mt-8 w-full" rel="nofollow" data-track="cta_trial_click">Create an account</a>
+          <p className="mt-3 text-center text-xs text-slate-500">Start on the free trial, then add pages in the app.</p>
         </div>
-      ))}
+      </div>
     </div>
   );
 }

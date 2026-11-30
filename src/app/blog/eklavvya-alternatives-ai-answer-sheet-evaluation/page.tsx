@@ -1,6 +1,6 @@
 import { BlogShell, postMetadata, Callout, Table, WhereEvalezyFits, Sources } from "@/components/BlogShell";
 import Link from "next/link";
-import { EXTRA_CREDIT_INR, cheapestPlan, planPeriod } from "@/lib/site";
+import { EXTRA_CREDIT_INR, cheapestPlan, perPageText, planPeriod } from "@/lib/site";
 
 const SLUG = "eklavvya-alternatives-ai-answer-sheet-evaluation";
 export const metadata = postMetadata(SLUG);
@@ -34,7 +34,7 @@ export default function Page() {
         },
         {
           q: "Does Eklavvya publish its price?",
-          a: "No. As of October 2026, Eklavvya does not publish prices for AI answer sheet checking, which it describes as an Enterprise feature enabled per organisation plan. Evalezy publishes yearly plans with AI credits included.",
+          a: "No. As of October 2026, Eklavvya does not publish prices for AI answer sheet checking, which it describes as an Enterprise feature enabled per organisation plan. Evalezy publishes yearly plans of pages and a pay-as-you-go price per page.",
         },
         {
           q: "Is AI evaluation the same as on-screen marking?",
@@ -113,7 +113,7 @@ export default function Page() {
         is emailed their copy on release. A public <Link href="/api/">Evaluation API</Link> is documented.
       </p>
       <p>
-        <strong>Price:</strong> from {START} with AI credits included (1 credit per page), extra credits ₹{EXTRA_CREDIT_INR} each, failed
+        <strong>Price:</strong> from {START} for {cheapestPlan().credits.toLocaleString("en-IN")} pages, or pay as you go at {perPageText(EXTRA_CREDIT_INR)} a page, failed
         and unreadable copies free. <strong>Watch for:</strong> English only for now; no blind evaluation or moderator
         roles; diagrams judged by labels and explanation.
       </p>
@@ -175,7 +175,7 @@ export default function Page() {
         <p>
           Evalezy fits schools and coaching institutes that check <strong>English handwritten copies after every
           test</strong> and want students to get their own copy back. AI does the first check; the teacher reviews and
-          releases. Each page uses 1 credit, and copies that fail cost nothing.
+          releases. You pay by the page checked, and copies that fail cost nothing.
         </p>
         <p>
           See it on a real copy: the <Link href="/sample/">Class IX Social Science sample</Link>.
