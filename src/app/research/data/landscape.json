@@ -129,6 +129,7 @@
     "capabilities.public_api": "https://docs.evalezy.com/",
     "capabilities.indian_languages": "https://docs.evalezy.com/platform/roadmap"
    },
+   "support": null,
    "asOf": "2026-11-30"
   },
   {
@@ -144,7 +145,9 @@
     "public_pricing": false,
     "model": "quote",
     "entry_price": null,
-    "free_plan": false
+    "free_plan": false,
+    "notes": "Re-read 30 Nov 2026: the platform is priced per exam credit (1 candidate x 1 exam) on an annual subscription; a Free plan has 25 exam credits and no card, but AI Descriptive Evaluation and Onscreen Evaluation are listed as Enterprise-only; Professional and Enterprise are quoted. The coaching page offers a pilot of 100 papers free.",
+    "checked": "2026-11-30"
    },
    "capabilities": {
     "handwritten_reading": {
@@ -221,7 +224,21 @@
     "capabilities.question_paper_import": "https://www.eklavvya.com/ai-grading-coaching-institute/",
     "capabilities.indian_languages": "https://www.eklavvya.com/ai-answer-sheet-checking/",
     "capabilities.public_api": "https://www.eklavvya.com/ai-answer-sheet-checking/",
-    "capabilities.typed_answers": "https://www.eklavvya.com/auto-descriptive-answer-evaluation-demo/"
+    "capabilities.typed_answers": "https://www.eklavvya.com/auto-descriptive-answer-evaluation-demo/",
+    "pricing.plans": "https://www.eklavvya.com/pricing/",
+    "support": "https://www.eklavvya.com/contact-us/",
+    "support.onboarding": "https://www.eklavvya.com/ai-grading-coaching-institute/"
+   },
+   "support": {
+    "published_prices": "No for AI evaluation (Enterprise, quoted); the Free platform plan of 25 exam credits has no AI evaluation",
+    "free_trial": "Coaching page: pilot with 100 papers free before committing; 30-minute demo",
+    "onboarding": "Coaching page: the team helps upload the first question paper, configure rubrics and train staff; most institutes running within 48 hours",
+    "channels": "Phone +91 95525 86428, WhatsApp, email (info@ for subscriptions, exam@ for software support); demo enquiries answered within 1 business day",
+    "support_by_plan": "Technical support: email only on Free and Professional; account manager on Enterprise",
+    "help_resources": "Help centre at help.eklavvya.com",
+    "on_site": "Not published (Enterprise lists on-premise deployment and centre-based exams)",
+    "gst": "Not stated",
+    "as_of": "2026-11-30"
    },
    "asOf": "2026-10-22"
   },
@@ -314,6 +331,7 @@
     "capabilities.bulk_scan_ingest": "https://solve.mit.edu/solutions/90696",
     "scale": "https://solve.mit.edu/solutions/90696"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -403,6 +421,7 @@
     "capabilities": "https://www.crazygoldfish.com/",
     "scale": "https://aikosh.indiaai.gov.in/home/use-cases/details/crazygoldfish_technologies_ai_powered_assessment_engine_reduces_evaluation_time_by_up_to_60_in_subjective_learning_assessments.html"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -492,6 +511,7 @@
     "capabilities": "https://www.extramarks.com/ai-in-education/how-ai-will-change-standardised-testing/",
     "capabilities.subjective_ai_marking": "https://www.theweek.in/wire-updates/business/2025/07/31/dcm153-biz-extramarks.html"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -589,6 +609,7 @@
     "capabilities.rubric_marking_scheme": "https://superkalam.com/pricing",
     "founded_year": "https://www.outlookbusiness.com/corporate/superkalam-raises-2m-in-seed-funding-led-by-ycombinator-and-fundersclub"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -685,6 +706,7 @@
     "capabilities": "https://answerwriting.com/",
     "capabilities.rubric_marking_scheme": "https://answerwriting.com/upgrade"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -781,6 +803,7 @@
     "capabilities": "https://prepairo.ai/upsc/llms/upsc-ai-mains-evaluation/",
     "pricing.notes": "https://prepairo.ai/upsc/llms/prepairo-vs-superkalam/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -876,6 +899,7 @@
     "pricing": "https://collectorbabu.com/pricing",
     "capabilities": "https://collectorbabu.com/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -971,6 +995,7 @@
     "pricing": "https://likhit.in/pricing",
     "capabilities": "https://likhit.in/pricing"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -986,7 +1011,9 @@
     "public_pricing": false,
     "model": "quote",
     "entry_price": null,
-    "free_plan": null
+    "free_plan": null,
+    "notes": "Re-read 30 Nov 2026: no prices on the site; the terms say plan, pricing and billing cycle are as agreed in the institution's subscription order. /contact is a book-a-demo form.",
+    "checked": "2026-11-30"
    },
    "capabilities": {
     "handwritten_reading": {
@@ -1064,9 +1091,347 @@
     "capabilities.student_identification": "https://docs.acadine.ai/tests-evaluation/upload-answer-sheets",
     "capabilities.bulk_scan_ingest": "https://docs.acadine.ai/getting-started/overview",
     "capabilities.handwritten_reading": "https://www.acadine.ai/",
-    "capabilities.indian_languages": "https://www.acadine.ai/"
+    "capabilities.indian_languages": "https://www.acadine.ai/",
+    "pricing.terms": "https://www.acadine.ai/terms-and-conditions",
+    "support": "https://docs.acadine.ai/"
+   },
+   "support": {
+    "published_prices": "No; quoted after a demo",
+    "free_trial": "Not published",
+    "onboarding": "Book-a-demo form (name, institute, number of students)",
+    "channels": "Email support@acadine.ai (demo page, docs and terms); phone and WhatsApp support not published",
+    "support_by_plan": "Not published",
+    "help_resources": "Documentation at docs.acadine.ai; product demo video on the homepage",
+    "on_site": "Not published",
+    "gst": "Not stated on the site",
+    "as_of": "2026-11-30"
    },
    "asOf": "2026-10-29"
+  },
+  {
+   "name": "EddyOwl",
+   "fullName": "EddyOwl",
+   "company": "EddyOwl",
+   "region": "india",
+   "hq": "India",
+   "segment": "ai-copy-checking",
+   "website": "https://eddyowl.com",
+   "target": "Indian schools and colleges (institution licences); also a student practice app for competitive exams",
+   "pricing": {
+    "public_pricing": true,
+    "model": "per institution",
+    "entry_price": {
+     "amount": 5000,
+     "currency": "INR",
+     "period": "month",
+     "plan_name": "Starter Institution",
+     "notes": "Up to 5 instructors and 150 students, email support. Professional Institution Rs 15,000/month (pricing page also: Rs 1,50,000/year, 'Save Rs 30,000'), up to 25 instructors and 1,000 students, priority support. Enterprise custom (unlimited, dedicated support, API). GST not stated."
+    },
+    "free_plan": false,
+    "checked": "2026-11-30"
+   },
+   "capabilities": {
+    "handwritten_reading": {
+     "value": "yes",
+     "evidence": "Features: \"AI-Powered Handwritten Grading\", OCR and ML that \"understand handwritten work\""
+    },
+    "subjective_ai_marking": {
+     "value": "yes",
+     "evidence": "FAQ: \"Upload handwritten submissions. AI grades automatically based on rubrics\""
+    },
+    "stem_maths": {
+     "value": "yes",
+     "evidence": "Features: \"Understands mathematical notation\"; Mathematics: \"Complex equations, word problems, and step-by-step solutions\""
+    },
+    "rubric_marking_scheme": {
+     "value": "yes",
+     "evidence": "FAQ: create grading rubrics \"using AI or uploading existing answer keys\""
+    },
+    "partial_marks_feedback": {
+     "value": "partial",
+     "evidence": "\"Instant, detailed feedback\" per student; partial marks per question not described"
+    },
+    "typed_answers": {
+     "value": "partial",
+     "evidence": "\"Accept handwritten, typed, and digital submissions in one unified platform\"; grading of typed long answers not described separately"
+    },
+    "indian_languages": {
+     "value": "unknown",
+     "evidence": "Languages listed only as a subject; grading answers written in Hindi or other Indian languages not described"
+    },
+    "bulk_scan_ingest": {
+     "value": "yes",
+     "evidence": "\"Bulk Processing: Grade entire classes simultaneously\"; \"Process 100+ assignments in minutes\""
+    },
+    "student_identification": {
+     "value": "unknown",
+     "evidence": "How an uploaded sheet is matched to its student is not described"
+    },
+    "annotated_copy": {
+     "value": "unknown",
+     "evidence": "\"Download detailed student reports in PDF\"; marking up the student's own sheet not described"
+    },
+    "teacher_review": {
+     "value": "partial",
+     "evidence": "Workflow step 3: \"Review results, access detailed analytics\"; editing marks before release not described"
+    },
+    "question_paper_import": {
+     "value": "unknown",
+     "evidence": "\"AI-suggested questions\" for new assignments; reading an existing paper PDF into questions not described"
+    },
+    "public_api": {
+     "value": "partial",
+     "evidence": "Enterprise plan lists \"API access\"; no public API documentation found"
+    },
+    "integrity_checks": {
+     "value": "unknown",
+     "evidence": "Not described"
+    }
+   },
+   "marking": 71,
+   "workflow": 29,
+   "breadth": 7.0,
+   "scale": {
+    "customers_claimed": "\"150+ institutions and 50,000+ students\" (vendor); accuracy claims of 99.2% (homepage) and 98% (features page)",
+    "funding_or_owner_notes": "Legal entity not named on the pages opened; terms governed by the laws of India; copyright 2025"
+   },
+   "notable": null,
+   "notableSource": null,
+   "sources": {
+    "homepage": "https://eddyowl.com/",
+    "pricing": "https://eddyowl.com/pricing/",
+    "pricing.institutions": "https://eddyowl.com/products/institutions/",
+    "capabilities": "https://eddyowl.com/feature/",
+    "capabilities.subjective_ai_marking": "https://eddyowl.com/faq/",
+    "capabilities.rubric_marking_scheme": "https://eddyowl.com/faq/",
+    "capabilities.public_api": "https://eddyowl.com/products/institutions/",
+    "support": "https://eddyowl.com/contact/",
+    "support.email": "https://eddyowl.com/terms-conditions/"
+   },
+   "support": {
+    "published_prices": "Yes: Starter Institution Rs 5,000/month; Professional Rs 15,000/month or Rs 1,50,000/year; Enterprise custom",
+    "free_trial": "Pricing page: free 14-day trial; institutions page: free 30-day trial with full features (the two pages differ)",
+    "onboarding": "Institutions page: 24-hour setup and onboarding, dedicated success manager, migration support included",
+    "channels": "Email info@eddyowl.com (terms page); contact page says 24/7 support; phone and WhatsApp not published",
+    "support_by_plan": "Starter: email support; Professional: priority support and training; Enterprise: dedicated support",
+    "help_resources": "FAQ and blog; contact page mentions a knowledge base",
+    "on_site": "Not published",
+    "gst": "Not stated",
+    "as_of": "2026-11-30"
+   },
+   "asOf": "2026-11-30"
+  },
+  {
+   "name": "Chanakya AI",
+   "fullName": "Chanakya AI",
+   "company": "Neurobridge Tech Pvt Ltd",
+   "region": "india",
+   "hq": "India",
+   "segment": "ai-copy-checking",
+   "website": "https://aichanakya.in",
+   "target": "coaching institutes, schools (CBSE, ICSE) and universities",
+   "pricing": {
+    "public_pricing": false,
+    "model": "quote",
+    "entry_price": null,
+    "free_plan": false,
+    "notes": "Pricing page: a free pilot on request on one real assessment, then Platform (unlimited teachers) or Managed assessment; volume and term are set after the pilot. No prices published. At launch (July 2025 press release) a student product was priced at Rs 1,500 a month.",
+    "checked": "2026-11-30"
+   },
+   "capabilities": {
+    "handwritten_reading": {
+     "value": "yes",
+     "evidence": "\"Check handwritten answers with partial marks and clear explanations\""
+    },
+    "subjective_ai_marking": {
+     "value": "yes",
+     "evidence": "FAQ: evaluates subjective responses \"using the relevant marking criteria\""
+    },
+    "stem_maths": {
+     "value": "yes",
+     "evidence": "\"Give credit for correct steps, even when the final answer is wrong\"; recognises valid alternative methods"
+    },
+    "rubric_marking_scheme": {
+     "value": "yes",
+     "evidence": "FAQ: \"Can we use our own marking scheme? Yes\""
+    },
+    "partial_marks_feedback": {
+     "value": "yes",
+     "evidence": "Question-wise marks with \"a reason for every deduction\""
+    },
+    "typed_answers": {
+     "value": "unknown",
+     "evidence": "Not described"
+    },
+    "indian_languages": {
+     "value": "unknown",
+     "evidence": "FAQ: \"Current strengths include English-medium subjects\"; Indian-language answers not described"
+    },
+    "bulk_scan_ingest": {
+     "value": "yes",
+     "evidence": "\"Share completed answer sheets in bulk\""
+    },
+    "student_identification": {
+     "value": "unknown",
+     "evidence": "How a sheet is matched to its student is not described"
+    },
+    "annotated_copy": {
+     "value": "yes",
+     "evidence": "Checking page: \"teacher-style red-pen annotation\""
+    },
+    "teacher_review": {
+     "value": "yes",
+     "evidence": "\"Your teachers or faculty review before results go out\""
+    },
+    "question_paper_import": {
+     "value": "partial",
+     "evidence": "Institution shares \"the question paper, expected answers and marking scheme\"; automatic reading of a paper PDF not described"
+    },
+    "public_api": {
+     "value": "partial",
+     "evidence": "FAQ: \"an API is available for other systems\"; no public API docs found"
+    },
+    "integrity_checks": {
+     "value": "unknown",
+     "evidence": "Not described"
+    }
+   },
+   "marking": 71,
+   "workflow": 57,
+   "breadth": 9.0,
+   "scale": {
+    "customers_claimed": "\"1.5L+ exams processed\", \"12L+ subjective answers checked\"; NIET \"50,000+ answer sheets evaluated\" (vendor)",
+    "funding_or_owner_notes": "Neurobridge Tech Pvt Ltd, Chawri Bazar, Delhi; co-founders Garvit Kothari (CEO) and Atharv Garg (COO); founded May 2023 per the launch press release"
+   },
+   "notable": "Launched in New Delhi on 7 July 2025 (press release), first for students' handwritten CBSE answers; the site now sells to coaching institutes, schools and universities.",
+   "notableSource": "https://www.tribuneindia.com/news/business/delhi-startup-launches-chanakya-ai-introducing-ai-teachers-that-analyses-answers-and-gives-smarter-feedback/",
+   "sources": {
+    "homepage": "https://aichanakya.in/",
+    "pricing": "https://aichanakya.in/pricing",
+    "capabilities": "https://aichanakya.in/",
+    "capabilities.annotated_copy": "https://aichanakya.in/product/checking",
+    "capabilities.teacher_review": "https://aichanakya.in/product/checking",
+    "capabilities.question_paper_import": "https://aichanakya.in/product/checking",
+    "support": "https://aichanakya.in/contact",
+    "company": "https://aichanakya.in/about",
+    "founded_year": "https://www.tribuneindia.com/news/business/delhi-startup-launches-chanakya-ai-introducing-ai-teachers-that-analyses-answers-and-gives-smarter-feedback/"
+   },
+   "support": {
+    "published_prices": "No; volume and term set after a pilot",
+    "free_trial": "Free pilot on request: one real assessment, 1-2 classes",
+    "onboarding": "Pilot includes a 45-60 minute personalised training session, weekly check-ins and success-metrics tracking",
+    "channels": "Phone +91 89290 05198 and +91 93022 89000, WhatsApp, email; contact hours Mon-Sat 9 AM-7 PM IST; the pilot gets a dedicated WhatsApp support group",
+    "support_by_plan": "Platform plan: priority support; Managed assessment: Chanakya's team handles setup, batches and review support",
+    "help_resources": "Resource library (pilot), guides and blog",
+    "on_site": "Managed assessment lists printing and distribution, and collection and scanning handled",
+    "gst": "Not stated",
+    "as_of": "2026-11-30"
+   },
+   "asOf": "2026-11-30"
+  },
+  {
+   "name": "DeepGrade",
+   "fullName": "DeepGrade",
+   "company": "Smartail Pvt Ltd",
+   "region": "india",
+   "hq": "India",
+   "segment": "ai-copy-checking",
+   "website": "https://smartail.ai/deepgrade-2/",
+   "target": "schools (K-12) to higher education; offices in Chennai, Bengaluru, Hyderabad and Dubai",
+   "pricing": {
+    "public_pricing": false,
+    "model": "quote",
+    "entry_price": null,
+    "free_plan": null,
+    "notes": "No prices on smartail.ai; a demo is booked through a form. The DeepGrade page shows a 'Start Free Trial' button with no link (30 Nov 2026).",
+    "checked": "2026-11-30"
+   },
+   "capabilities": {
+    "handwritten_reading": {
+     "value": "yes",
+     "evidence": "\"Grade handwritten answer papers at scale with DeepGrade AI\""
+    },
+    "subjective_ai_marking": {
+     "value": "yes",
+     "evidence": "FAQ: \"uses advanced AI models to analyze and evaluate descriptive answers\""
+    },
+    "stem_maths": {
+     "value": "unknown",
+     "evidence": "Maths working not described on the pages opened"
+    },
+    "rubric_marking_scheme": {
+     "value": "yes",
+     "evidence": "\"DeepGrade reads handwriting, applies the given rubric\""
+    },
+    "partial_marks_feedback": {
+     "value": "partial",
+     "evidence": "\"Detailed, rubric-aligned feedback\" for students; partial marks per question not described"
+    },
+    "typed_answers": {
+     "value": "partial",
+     "evidence": "\"Our system handles both digital and handwritten submissions\"; typed long-answer grading not described"
+    },
+    "indian_languages": {
+     "value": "unknown",
+     "evidence": "Not described"
+    },
+    "bulk_scan_ingest": {
+     "value": "yes",
+     "evidence": "\"Teachers can scan and upload student papers in minutes. No manual data entry. No sorting required.\""
+    },
+    "student_identification": {
+     "value": "unknown",
+     "evidence": "\"No sorting required\"; how a paper is matched to its student is not described"
+    },
+    "annotated_copy": {
+     "value": "unknown",
+     "evidence": "Not described"
+    },
+    "teacher_review": {
+     "value": "partial",
+     "evidence": "On-screen marking splits papers into answers for faculty to review; selected questions can go to AI or manual grading"
+    },
+    "question_paper_import": {
+     "value": "unknown",
+     "evidence": "Not described on the product page (question paper generation is reported in press)"
+    },
+    "public_api": {
+     "value": "unknown",
+     "evidence": "Not described"
+    },
+    "integrity_checks": {
+     "value": "unknown",
+     "evidence": "Not described"
+    }
+   },
+   "marking": 57,
+   "workflow": 21,
+   "breadth": 5.5,
+   "scale": {
+    "customers_claimed": "\"Join 20,000+ educators already using DeepGrade\" (vendor); AIM (Feb 2026) reports over three million marks a month at about 97% accuracy (company claim)",
+    "funding_or_owner_notes": "Smartail Pvt Ltd; co-founder and CEO Swaminathan Ganesan; Google AI First Accelerator and Nvidia Inception listed. Also offers OMR grading"
+   },
+   "notable": "Partnered with Bharath Cloud in February 2026 to take DeepGrade to over 3,000 schools and universities in India.",
+   "notableSource": "https://analyticsindiamag.com/ai-news/smartail-ai-bharat-cloud-partner-to-push-ai-adoption-in-over-3000-indian-schools",
+   "sources": {
+    "homepage": "https://smartail.ai/",
+    "pricing": "https://smartail.ai/deepgrade-2/",
+    "capabilities": "https://smartail.ai/deepgrade-2/",
+    "support": "https://smartail.ai/contact_us/",
+    "scale": "https://analyticsindiamag.com/ai-news/smartail-ai-bharat-cloud-partner-to-push-ai-adoption-in-over-3000-indian-schools"
+   },
+   "support": {
+    "published_prices": "No; demo first",
+    "free_trial": "A 'Start Free Trial' button is shown without a link; terms not published",
+    "onboarding": "Book-a-demo form",
+    "channels": "Email reachus@smartail.ai, phone +91 90194 04915, a support request form; WhatsApp and hours not published",
+    "support_by_plan": "Not published",
+    "help_resources": "Product demo, how-it-works and FAQ videos on the DeepGrade page",
+    "on_site": "Not published",
+    "gst": "Not stated",
+    "as_of": "2026-11-30"
+   },
+   "asOf": "2026-11-30"
   },
   {
    "name": "TCS iON",
@@ -1156,6 +1521,7 @@
     "capabilities.typed_answers": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-ion-digital-marking-hub-expands-its-evaluator-ecosystem",
     "scale": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-ion-digital-marking-hub-expands-its-evaluator-ecosystem"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1247,6 +1613,7 @@
     "founded_year": "https://merittrac.com/about-us/",
     "scale": "https://merittrac.com/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1338,6 +1705,7 @@
     "company": "https://www.sakshipost.com/news/telangana/who-coempt-edu-teck-hyderabad-company-linked-cbse-osm-controversy-480098",
     "scale": "https://www.theweek.in/news/india/2026/06/18/cbse-osm-controversy-coempt-defense.amp.html"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1430,6 +1798,7 @@
     "founded_year": "https://www.excelsoftcorp.com/",
     "scale": "https://cxotoday.com/media-coverage/excelsoft-technologies-and-aqa-partner-to-build-the-future-of-high-stakes-e-marking/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1518,6 +1887,7 @@
     "homepage": "https://mettl.com/",
     "capabilities": "https://mettl.com/onscreen-digital-evaluation-system/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1608,6 +1978,7 @@
     "scale": "https://www.dexitglobal.com/",
     "company": "https://www.avendus.com/india/newsroom/avendus-capital-advises-nseit-the-digital-examination-dex-business-of-the-national-stock-exchange-of-india-on-its-acquisition-by-cl-educate"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1699,6 +2070,7 @@
     "capabilities.handwritten_reading": "https://elearning.ufl.edu/supported-services/gradescope/",
     "capabilities.integrity_checks": "https://turnitin.gradescope.com/pricing"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1797,6 +2169,7 @@
     "capabilities.student_identification": "https://crowdmark.com/help/using-automated-matching/",
     "founded_year": "https://crowdmark.com/our-story/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1887,6 +2260,7 @@
     "capabilities.subjective_ai_marking": "https://www.rm.com/assessment/services/ai-in-assessment",
     "capabilities.integrity_checks": "https://www.rm.com/assessment/services/collusion-and-malpractice-detection"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -1978,6 +2352,7 @@
     "capabilities.teacher_review": "https://inspera.com/press-releases/graide-acquisition/",
     "notable_date": "https://www.farrer.co.uk/news-and-insights/farrer--co-advises-inspera-on-edtech-acquisition/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2067,6 +2442,7 @@
     "capabilities": "https://surpass.com/scora/",
     "hq_country": "https://surpass.com/about-us/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2157,6 +2533,7 @@
     "capabilities": "https://www.topmarks.ai/",
     "hq_country": "https://www.topmarks.ai/terms"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2247,6 +2624,7 @@
     "capabilities": "https://www.edexia.ai/faq",
     "capabilities.bulk_scan_ingest": "https://www.edexia.ai/summative"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2336,6 +2714,7 @@
     "capabilities": "https://stylus.education/",
     "capabilities.teacher_review": "https://www.ajbell.co.uk/news/articles/mindflair-portfolio-company-wins-ps250000-ai-government-contract"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2425,6 +2804,7 @@
     "pricing": "https://akindi.com/pricing",
     "capabilities": "https://akindi.com/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2520,6 +2900,7 @@
     "pricing": "https://www.zipgrade.com/pricing/",
     "capabilities": "https://www.zipgrade.com/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2615,6 +2996,7 @@
     "pricing": "https://gradecam.com/pricing/",
     "capabilities": "https://gradecam.com/pricing/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2712,6 +3094,7 @@
     "capabilities.public_api": "https://cograder.com/pricing",
     "capabilities.integrity_checks": "https://cograder.com/pricing"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2809,6 +3192,7 @@
     "capabilities.integrity_checks": "https://www.essaygrader.ai/pricing",
     "capabilities.indian_languages": "https://www.essaygrader.ai/pricing"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -2902,6 +3286,7 @@
     "capabilities.public_api": "https://www.briskteaching.com/whats-new",
     "hq_country": "https://vcnewsdaily.com/brisk-teaching/venture-capital-funding/hysyrcbbmj"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3000,6 +3385,7 @@
     "founded_year": "https://www.endeavorcolorado.org/companies/magicschool-ai",
     "scale": "https://www.magicschool.ai/blog-posts/series-b-fundraise-for-teacher-ai"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3090,6 +3476,7 @@
     "capabilities": "https://intercom.help/writable/en/articles/8114305-how-do-i-manage-ai-feedback-and-scoring-controls-in-my-district",
     "capabilities.partial_marks_feedback": "https://www.hmhco.com/platform-product-updates/make-ai-feedback-sound-more-like-you-with-new-writable-ai-feedback-profiles"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3181,6 +3568,7 @@
     "capabilities.subjective_ai_marking": "https://www.turnitin.co.uk/press/turnitin-launches-turnitin-clarity-bringing-transparency-and-integrity-insights-to-education",
     "founded_year": "https://www.edsurge.com/news/2019-03-06-turnitin-to-be-acquired-by-advance-publications-for-1-75b"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3276,6 +3664,7 @@
     "pricing": "https://grade.direct/",
     "capabilities": "https://grade.direct/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3375,6 +3764,7 @@
     "capabilities.student_identification": "https://help.nomoremarking.com/en/category/scanning-ixy9yt/",
     "capabilities.stem_maths": "https://www.nomoremarking.com/products/auto"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3472,6 +3862,7 @@
     "capabilities.bulk_scan_ingest": "https://www.timelygrader.ai/pricing",
     "founded_year": "https://timelygrader.beehiiv.com/p/new-free-and-paid-plans-coming-to-timelygrader"
    },
+   "support": null,
    "asOf": "2026-10-22"
   },
   {
@@ -3561,6 +3952,7 @@
     "pricing": "https://olex.ai/",
     "capabilities": "https://olex.ai/"
    },
+   "support": null,
    "asOf": "2026-10-22"
   }
  ]

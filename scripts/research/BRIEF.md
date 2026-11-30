@@ -44,6 +44,11 @@ Each vendor record:
   "as_of": "2026-10-22"
 }
 
+Optional (added 30 Nov 2026, for cost and support comparisons): "support": {"published_prices", "free_trial",
+"onboarding", "channels", "support_by_plan", "help_resources", "on_site", "gst", "as_of"}, each a short documented
+fact or "Not published"; plus "pricing.notes" / "pricing.checked" when prices are re-read after as_of. Sources go in
+"sources" as "support…" / "pricing…" keys.
+
 ## Rules
 - yes = documented natively; partial = add-on, limited, beta, only some question types, or via integration;
   no = vendor explicitly says it does not; unknown = you could not find it documented. Never guess "yes".
