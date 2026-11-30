@@ -189,7 +189,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="wrap py-16 md:py-20">
+      <section className="wrap scroll-mt-24 py-16 md:py-20" id="calculator">
         <h2 className="h-section text-ink">Work out your cost</h2>
         <p className="mt-3 max-w-3xl text-slate-600">Students × copies × pages gives the pages you need in a year. We then show the cheapest way to buy them.</p>
         <div className="mt-8"><PlanCalculator /></div>
@@ -206,6 +206,13 @@ export default function Page() {
               </div>
             ))}
           </dl>
+          <p className="mt-8 max-w-3xl text-slate-600">
+            Worked examples:{" "}
+            <Link href="/blog/ai-copy-checking-price-per-page/" className="font-medium text-ink underline underline-offset-4">how page billing works and how to pick a plan</Link>, and what a year costs for a{" "}
+            <Link href="/blog/ai-copy-checking-cost-for-schools/" className="font-medium text-ink underline underline-offset-4">school</Link>, a{" "}
+            <Link href="/blog/answer-script-evaluation-cost-colleges-universities/" className="font-medium text-ink underline underline-offset-4">college or university</Link> and a{" "}
+            <Link href="/blog/test-series-copy-checking-cost-coaching-institutes/" className="font-medium text-ink underline underline-offset-4">coaching institute</Link>.
+          </p>
         </div>
       </section>
 
