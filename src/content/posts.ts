@@ -2,7 +2,11 @@
  * Blog registry: drives /blog/, the sitemap, llms-full.txt and the "From the blog" block on
  * any page listed in a post's `pages`. Each post is src/app/blog/<slug>/page.tsx using BlogShell.
  */
-import { TRIAL_CREDITS, TRIAL_DAYS } from "@/lib/site";
+import { EXTRA_CREDIT_INR, PLANS, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, perPage, perPageText } from "@/lib/site";
+
+/** Lowest and highest price a page across the yearly plans (₹0.45, ₹0.71), for pricing post titles. */
+const PAGE_LOW = perPageText(Math.min(...PLANS.map(perPage)));
+const PAGE_HIGH = perPageText(Math.max(...PLANS.map(perPage)));
 
 export interface Post {
   slug: string;
@@ -75,6 +79,17 @@ export const POSTS: Post[] = [
     readMins: 8,
     keywords: ["teacher time checking answer sheets", "hours teachers spend checking copies", "teacher salary per hour India", "cost of checking answer sheets", "KV teacher salary per hour", "teacher workload copy checking", "AI checking time saved"],
     pages: ["/pricing/", "/compare/manual-checking/", "/teacher-review/"],
+  },
+  {
+    slug: "evalezy-new-pricing-2026",
+    title: `Evalezy’s New Pricing from 30 November 2026: Yearly Page Plans from ${PAGE_LOW} a Page, Pay as You Go and OnSite`,
+    seoTitle: `Evalezy New Pricing 2026: Plans from ${PAGE_LOW} a Page`,
+    description: `From 30 November 2026, Evalezy’s new pricing: yearly plans of pages from ₹${cheapestPlan().price_inr.toLocaleString("en-IN")} (${PAGE_HIGH} to ${PAGE_LOW} a page), pay as you go at ${perPageText(EXTRA_CREDIT_INR)} a page, and OnSite. Excl. GST.`,
+    category: "Guides",
+    published: "2026-11-30",
+    readMins: 6,
+    keywords: ["Evalezy pricing", "Evalezy new pricing 2026", "Evalezy price", "AI copy checking price", "AI answer sheet checking cost India", "Evalezy plans", "Evalezy OnSite price", "AI copy checking free trial"],
+    pages: ["/pricing/", "/onsite/", "/faq/"],
   },
   {
     slug: "check-answer-sheets-with-chatgpt-vs-ai-copy-checker",
