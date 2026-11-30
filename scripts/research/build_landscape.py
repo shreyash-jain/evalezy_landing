@@ -114,6 +114,8 @@ for fname in BATCHES:
             "notable": v.get("notable_2025_2026"),
             "notableSource": v.get("notable_source"),
             "sources": v.get("sources") or {},
+            # Optional: published prices, trial, onboarding and support channels, with their own read date.
+            "support": v.get("support"),
             "asOf": v.get("as_of"),
         })
 

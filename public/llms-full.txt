@@ -376,7 +376,7 @@ Book an OnSite demo How OnSite works
 More in the full FAQ .
 
 How is Evalezy different from other AI copy checking tools? +
-In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
+In our sourced research of 41 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
 
 How accurate is it? +
 We do not publish an accuracy percentage, because it depends on handwriting, scan quality, subject and how good the marking scheme is. What we do instead: every mark comes with the student's answer as read and the reason for the mark, low-confidence questions are flagged for review, unreadable copies are never guessed, and nothing reaches students until a teacher releases it. Try it on your own copies in a demo.
@@ -530,12 +530,12 @@ How accurate is AI copy checking? +
 We do not publish an accuracy percentage, because it depends on handwriting, scan quality and the marking scheme. Every mark comes with the answer as read and the reason, low-confidence questions are flagged, and nothing reaches students until a teacher releases it. When we checked one maths copy both ways, Evalezy caught 2 slips the teacher had ticked and the teacher caught 5 answers Evalezy misread.
 
 ## From the blog
+AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
 Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Compare
 OMR vs AI Answer Sheet Checking: Which Exams Need Which
-AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -1146,12 +1146,12 @@ What does "Need review" mean? +
 A copy or question the system was less sure about: a low-confidence read, a copy that could not be matched to a student, or a question still waiting. Start your review there.
 
 ## From the blog
+Guides
+How Many Hours Teachers Spend Checking Copies, and What That Time Costs
 AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Assessment
 How to Correct an AI-Checked Answer Copy Before Students See It
-Case studies
-Case Study: One Maths Answer Copy, Checked by a Teacher and by AI
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -1510,6 +1510,10 @@ A short call: we check a few of your answer sheets in Evalezy and show you the c
 What are you looking for?Check copies API access Both OnSite printer
 Full name Work email Phone +91+1+44+971+65+61+977+880+94 Your role Choose onePrincipal / DirectorOwner / FounderExam controller / Academic headTeacher / FacultyDeveloper / ProductOtherSchool / institute Pages checked per month Not sure yetUnder 1,0001,000–5,0005,000–20,00020,000–1,00,000Over 1,00,000
 Anything we should know? (optional) Book my OnSite demo We usually reply within one working day. Your details stay with us.
+
+## From the blog
+Guides
+Evalezy’s New Pricing from 30 November 2026: Yearly Page Plans from ₹0.45 a Page, Pay as You Go and OnSite
 
 
 ---
@@ -1898,6 +1902,7 @@ Pages last 12 monthsA plan's pages are valid for a year from the day you pay. Wh
 Need more pages mid-year?Add any number, from 500, at your plan's own per-page price plus 15%. Pages you add do not expire.
 Upgrade any timeMove to a bigger plan during the year and pay only the difference.
 GST and invoicesPrices exclude 18% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice by email.
+Worked examples: how page billing works and how to pick a plan , and what a year costs for a school , a college or university and a coaching institute .
 
 ## Add-ons
 Included
@@ -2022,10 +2027,12 @@ Can we get a printer for our school, or have your team do the checking on site? 
 Yes. Evalezy OnSite is an add-on to any plan. The OnSite kit is an all-in-one printer that scans and prints, with setup, for ₹49,000 plus GST, paid once on top of your plan. It is included at no extra cost with Scale and Enterprise. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. For a visit, a member of our team comes to your school for a day and does the scanning, checking and printing: ₹15,000 a day, or 5 days for ₹60,000, plus GST. OnSite is sold through a demo call, not online: book one at evalezy.com/onsite.
 
 ## From the blog
+Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
-AI checking
-Best AI Grading Software for Teachers: Features, Benefits, and How to Choose
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -2348,11 +2355,11 @@ Read the comparison
 
 ## From the blog
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -2596,9 +2603,9 @@ Evalezy Research
 Sourced data on the tools schools, coaching institutes, universities and exam boards use to check student answers: what each one documents, what it costs and where the gaps are. Every figure links to its source and the data is free to download under CC BY 4.0.
 
 ## AI Answer Sheet Evaluation Landscape 2026
-38 AI copy-checking, on-screen marking, scan-and-grade, AI grading and OMR tools from India and abroad, scored on 14 capabilities and mapped by marking depth and exam-workflow coverage.
+41 AI copy-checking, on-screen marking, scan-and-grade, AI grading and OMR tools from India and abroad, scored on 14 capabilities and mapped by marking depth and exam-workflow coverage.
 Read the report
-3 of 37
+3 of 40
 tools document the full scan pipeline, from reading handwriting to identifying the student
 
 Evalezy sells AI answer-sheet checking, so it is one of the vendors in this market; it is scored with the same rubric as everyone else. Dataset: CSV . Corrections with a source are welcome at hello@evalezy.com .
@@ -2617,6 +2624,41 @@ Blog
 Practical writing for teachers, exam heads and edtech builders on checking answer sheets, marking schemes, scanning and using AI without losing control.
 Book a demo
 
+AI checking
+
+## AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+What AI answer sheet checking costs per page (₹0.45 to ₹1) and per copy, what counts as a page, worked plan examples, and when pay as you go beats a plan.
+30 Nov 2026 · 7 min read
+Guides
+
+## Evalezy’s New Pricing from 30 November 2026: Yearly Page Plans from ₹0.45 a Page, Pay as You Go and OnSite
+From 30 November 2026, Evalezy’s new pricing: yearly plans of pages from ₹25,000 (₹0.71 to ₹0.45 a page), pay as you go at ₹1 a page, and OnSite. Excl. GST.
+30 Nov 2026 · 6 min read
+Guides
+
+## How Many Hours Teachers Spend Checking Copies, and What That Time Costs
+How many hours teachers spend checking answer sheets, what that time costs at Indian teacher salaries, and how much AI checking gives back after review.
+30 Nov 2026 · 8 min read
+Guides
+
+## Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+What checking a coaching test series costs per test and per student: weekly tests, UPSC mains mocks and multi-centre batches, vs faculty time and turnaround.
+30 Nov 2026 · 7 min read
+Guides
+
+## Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Answer script evaluation cost for colleges and universities: examiner fees, faculty hours and AI checking for 3,000 and 20,000+ students, worked out in rupees.
+30 Nov 2026 · 8 min read
+Guides
+
+## What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+What AI answer sheet checking costs a CBSE or state-board school in a year: pages per student, the plan that fits 1,000 or 1,500 students, teacher hours saved.
+30 Nov 2026 · 8 min read
+Compare
+
+## AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy compared on published price, cost per student, free trial and support. Sourced, Nov 2026.
+30 Nov 2026 · 10 min read
 Compare
 
 ## UPSC AI Answer Evaluation Apps Compared: SuperKalam, AnswerWriting, PrepAiro, Likhit and More
@@ -2800,7 +2842,7 @@ Which languages does it support? +
 Evalezy is built and tested on English answer sheets. Students' names written in other scripts are read and transliterated for matching. For Hindi-medium or other-language answers, send us sample copies and we will tell you honestly how it does.
 
 How is Evalezy different from other AI copy checking tools? +
-In our sourced research of 38 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
+In our sourced research of 41 answer-sheet evaluation tools (evalezy.com/research), Evalezy documents 12 of 14 capabilities, the most of any. Three things set it apart: it reads each student's name and roll number and matches the copy to your class list; it returns the student's own copy checked in a handwriting-style red pen, not a score table; and it publishes its prices (yearly plans of pages, or ₹1 a page pay as you go) and a public Evaluation API. Others are better for Indian-language answers (Eklavvya), plagiarism checks (Turnitin) and human marking at board scale (on-screen marking providers). The buyer's guide at evalezy.com/best-ai-copy-checking-software compares eleven tools.
 
 Is Evalezy a plagiarism or AI-content checker? +
 No. In India a "copy" is a student's answer sheet, and copy checking means marking it. Evalezy marks students' answers and returns the checked copy; it does not check for plagiarism or AI-written text.
@@ -2918,12 +2960,12 @@ Who is behind Evalezy? +
 Evalezy is built by the team behind Vacademy (Vidyayatan Technologies), a learning and assessment platform used by schools, online academies and training institutes across 5 countries. Evalezy is the AI checking engine of that platform, offered on its own.
 
 ## From the blog
+Guides
+Evalezy’s New Pricing from 30 November 2026: Yearly Page Plans from ₹0.45 a Page, Pay as You Go and OnSite
+AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
 AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
-AI checking
-Best AI Grading Software for Teachers: Features, Benefits, and How to Choose
-Guides
-How to Scan Answer Sheets With a Phone: A Practical Guide for Schools
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -3337,12 +3379,12 @@ What does it cost a school? +
 You are charged for the pages actually checked, from a yearly plan of pages or pay as you go (see the pricing page). A section of 40 students writing an 8-page copy uses 320 pages for that paper. Blank pages are not counted, and failed and unreadable copies are free.
 
 ## From the blog
+Guides
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Compare
 OMR vs AI Answer Sheet Checking: Which Exams Need Which
 AI checking
 Highlight Spelling and Grammar Errors on English Answer Sheets with AI
-Case studies
-Case Study: A Class IX Social Science Copy, Photographed on a Phone and Checked by AI
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -3451,12 +3493,12 @@ Can students upload their own answer photos? +
 Yes. In an online test set to manual evaluation, students upload their answer sheet as a PDF. You can check all submitted copies with one click, or have each one checked automatically as it is submitted.
 
 ## From the blog
+Guides
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Compare
 OMR vs AI Answer Sheet Checking: Which Exams Need Which
 Compare
 Acadine Alternatives: AI Answer Sheet Checking Tools Compared (2026)
-Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -3562,6 +3604,8 @@ Can we keep our own evaluators in the loop? +
 Yes. Nothing reaches the aspirant until someone on your team presses Release Result. Any mark a mentor edits is kept, even if the copy is checked again.
 
 ## From the blog
+Guides
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Compare
 UPSC AI Answer Evaluation Apps Compared: SuperKalam, AnswerWriting, PrepAiro, Likhit and More
 Guides
@@ -3659,12 +3703,12 @@ Can we export marks? +
 Marks are stored per question in the assessment and appear in its reports alongside the checked script. Talk to us about the exact export you need for your ERP.
 
 ## From the blog
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 AI checking
 How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
-Guides
-Answer Sheet Moderation: A Checklist Before Releasing Results
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -3890,8 +3934,8 @@ URL: https://evalezy.com/best-ai-copy-checking-software/
 Buyer's guide · Updated October 2026
 
 # Best AI Copy Checking Software in 2026: 10 Tools for Handwritten Answer Sheets
-For checking a class's or an exam's handwritten answer sheets in English, Evalezy is our pick: it documents 12 of the 14 capabilities we track, the most of the 38 tools in our research, from reading handwriting and marking every answer against a scheme to matching each copy to its student and returning it checked in red pen, with published prices. Another tool is the better choice for some jobs: Eklavvya for Indian-language answers, Acadine for coaching institutes that want checking, question papers and analytics in one suite, Gradescope for university courses graded by staff, CoGrader for US essays, Top Marks AI for UK exam-board essays, and an on-screen marking vendor such as Coempt Onmark for human marking at board scale.
-By the Evalezy research team · Published 23 October 2026 · Updated 29 October 2026
+For checking a class's or an exam's handwritten answer sheets in English, Evalezy is our pick: it documents 12 of the 14 capabilities we track, the most of the 41 tools in our research, from reading handwriting and marking every answer against a scheme to matching each copy to its student and returning it checked in red pen, with published prices. Another tool is the better choice for some jobs: Eklavvya for Indian-language answers, Acadine for coaching institutes that want checking, question papers and analytics in one suite, Gradescope for university courses graded by staff, CoGrader for US essays, Top Marks AI for UK exam-board essays, and an on-screen marking vendor such as Coempt Onmark for human marking at board scale.
+By the Evalezy research team · Published 23 October 2026 · Updated 30 November 2026
 Disclosure. Evalezy publishes this guide and sells AI answer-sheet checking, so we are one of the vendors in this market. Every score links to its source, the method is published below, Evalezy is scored with the same rubric (including what it does not do), and anything we could not verify counts as not documented. Spot an error? Write to hello@evalezy.com with a source and we will correct it.
 
 ## Quick picks
@@ -3916,7 +3960,7 @@ In Indian schools a “copy” is a student's answer sheet or exam notebook, and
 
 ## How we chose
 
-- We started from the 38 tools in our landscape research and kept the ones that check written answers, plus one bubble-sheet tool as the budget pick for multiple choice.
+- We started from the 41 tools in our landscape research and kept the ones that check written answers, plus one bubble-sheet tool as the budget pick for multiple choice.
 - We picked one tool per job (the reader it fits best), then ordered the list by how much of the checking job each documents.
 - Every capability and price comes from the vendor's own pages, read in October 2026 and linked in the sources. Anything not documented counts as not documented.
 - We did not test any tool's accuracy, including Evalezy's. Run a sample of your own copies through any tool before you buy; the 12 questions to ask a vendor help.
@@ -4226,15 +4270,15 @@ ZipGrade | ○ No | ○ No | ◐ Partly | – Not documented | ● Yes | – Not
 
 ## What to look for in AI copy checking software
 
-- It reads real handwriting, not only bubbles. 20 of the 37 other tools in our research document reading handwritten answers natively.
+- It reads real handwriting, not only bubbles. 23 of the 40 other tools in our research document reading handwritten answers natively.
 - It marks against your scheme, per question, with reasons. Half marks and a written reason per answer make a mark checkable. See how to write a marking scheme .
-- It knows whose copy it is. Only 9 of 37 document identifying the student natively; without it someone sorts 200 copies by hand.
-- Students get their copy back, marked. 6 of 37 return the student's own sheet marked up. A score table teaches less than a red cross next to the line that lost the mark.
-- A teacher has the last word. 26 of 37 document a review step. Marks should stay drafts until a person releases them.
+- It knows whose copy it is. Only 9 of 40 document identifying the student natively; without it someone sorts 200 copies by hand.
+- Students get their copy back, marked. 7 of 40 return the student's own sheet marked up. A score table teaches less than a red cross next to the line that lost the mark.
+- A teacher has the last word. 27 of 40 document a review step. Marks should stay drafts until a person releases them.
 - The price is per unit you can count. Per page or per copy is easier to budget than per seat when test volumes swing.
 
 ## Also in our research
-Extramarks, SuperKalam, PrepAiro, CollectorBabu, Likhit, TCS iON, MeritTrac, Excelsoft Saras, Mercer | Mettl, DEXIT Global, Crowdmark, RM Assessor, Inspera Assessment, Surpass Scora, Edexia, stylus, Akindi, GradeCam, EssayGrader, Brisk, MagicSchool, Writable, Turnitin, Grade Direct, No More Marking, TimelyGrader, Olex.AI. Each is scored, with sources, in the full capability matrix , and the data is a free CSV.
+Extramarks, SuperKalam, PrepAiro, CollectorBabu, Likhit, EddyOwl, Chanakya AI, DeepGrade, TCS iON, MeritTrac, Excelsoft Saras, Mercer | Mettl, DEXIT Global, Crowdmark, RM Assessor, Inspera Assessment, Surpass Scora, Edexia, stylus, Akindi, GradeCam, EssayGrader, Brisk, MagicSchool, Writable, Turnitin, Grade Direct, No More Marking, TimelyGrader, Olex.AI. Each is scored, with sources, in the full capability matrix , and the data is a free CSV.
 
 ## Frequently asked questions
 What is the best AI copy checking software? +
@@ -4345,12 +4389,12 @@ Is AI checking fair to students? +
 It applies the same criteria to every copy, which removes the drift that comes with fatigue and multiple checkers. Fairness still needs a good marking scheme, which is why you can edit every criterion before you run the check.
 
 ## From the blog
+Guides
+How Many Hours Teachers Spend Checking Copies, and What That Time Costs
 Case studies
 Case Study: One Maths Answer Copy, Checked by a Teacher and by AI
 AI checking
 AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
-Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -4586,6 +4630,8 @@ Not yet. Evalezy grades English answers only; Hindi and regional-language copies
 
 ## From the blog
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Compare
 Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 
 ## See your own copies checked.
@@ -4682,6 +4728,8 @@ Can I use both? +
 Yes. Some institutes keep their institute platform for timetables, tests and analytics and send handwritten copies to a specialist checker. Evalezy's Evaluation API takes each copy as a PDF and returns marks per question, reasons and the checked copy PDF, as drafts your teachers finalize.
 
 ## From the blog
+Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
 Compare
 Acadine Alternatives: AI Answer Sheet Checking Tools Compared (2026)
 
@@ -5100,33 +5148,33 @@ URL: https://evalezy.com/research/ai-answer-sheet-evaluation-landscape-2026/
 - / Answer sheet evaluation landscape 2026
 Evalezy Research · Evaluation landscape
 
-# AI Answer Sheet Evaluation Landscape 2026: 38 Copy-Checking, OSM and AI Grading Tools Compared
-We compared 38 tools that check student answers, from Indian AI copy checkers and on-screen marking vendors to global scan-and-grade platforms and AI grading assistants, on 14 jobs from reading handwriting to returning results. AI marking is now common: 21 of the 37 other tools document it. The rest of the job is not. Only 3 document the full scan pipeline (handwriting, AI marking, bulk upload and student identification), none of them Indian; 6 return the student's own sheet marked up, all of them with a person doing the marking; and none documents a public grading API.
-By the Evalezy research team · Published 22 October 2026 · Updated 29 October 2026 · Download the data (CSV)
+# AI Answer Sheet Evaluation Landscape 2026: 41 Copy-Checking, OSM and AI Grading Tools Compared
+We compared 41 tools that check student answers, from Indian AI copy checkers and on-screen marking vendors to global scan-and-grade platforms and AI grading assistants, on 14 jobs from reading handwriting to returning results. AI marking is now common: 24 of the 40 other tools document it. The rest of the job is not. Only 3 document the full scan pipeline (handwriting, AI marking, bulk upload and student identification), none of them Indian; 7 return the student's own sheet marked up, all of them with a person doing the marking; and none documents a public grading API.
+By the Evalezy research team · Published 22 October 2026 · Updated 30 November 2026 · Download the data (CSV)
 Disclosure. Evalezy publishes this report and sells AI answer-sheet checking, so we are one of the vendors in this market. Every score links to its source, the method is published below, Evalezy is scored with the same rubric (including what it does not do), and anything we could not verify counts as not documented. Spot an error? Write to hello@evalezy.com with a source and we will correct it.
 
 ## Key findings
-21 of 37
+24 of 40
 tools document AI marking of written answers. It is no longer rare; what surrounds it is.
 
-3 of 37
+3 of 40
 document the whole scan pipeline natively: reading handwriting, AI marking, bulk upload and identifying the student (Top Marks AI, stylus, No More Marking). None is Indian.
 
-6 of 37
+7 of 40
 return the student's own sheet marked up. In all of them a person makes the marks on screen.
 
-0 of 37
-document a public grading API natively (6 more mention one only on enterprise plans or via integrations).
+0 of 40
+document a public grading API natively (8 more mention one only on enterprise plans or via integrations).
 
-4 of 37
+4 of 40
 document grading answers written in Hindi or another Indian language (Eklavvya, CrazyGoldFish, PrepAiro, Acadine). Evalezy does not, yet.
 
-11 of 37
+12 of 40
 publish prices. None of the 6 Indian on-screen marking vendors does; their contracts are quoted per exam.
 
 ## The Evalezy Evaluation Map
 Each tool is placed by how much of the marking job it can do (left to right) and how much of the exam workflow around the marking it covers (bottom to top). Scores come only from what each vendor documents publicly; the method is below. Evalezy is on the map with the same rubric, scored from its own pages, including the two things it does not do: Indian-language answers and plagiarism or AI-writing checks.
-Marking depth vs. exam-workflow coverage, 2026 38 tools. Marking: handwriting, AI marking, maths, rubric, partial marks with reasons, typed answers, Indian languages. Workflow: bulk scans, student identification, annotated copy, teacher review, paper import, public API, integrity checks.
+Marking depth vs. exam-workflow coverage, 2026 41 tools. Marking: handwriting, AI marking, maths, rubric, partial marks with reasons, typed answers, Indian languages. Workflow: bulk scans, student identification, annotated copy, teacher review, paper import, public API, integrity checks.
 - Evalezy
 - Indian vendors
 - Global vendors
@@ -5139,12 +5187,13 @@ Marking depth vs. exam-workflow coverage, 2026 38 tools. Marking: handwriting, A
 
 - 75%75%
 
-- 100%100%WORKFLOW-FIRSTEND TO ENDPOINT TOOLSMARKING-FIRSTMarking depth →Exam-workflow coverage →Eklavvya: marking 79%, workflow 50% (9 of 14) · AI copy checkingEklavvyaSmart Paper: marking 64%, workflow 0% (4.5 of 14) · AI copy checkingSmart PaperCrazyGoldFish: marking 71%, workflow 21% (6.5 of 14) · AI copy checkingCrazyGoldFishExtramarks: marking 43%, workflow 14% (4 of 14) · LMS with AI gradingSuperKalam: marking 50%, workflow 0% (3.5 of 14) · UPSC answer writingAnswerWriting: marking 50%, workflow 0% (3.5 of 14) · UPSC answer writingPrepAiro: marking 50%, workflow 7% (4 of 14) · UPSC answer writingCollectorBabu: marking 29%, workflow 0% (2 of 14) · UPSC answer writingLikhit: marking 50%, workflow 7% (4 of 14) · UPSC answer writingAcadine: marking 86%, workflow 29% (8 of 14) · AI copy checkingTCS iON: marking 14%, workflow 29% (3 of 14) · On-screen markingTCS iONMeritTrac: marking 7%, workflow 43% (3.5 of 14) · On-screen markingMeritTracCoempt Onmark: marking 21%, workflow 57% (5.5 of 14) · On-screen markingCoempt OnmarkExcelsoft Saras: marking 29%, workflow 36% (4.5 of 14) · On-screen markingMercer | Mettl: marking 14%, workflow 21% (2.5 of 14) · On-screen markingDEXIT Global: marking 21%, workflow 57% (5.5 of 14) · On-screen markingGradescope: marking 64%, workflow 64% (9 of 14) · Scan-and-gradeGradescopeCrowdmark: marking 50%, workflow 57% (7.5 of 14) · Scan-and-gradeCrowdmarkRM Assessor: marking 43%, workflow 50% (6.5 of 14) · On-screen markingRM AssessorInspera Assessment: marking 43%, workflow 43% (6 of 14) · On-screen markingSurpass Scora: marking 57%, workflow 29% (6 of 14) · AI copy checkingTop Marks AI: marking 71%, workflow 50% (8.5 of 14) · AI copy checkingEdexia: marking 71%, workflow 50% (8.5 of 14) · AI copy checkingstylus: marking 57%, workflow 43% (7 of 14) · AI copy checkingAkindi: marking 0%, workflow 14% (1 of 14) · OMR / bubble sheetsZipGrade: marking 14%, workflow 14% (2 of 14) · OMR / bubble sheetsZipGradeGradeCam: marking 0%, workflow 0% (0 of 14) · OMR / bubble sheetsGradeCamCoGrader: marking 71%, workflow 57% (9 of 14) · AI grading assistantCoGraderEssayGrader: marking 71%, workflow 50% (8.5 of 14) · AI grading assistantBrisk: marking 50%, workflow 29% (5.5 of 14) · LMS with AI gradingMagicSchool: marking 57%, workflow 29% (6 of 14) · LMS with AI gradingWritable: marking 57%, workflow 14% (5 of 14) · LMS with AI gradingWritableTurnitin: marking 57%, workflow 57% (8 of 14) · LMS with AI gradingTurnitinGrade Direct: marking 86%, workflow 36% (8.5 of 14) · AI grading assistantGrade DirectNo More Marking: marking 36%, workflow 43% (5.5 of 14) · AI grading assistantNo More MarkingTimelyGrader: marking 71%, workflow 29% (7 of 14) · AI grading assistantTimelyGraderOlex.AI: marking 43%, workflow 29% (5 of 14) · AI grading assistantEvalezy: marking 86%, workflow 86% (12 of 14) · AI copy checkingEvalezy
+- 100%100%WORKFLOW-FIRSTEND TO ENDPOINT TOOLSMARKING-FIRSTMarking depth →Exam-workflow coverage →Eklavvya: marking 79%, workflow 50% (9 of 14) · AI copy checkingEklavvyaSmart Paper: marking 64%, workflow 0% (4.5 of 14) · AI copy checkingSmart PaperCrazyGoldFish: marking 71%, workflow 21% (6.5 of 14) · AI copy checkingCrazyGoldFishExtramarks: marking 43%, workflow 14% (4 of 14) · LMS with AI gradingSuperKalam: marking 50%, workflow 0% (3.5 of 14) · UPSC answer writingAnswerWriting: marking 50%, workflow 0% (3.5 of 14) · UPSC answer writingPrepAiro: marking 50%, workflow 7% (4 of 14) · UPSC answer writingCollectorBabu: marking 29%, workflow 0% (2 of 14) · UPSC answer writingLikhit: marking 50%, workflow 7% (4 of 14) · UPSC answer writingAcadine: marking 86%, workflow 29% (8 of 14) · AI copy checkingEddyOwl: marking 71%, workflow 29% (7 of 14) · AI copy checkingChanakya AI: marking 71%, workflow 57% (9 of 14) · AI copy checkingDeepGrade: marking 57%, workflow 21% (5.5 of 14) · AI copy checkingTCS iON: marking 14%, workflow 29% (3 of 14) · On-screen markingTCS iONMeritTrac: marking 7%, workflow 43% (3.5 of 14) · On-screen markingMeritTracCoempt Onmark: marking 21%, workflow 57% (5.5 of 14) · On-screen markingCoempt OnmarkExcelsoft Saras: marking 29%, workflow 36% (4.5 of 14) · On-screen markingMercer | Mettl: marking 14%, workflow 21% (2.5 of 14) · On-screen markingDEXIT Global: marking 21%, workflow 57% (5.5 of 14) · On-screen markingGradescope: marking 64%, workflow 64% (9 of 14) · Scan-and-gradeGradescopeCrowdmark: marking 50%, workflow 57% (7.5 of 14) · Scan-and-gradeCrowdmarkRM Assessor: marking 43%, workflow 50% (6.5 of 14) · On-screen markingRM AssessorInspera Assessment: marking 43%, workflow 43% (6 of 14) · On-screen markingSurpass Scora: marking 57%, workflow 29% (6 of 14) · AI copy checkingTop Marks AI: marking 71%, workflow 50% (8.5 of 14) · AI copy checkingEdexia: marking 71%, workflow 50% (8.5 of 14) · AI copy checkingstylus: marking 57%, workflow 43% (7 of 14) · AI copy checkingAkindi: marking 0%, workflow 14% (1 of 14) · OMR / bubble sheetsZipGrade: marking 14%, workflow 14% (2 of 14) · OMR / bubble sheetsZipGradeGradeCam: marking 0%, workflow 0% (0 of 14) · OMR / bubble sheetsGradeCamCoGrader: marking 71%, workflow 57% (9 of 14) · AI grading assistantCoGraderEssayGrader: marking 71%, workflow 50% (8.5 of 14) · AI grading assistantBrisk: marking 50%, workflow 29% (5.5 of 14) · LMS with AI gradingMagicSchool: marking 57%, workflow 29% (6 of 14) · LMS with AI gradingWritable: marking 57%, workflow 14% (5 of 14) · LMS with AI gradingWritableTurnitin: marking 57%, workflow 57% (8 of 14) · LMS with AI gradingTurnitinGrade Direct: marking 86%, workflow 36% (8.5 of 14) · AI grading assistantGrade DirectNo More Marking: marking 36%, workflow 43% (5.5 of 14) · AI grading assistantNo More MarkingTimelyGrader: marking 71%, workflow 29% (7 of 14) · AI grading assistantTimelyGraderOlex.AI: marking 43%, workflow 29% (5 of 14) · AI grading assistantEvalezy: marking 86%, workflow 86% (12 of 14) · AI copy checkingEvalezy
 Source: Evalezy Research, vendor websites, help centres and pricing pages read in October 2026. Yes = 1, partial = 0.5, not documented = 0. Hover a point for its scores; the full table is below.
 Show the data as a table
 Tool | Region | Type | Marking % | Workflow % | Of 14 |
 
 Evalezy | India | AI copy checking | 86 | 86 | 12 |
+Chanakya AI | India | AI copy checking | 71 | 57 | 9 |
 CoGrader | United States | AI grading assistant | 71 | 57 | 9 |
 Eklavvya | India | AI copy checking | 79 | 50 | 9 |
 Gradescope | United States | Scan-and-grade | 64 | 64 | 9 |
@@ -5155,6 +5204,7 @@ Top Marks AI | United Kingdom | AI copy checking | 71 | 50 | 8.5 |
 Acadine | India | AI copy checking | 86 | 29 | 8 |
 Turnitin | United States | LMS with AI grading | 57 | 57 | 8 |
 Crowdmark | Canada | Scan-and-grade | 50 | 57 | 7.5 |
+EddyOwl | India | AI copy checking | 71 | 29 | 7 |
 stylus | United Kingdom | AI copy checking | 57 | 43 | 7 |
 TimelyGrader | Global | AI grading assistant | 71 | 29 | 7 |
 CrazyGoldFish | India | AI copy checking | 71 | 21 | 6.5 |
@@ -5164,6 +5214,7 @@ MagicSchool | United States | LMS with AI grading | 57 | 29 | 6 |
 Surpass Scora | United Kingdom / United States (offices in both) | AI copy checking | 57 | 29 | 6 |
 Brisk | United States | LMS with AI grading | 50 | 29 | 5.5 |
 Coempt Onmark | India | On-screen marking | 21 | 57 | 5.5 |
+DeepGrade | India | AI copy checking | 57 | 21 | 5.5 |
 DEXIT Global | India | On-screen marking | 21 | 57 | 5.5 |
 No More Marking | United Kingdom | AI grading assistant | 36 | 43 | 5.5 |
 Olex.AI | United Kingdom | AI grading assistant | 43 | 29 | 5 |
@@ -5183,48 +5234,48 @@ ZipGrade | United States | OMR / bubble sheets | 14 | 14 | 2 |
 Akindi | Global | OMR / bubble sheets | 0 | 14 | 1 |
 GradeCam | United States | OMR / bubble sheets | 0 | 0 | 0 |
 
-8 of the 37 other tools reach at least half of both axes (Eklavvya, Gradescope, Crowdmark, Top Marks AI, Edexia, CoGrader, EssayGrader, Turnitin). The Indian on-screen marking vendors sit high on workflow and low on marking: they move scanned scripts to human examiners very well, and the examiners still read every answer. The UPSC answer-writing apps sit the other way: instant AI marks for one aspirant at a time, with no batch, no class list and no teacher in the loop. The global AI assistants mark typed essays well and are newer to paper.
+9 of the 40 other tools reach at least half of both axes (Eklavvya, Chanakya AI, Gradescope, Crowdmark, Top Marks AI, Edexia, CoGrader, EssayGrader, Turnitin). The Indian on-screen marking vendors sit high on workflow and low on marking: they move scanned scripts to human examiners very well, and the examiners still read every answer. The UPSC answer-writing apps sit the other way: instant AI marks for one aspirant at a time, with no batch, no class list and no teacher in the loop. The global AI assistants mark typed essays well and are newer to paper.
 
 ## Which capabilities are rare
-Share of 37 tools that document each capability natively Evalezy excluded. Partial support (an add-on, a beta, some question types only, or an integration) is in the table.
-- Teacher review 70% (26 of 37)
-- AI marks written answers 57% (21 of 37)
-- Bulk scan upload 57% (21 of 37)
-- Reads handwriting 54% (20 of 37)
-- Rubric / marking scheme 54% (20 of 37)
-- Partial marks + reasons 49% (18 of 37)
-- Typed answers 41% (15 of 37)
-- Identifies the student 24% (9 of 37)
-- Annotated copy back 16% (6 of 37)
-- Integrity checks 14% (5 of 37)
-- Indian languages 11% (4 of 37)
-- Maths working 8% (3 of 37)
-- Paper import 0% (0 of 37)
-- Public API 0% (0 of 37)
+Share of 40 tools that document each capability natively Evalezy excluded. Partial support (an add-on, a beta, some question types only, or an integration) is in the table.
+- Teacher review 68% (27 of 40)
+- AI marks written answers 60% (24 of 40)
+- Bulk scan upload 60% (24 of 40)
+- Reads handwriting 57% (23 of 40)
+- Rubric / marking scheme 57% (23 of 40)
+- Partial marks + reasons 48% (19 of 40)
+- Typed answers 38% (15 of 40)
+- Identifies the student 23% (9 of 40)
+- Annotated copy back 18% (7 of 40)
+- Maths working 13% (5 of 40)
+- Integrity checks 13% (5 of 40)
+- Indian languages 10% (4 of 40)
+- Paper import 0% (0 of 40)
+- Public API 0% (0 of 40)
 Source: Evalezy Research, vendor documentation, October 2026.
 Show the data as a table
 Capability | Native (yes) | Partial | Share native | Evalezy |
 
-Reads handwriting | 20 | 7 | 54% | Yes |
-AI marks written answers | 21 | 7 | 57% | Yes |
-Maths working | 3 | 7 | 8% | Yes |
-Rubric / marking scheme | 20 | 6 | 54% | Yes |
-Partial marks + reasons | 18 | 13 | 49% | Yes |
-Typed answers | 15 | 2 | 41% | Yes |
-Indian languages | 4 | 1 | 11% | No |
-Bulk scan upload | 21 | 4 | 57% | Yes |
-Identifies the student | 9 | 6 | 24% | Yes |
-Annotated copy back | 6 | 2 | 16% | Yes |
-Teacher review | 26 | 2 | 70% | Yes |
-Paper import | 0 | 3 | 0% | Yes |
-Public API | 0 | 6 | 0% | Yes |
-Integrity checks | 5 | 5 | 14% | No |
+Reads handwriting | 23 | 7 | 57% | Yes |
+AI marks written answers | 24 | 7 | 60% | Yes |
+Maths working | 5 | 7 | 13% | Yes |
+Rubric / marking scheme | 23 | 6 | 57% | Yes |
+Partial marks + reasons | 19 | 15 | 48% | Yes |
+Typed answers | 15 | 4 | 38% | Yes |
+Indian languages | 4 | 1 | 10% | No |
+Bulk scan upload | 24 | 4 | 60% | Yes |
+Identifies the student | 9 | 6 | 23% | Yes |
+Annotated copy back | 7 | 2 | 18% | Yes |
+Teacher review | 27 | 4 | 68% | Yes |
+Paper import | 0 | 4 | 0% | Yes |
+Public API | 0 | 8 | 0% | Yes |
+Integrity checks | 5 | 5 | 13% | No |
 
-A teacher review step is the norm (26 of 37): almost nobody lets AI marks reach students unchecked. Reading handwriting (20) and AI marking (21) are now common. The rare jobs are the ones that save the most time on a real exam: identifying which student a scanned copy belongs to (9), returning the copy marked up (6), marking maths working (3), Indian-language answers (4), importing the question paper (0) and a public API (0).
+A teacher review step is the norm (27 of 40): almost nobody lets AI marks reach students unchecked. Reading handwriting (23) and AI marking (24) are now common. The rare jobs are the ones that save the most time on a real exam: identifying which student a scanned copy belongs to (9), returning the copy marked up (7), marking maths working (5), Indian-language answers (4), importing the question paper (0) and a public API (0).
 
 ## Coverage by type of tool
 Average capabilities covered, out of 14, by type of tool
-- AI copy checking (India) 6.4 of 14 (5)
+- AI copy checking (India) 6.7 of 14 (8)
 - UPSC answer-writing apps 3.4 of 14 (5)
 - On-screen marking (India) 4.1 of 14 (6)
 - AI copy checking (global) 7.5 of 14 (4)
@@ -5236,7 +5287,7 @@ Source: Evalezy Research, October 2026. Averages of the scores in the matrix bel
 Show the data as a table
 Type | Tools | Average of 14 |
 
-AI copy checking (India) | 5 | 6.4 |
+AI copy checking (India) | 8 | 6.7 |
 UPSC answer-writing apps | 5 | 3.4 |
 On-screen marking (India) | 6 | 4.1 |
 AI copy checking (global) | 4 | 7.5 |
@@ -5250,6 +5301,7 @@ Evalezy | 1 | 12.0 |
 Tool | Reads handwriting | AI marks written answers | Maths working | Rubric / marking scheme | Partial marks + reasons | Typed answers | Indian languages | Bulk scan upload | Identifies the student | Annotated copy back | Teacher review | Paper import | Public API | Integrity checks | Of 14 | Price |
 
 Evalezy AI copy checking · India | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ○ No | 12 | ₹25,000 / year |
+Chanakya AI AI copy checking · India | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | ● Yes | – Not documented | ● Yes | ● Yes | ◐ Partial | ◐ Partial | – Not documented | 9 | On request |
 CoGrader AI grading assistant · United States | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | ◐ Partial | – Not documented | ● Yes | – Not documented | ◐ Partial | ● Yes | 9 | $15 / month |
 Eklavvya AI copy checking · India | ● Yes | ● Yes | ◐ Partial | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ◐ Partial | – Not documented | ● Yes | ◐ Partial | ◐ Partial | – Not documented | 9 | On request |
 Gradescope Scan-and-grade · United States | ◐ Partial | ◐ Partial | ◐ Partial | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | ◐ Partial | 9 | On request |
@@ -5260,6 +5312,7 @@ Top Marks AI AI copy checking · United Kingdom | ● Yes | ● Yes | – Not do
 Acadine AI copy checking · India | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | – Not documented | – Not documented | ◐ Partial | ◐ Partial | – Not documented | – Not documented | 8 | On request |
 Turnitin LMS with AI grading · United States | ◐ Partial | ◐ Partial | – Not documented | ● Yes | ● Yes | ● Yes | – Not documented | ◐ Partial | – Not documented | ● Yes | ● Yes | – Not documented | ◐ Partial | ● Yes | 8 | On request |
 Crowdmark Scan-and-grade · Canada | ◐ Partial | ○ No | ◐ Partial | ● Yes | ● Yes | ◐ Partial | – Not documented | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | – Not documented | 7.5 | $3.75 / student per course |
+EddyOwl AI copy checking · India | ● Yes | ● Yes | ● Yes | ● Yes | ◐ Partial | ◐ Partial | – Not documented | ● Yes | – Not documented | – Not documented | ◐ Partial | – Not documented | ◐ Partial | – Not documented | 7 | ₹5,000 / month |
 stylus AI copy checking · United Kingdom | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | – Not documented | – Not documented | ● Yes | ● Yes | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | 7 | On request |
 TimelyGrader AI grading assistant · Global | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | – Not documented | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | 7 | $10 / month |
 CrazyGoldFish AI copy checking · India | ● Yes | ● Yes | ◐ Partial | ● Yes | ◐ Partial | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | ● Yes | – Not documented | ◐ Partial | – Not documented | 6.5 | On request |
@@ -5269,6 +5322,7 @@ MagicSchool LMS with AI grading · United States | – Not documented | ● Yes 
 Surpass Scora AI copy checking · United Kingdom / United States (offices in both) | ● Yes | ● Yes | – Not documented | ● Yes | ● Yes | – Not documented | – Not documented | ● Yes | – Not documented | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | 6 | On request |
 Brisk LMS with AI grading · United States | ◐ Partial | ◐ Partial | – Not documented | ● Yes | ◐ Partial | ● Yes | – Not documented | ◐ Partial | – Not documented | – Not documented | ● Yes | – Not documented | – Not documented | ◐ Partial | 5.5 | On request |
 Coempt Onmark On-screen marking · India | – Not documented | ○ No | – Not documented | ● Yes | ◐ Partial | – Not documented | – Not documented | ● Yes | ◐ Partial | ● Yes | ● Yes | – Not documented | ◐ Partial | – Not documented | 5.5 | On request |
+DeepGrade AI copy checking · India | ● Yes | ● Yes | – Not documented | ● Yes | ◐ Partial | ◐ Partial | – Not documented | ● Yes | – Not documented | – Not documented | ◐ Partial | – Not documented | – Not documented | – Not documented | 5.5 | On request |
 DEXIT Global On-screen marking · India | – Not documented | ○ No | – Not documented | ● Yes | ◐ Partial | – Not documented | – Not documented | ● Yes | ● Yes | ● Yes | ● Yes | – Not documented | – Not documented | – Not documented | 5.5 | On request |
 No More Marking AI grading assistant · United Kingdom | ● Yes | ● Yes | – Not documented | ○ No | ◐ Partial | – Not documented | – Not documented | ● Yes | ● Yes | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | 5.5 | £10 / 100 AI custom task credits |
 Olex.AI AI grading assistant · United Kingdom | ● Yes | ◐ Partial | ◐ Partial | ◐ Partial | ◐ Partial | – Not documented | – Not documented | ● Yes | – Not documented | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | 5 | Not published |
@@ -5288,7 +5342,7 @@ ZipGrade OMR / bubble sheets · United States | ○ No | ○ No | ◐ Partial | 
 Akindi OMR / bubble sheets · Global | ○ No | ○ No | – Not documented | – Not documented | – Not documented | ○ No | – Not documented | ● Yes | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | 1 | On request |
 GradeCam OMR / bubble sheets · United States | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | – Not documented | 0 | $3.5 / student per year |
 
-Of the 16 Indian and 21 global tools, 11 publish a price. Pricing models vary widely: per teacher per month for the AI assistants, per aspirant per month or year for UPSC apps, per student for scan-and-grade and OMR tools, and quoted per exam for on-screen marking. Evalezy charges per page checked.
+Of the 19 Indian and 21 global tools, 12 publish a price. Pricing models vary widely: per teacher per month for the AI assistants, per aspirant per month or year for UPSC apps, per student for scan-and-grade and OMR tools, and quoted per exam for on-screen marking. Evalezy charges per page checked.
 
 ## What changed in 2025-26
 
@@ -5315,7 +5369,7 @@ Breadth is not the only thing that matters. Based on this research, these needs 
 
 ## Method
 
-- Tools: 38 products that check or grade student answers, in seven groups: Indian AI copy checkers, UPSC and state PSC answer-writing apps, Indian on-screen marking providers, global AI copy checkers, global scan-and-grade and on-screen marking platforms, global AI grading assistants, and OMR tools. Tools we could not document at all were left out, and the reasons are kept with the research notes.
+- Tools: 41 products that check or grade student answers, in seven groups: Indian AI copy checkers, UPSC and state PSC answer-writing apps, Indian on-screen marking providers, global AI copy checkers, global scan-and-grade and on-screen marking platforms, global AI grading assistants, and OMR tools. Tools we could not document at all were left out, and the reasons are kept with the research notes.
 - Evidence: each vendor's own product, help and pricing pages, read in October 2026; where a vendor site blocked reading, a university guide or a news report, marked as third-party in the evidence. Every value has its evidence in the CSV.
 - Scoring: native = 1, partial = 0.5, not offered or not documented = 0. Marking covers 7 capabilities and workflow 7; each axis is shown as a percentage. Human on-screen marking counts as partial for reading handwriting (the scans are shown to people, not read by software).
 - Evalezy is scored with the same rubric from its own public pages and API docs. It publishes this report, so treat its position as a vendor claim that you can check.
@@ -5340,34 +5394,1114 @@ Related: Best AI copy checking software in 2026, one pick per job · One copy ch
 - [9] CollectorBabu: product, help and pricing pages · CollectorBabu (Vendor)
 - [10] Likhit: product, help and pricing pages · Likhit (Vendor)
 - [11] Acadine: product, help and pricing pages · Acadine (Ardonik Technologies Pvt. Ltd.) (Vendor)
-- [12] TCS iON: product, help and pricing pages · TCS iON (Tata Consultancy Services (TCS iON unit)) (Vendor)
-- [13] MeritTrac: product, help and pricing pages · MeritTrac (MeritTrac Services Pvt Ltd) (Vendor)
-- [14] Coempt Onmark: product, help and pricing pages · Coempt Onmark (Coempt Edu Teck Pvt Ltd (formerly Globarena Technologies)) (Vendor)
-- [15] Excelsoft Saras: product, help and pricing pages · Excelsoft Saras (Excelsoft Technologies Ltd) (Vendor)
-- [16] Mercer | Mettl: product, help and pricing pages · Mercer | Mettl (Mercer) (Vendor)
-- [17] DEXIT Global: product, help and pricing pages · DEXIT Global (DEXIT Global Ltd (formerly NSEIT Ltd), CL Educate group) (Vendor)
-- [18] Gradescope: product, help and pricing pages · Gradescope (Turnitin) (Vendor)
-- [19] Crowdmark: product, help and pricing pages · Crowdmark (Crowdmark Inc.) (Vendor)
-- [20] RM Assessor: product, help and pricing pages · RM Assessor (RM plc (RM Assessment)) (Vendor)
-- [21] Inspera Assessment: product, help and pricing pages · Inspera Assessment (Inspera) (Vendor)
-- [22] Surpass Scora: product, help and pricing pages · Surpass Scora (Surpass Assessment) (Vendor)
-- [23] Top Marks AI: product, help and pricing pages · Top Marks AI (Top Marks AI Ltd) (Vendor)
-- [24] Edexia: product, help and pricing pages · Edexia (Edexia Pty Ltd) (Vendor)
-- [25] stylus: product, help and pricing pages · stylus (LearnCycle Ltd (trading as Stylus Education); Mindflair plc portfolio company) (Vendor)
-- [26] Akindi: product, help and pricing pages · Akindi (Akindi Inc.) (Vendor)
-- [27] ZipGrade: product, help and pricing pages · ZipGrade (ZipGrade LLC) (Vendor)
-- [28] GradeCam: product, help and pricing pages · GradeCam (GradeCam, LLC) (Vendor)
-- [29] CoGrader: product, help and pricing pages · CoGrader (Vendor)
-- [30] EssayGrader: product, help and pricing pages · EssayGrader (Tech Nest Ventures Inc.) (Vendor)
-- [31] Brisk: product, help and pricing pages · Brisk (Brisk Labs Co.) (Vendor)
-- [32] MagicSchool: product, help and pricing pages · MagicSchool (MagicSchool AI) (Vendor)
-- [33] Writable: product, help and pricing pages · Writable (HMH (Houghton Mifflin Harcourt)) (Vendor)
-- [34] Turnitin: product, help and pricing pages · Turnitin (Turnitin (Advance)) (Vendor)
-- [35] Grade Direct: product, help and pricing pages · Grade Direct (EDSYSTEMS LTD) (Vendor)
-- [36] No More Marking: product, help and pricing pages · No More Marking (No More Marking Ltd) (Vendor)
-- [37] TimelyGrader: product, help and pricing pages · TimelyGrader (Vendor)
-- [38] Olex.AI: product, help and pricing pages · Olex.AI (Vendor)
+- [12] EddyOwl: product, help and pricing pages · EddyOwl (Vendor)
+- [13] Chanakya AI: product, help and pricing pages · Chanakya AI (Neurobridge Tech Pvt Ltd) (Vendor)
+- [14] DeepGrade: product, help and pricing pages · DeepGrade (Smartail Pvt Ltd) (Vendor)
+- [15] TCS iON: product, help and pricing pages · TCS iON (Tata Consultancy Services (TCS iON unit)) (Vendor)
+- [16] MeritTrac: product, help and pricing pages · MeritTrac (MeritTrac Services Pvt Ltd) (Vendor)
+- [17] Coempt Onmark: product, help and pricing pages · Coempt Onmark (Coempt Edu Teck Pvt Ltd (formerly Globarena Technologies)) (Vendor)
+- [18] Excelsoft Saras: product, help and pricing pages · Excelsoft Saras (Excelsoft Technologies Ltd) (Vendor)
+- [19] Mercer | Mettl: product, help and pricing pages · Mercer | Mettl (Mercer) (Vendor)
+- [20] DEXIT Global: product, help and pricing pages · DEXIT Global (DEXIT Global Ltd (formerly NSEIT Ltd), CL Educate group) (Vendor)
+- [21] Gradescope: product, help and pricing pages · Gradescope (Turnitin) (Vendor)
+- [22] Crowdmark: product, help and pricing pages · Crowdmark (Crowdmark Inc.) (Vendor)
+- [23] RM Assessor: product, help and pricing pages · RM Assessor (RM plc (RM Assessment)) (Vendor)
+- [24] Inspera Assessment: product, help and pricing pages · Inspera Assessment (Inspera) (Vendor)
+- [25] Surpass Scora: product, help and pricing pages · Surpass Scora (Surpass Assessment) (Vendor)
+- [26] Top Marks AI: product, help and pricing pages · Top Marks AI (Top Marks AI Ltd) (Vendor)
+- [27] Edexia: product, help and pricing pages · Edexia (Edexia Pty Ltd) (Vendor)
+- [28] stylus: product, help and pricing pages · stylus (LearnCycle Ltd (trading as Stylus Education); Mindflair plc portfolio company) (Vendor)
+- [29] Akindi: product, help and pricing pages · Akindi (Akindi Inc.) (Vendor)
+- [30] ZipGrade: product, help and pricing pages · ZipGrade (ZipGrade LLC) (Vendor)
+- [31] GradeCam: product, help and pricing pages · GradeCam (GradeCam, LLC) (Vendor)
+- [32] CoGrader: product, help and pricing pages · CoGrader (Vendor)
+- [33] EssayGrader: product, help and pricing pages · EssayGrader (Tech Nest Ventures Inc.) (Vendor)
+- [34] Brisk: product, help and pricing pages · Brisk (Brisk Labs Co.) (Vendor)
+- [35] MagicSchool: product, help and pricing pages · MagicSchool (MagicSchool AI) (Vendor)
+- [36] Writable: product, help and pricing pages · Writable (HMH (Houghton Mifflin Harcourt)) (Vendor)
+- [37] Turnitin: product, help and pricing pages · Turnitin (Turnitin (Advance)) (Vendor)
+- [38] Grade Direct: product, help and pricing pages · Grade Direct (EDSYSTEMS LTD) (Vendor)
+- [39] No More Marking: product, help and pricing pages · No More Marking (No More Marking Ltd) (Vendor)
+- [40] TimelyGrader: product, help and pricing pages · TimelyGrader (Vendor)
+- [41] Olex.AI: product, help and pricing pages · Olex.AI (Vendor)
 More: all Evalezy research
+
+
+---
+
+# AI Copy Checking Software in India: Prices Compared | Evalezy
+URL: https://evalezy.com/blog/ai-copy-checking-software-india-price-support-compared/
+
+- Home
+- / Blog
+- / AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Compare
+
+# AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy compared on published price, cost per student, free trial and support. Sourced, Nov 2026.
+By the Evalezy team · 30 November 2026· 10 min read
+
+## Key takeaways
+
+- Of the six AI copy-checking tools compared here, two publish prices: Evalezy (yearly page plans from ₹25,000, or ₹1 a page) and EddyOwl (from ₹5,000 a month per institution). Acadine, Eklavvya, Chanakya AI and DeepGrade quote after a demo or pilot.
+- Worked from published prices, 150 school students cost about ₹180 each a year on Evalezy and ₹400 on EddyOwl’s Starter licence. At 1,000 students it is ₹150 on EddyOwl’s yearly Professional licence and about ₹139 on Evalezy.
+- On support, Chanakya AI documents the most hands-on pilot, Eklavvya gives Enterprise customers an account manager, and Evalezy sells an OnSite visit by its team.
+- For Hindi or other Indian-language answers, Acadine and Eklavvya document support today. Evalezy is built and tested on English copies.
+- No vendor here, Evalezy included, publishes support response times. Ask for them in writing before you sign.
+
+Several AI tools that check handwritten answer copies for Indian schools and coaching institutes appeared or grew in 2025 and 2026, and their feature pages look alike. What separates them is what you pay and who helps when the first test goes wrong. This post compares five you are likely to shortlist with Evalezy on those two things, with a short note on what each checks.
+
+## How we compared
+Sources and read date
+We read each vendor’s own pricing, contact and help pages on 30 November 2026 and added the facts to our evaluation landscape research , which now scores 41 tools on the same 14 capabilities. “Not published” means we could not find it on the vendor’s pages, not that it does not exist. We make Evalezy, so check our claims on the pricing page and the sample copy .
+
+The five: Acadine (an institute suite for coaching and schools, claiming 200+ institutes), Eklavvya (on-screen marking with AI, with an offer for coaching institutes), EddyOwl (AI grading of handwritten work for Indian schools and colleges), Chanakya AI (launched in Delhi in July 2025) and DeepGrade by Smartail (which announced a partnership in February 2026 to reach over 3,000 schools and universities).
+
+## Price compared
+Published prices, read 30 November 2026. Evalezy figures are from evalezy.com/pricing.Tool | How it charges | Published price | Free trial or pilot | GST |
+
+Evalezy | Yearly pool of pages, or pay as you go by the page checked | ₹25,000 a year for 35,000 pages (₹0.71 a page), down to ₹0.45 a page on larger plans; ₹1 a page with no yearly fee | 7 days, 60 pages, no card | Excluded (18%) |
+EddyOwl | Flat licence per institution, capped by teachers and students | ₹5,000 a month (5 instructors, 150 students); ₹15,000 a month or ₹1,50,000 a year (25 instructors, 1,000 students); Enterprise custom | Yes: 14 days (pricing page) or 30 days (institutions page) | Not stated |
+Eklavvya | Annual subscription in exam credits; AI evaluation is an Enterprise feature | Not published for AI evaluation (the free plan of 25 exam credits has none) | Pilot of 100 papers free (coaching page) | Not stated |
+Acadine | Subscription agreed per institution | Not published; book a demo | Not published | Not stated |
+Chanakya AI | Pilot, then a Platform or Managed plan | Not published; set after the pilot | Free pilot on one real assessment | Not stated |
+DeepGrade | Quoted | Not published; book a demo | A “Start Free Trial” button, no terms published | Not stated |
+
+## Cost per copy and per student
+Only Evalezy and EddyOwl publish enough to work out a cost: Evalezy by the page, EddyOwl by the month with a cap on students and teachers.
+
+### Per 100 copies
+A copy here is 12 pages, front and back, so 100 copies = 1,200 pages. Evalezy pay as you go: 1,200 × ₹1 = ₹1,200 at most, since blank pages are not counted; at the Starter plan’s ₹0.71 a page, about ₹857. EddyOwl’s ₹5,000 a month equals 5,000 Evalezy pages, about 410 copies; above that many copies a month, within 150 students and 5 instructors, EddyOwl’s Starter costs less than Evalezy pay as you go.
+
+### Per student a year
+EddyOwl’s cost per student is at full use of its student cap. For Evalezy we use the 250 pages a year our pricing page estimates for a school student; fewer pages cost less.
+Before GST. Evalezy: the cheapest mix of a plan and extra pages (plan price + 15%) or pay as you go.Students | EddyOwl (published licence) | Evalezy at 250 pages a student |
+
+150 | ₹5,000 × 12 = ₹60,000 a year ÷ 150 = ₹400 a student (Starter, paid monthly) | 150 × 250 = 37,500 pages: Starter (₹25,000 for 35,000 pages) + 2,500 pages at ₹0.82 = ₹27,054 ÷ 150 = ₹180 a student |
+1,000 | ₹1,50,000 a year ÷ 1,000 = ₹150 a student (Professional, yearly) | 1,000 × 250 = 2,50,000 pages: Growth (₹1,20,000 for 2,20,000 pages) + 30,000 pages at ₹0.63 = ₹1,38,819 ÷ 1,000 = ₹139 a student |
+
+EddyOwl’s pages do not say whether pages or tests are limited within a licence. Evalezy plans have no teacher limit, and above 25,00,000 pages a year the price is agreed with us, from ₹0.40 a page.
+
+## Support compared
+What each vendor documents publicly, read 30 November 2026.Tool | Before you buy | Onboarding and help | Channels | On-site help |
+
+Evalezy | Free trial; book a demo | Video tutorials on the site and in the app; teachers review marks before release | WhatsApp +91 99933 36616; email hello@evalezy.com | Evalezy OnSite (paid add-on): printer kit ₹49,000 once; team visit ₹15,000 a day |
+EddyOwl | Free trial; demo | 24-hour setup, a dedicated success manager and migration support (institutions page) | Email; contact page says 24/7 support; email support on Starter, priority on Professional | Not published |
+Eklavvya | 30-minute demo; 100-paper pilot | Team helps upload the first paper, set rubrics and train staff; most institutes running in 48 hours | Phone, WhatsApp, email; technical support by email on Free and Professional, account manager on Enterprise | Not published |
+Acadine | Demo form | Docs at docs.acadine.ai; demo video | Email support@acadine.ai; phone and WhatsApp support not published | Not published |
+Chanakya AI | Free pilot | 45–60 minute training, weekly check-ins and a WhatsApp support group during the pilot | Two phone lines, WhatsApp, email; Mon–Sat, 9 am–7 pm IST | Managed plan lists printing, collection and scanning as handled |
+DeepGrade | Demo form | Product demo, how-it-works and FAQ videos | Email, phone and a support request form | Not published |
+
+Nobody here, us included, publishes a support reply time. If it matters, ask for it in the order.
+
+## What each one checks, in short
+From our landscape research. Score = capabilities documented out of 14 (yes 1, partial 0.5).Tool | Score | Indian-language answers | Teacher reviews before release | Student’s own copy marked up |
+
+Evalezy | 12 | No, English only for now | Yes | Yes, in red pen |
+Eklavvya | 9 | Yes, 8 languages | Yes: accept, override, moderate | Not described |
+Chanakya AI | 9 | Not described (“English-medium” strengths) | Yes | Yes, red-pen annotation |
+Acadine | 8 | Yes: English, Hindi, Sanskrit | Not described (results publish automatically) | Not described |
+EddyOwl | 7 | Not described | Partly: a review step | Not described (PDF reports) |
+DeepGrade | 5.5 | Not described | Partly: on-screen review by faculty | Not described |
+
+## Each tool, and when it is the better choice
+
+### Acadine
+An operating system for coaching institutes and schools: AI answer-sheet checking plus question papers, OMR, online tests, analytics and a white-label app. No published price or trial; support is by email and docs. Better choice when you want one vendor for the whole institute, or answers are in Hindi or Sanskrit.
+Evalezy vs Acadine: Evalezy publishes its price and keeps marks as drafts until a teacher releases them; Acadine does more around the test. See the full comparison .
+
+### Eklavvya
+On-screen marking with AI scores that examiners accept or override, built for universities; coaching institutes get a free 100-paper pilot and help with the first paper. AI evaluation is in the quoted Enterprise plan, which also lists an account manager and on-premise deployment. Better choice when answers are in one of its 8 Indian languages, you need blind evaluation with moderators, or you need on-premise software.
+Evalezy vs Eklavvya: Evalezy returns the student’s own copy in red pen at a published price; Eklavvya covers more languages and university workflows. See the full comparison .
+
+### EddyOwl
+AI grading of handwritten work with AI-drafted or uploaded rubrics and bulk grading, sold as a monthly or yearly licence per institution with a free trial. Better choice when you want a fixed monthly bill and your students write many pages, so a flat licence works out cheaper than paying by the page.
+Evalezy vs EddyOwl: both publish prices; Evalezy charges only for pages checked and has no teacher cap, EddyOwl charges a flat fee per student band.
+
+### Chanakya AI
+From Neurobridge Tech in Delhi: handwritten answers marked against your scheme with partial credit, red-pen annotation and teacher review before results go out. Prices come after a free pilot. Better choice when you want the most hands-on start (training, weekly check-ins, a WhatsApp group, phone lines with set hours) or want the vendor to run printing, collection and scanning for you.
+Evalezy vs Chanakya AI: both mark against your scheme and return an annotated copy for teacher review; Evalezy publishes prices and has a self-serve trial, Chanakya AI starts with a supported pilot.
+
+### DeepGrade (Smartail)
+AI grading of handwritten scripts alongside on-screen marking and OMR, from Smartail, with offices in Chennai, Bengaluru, Hyderabad and Dubai. No published price. Better choice when you want AI marking, faculty on-screen marking and OMR in one system, or you are a large group that will negotiate a contract.
+Evalezy vs DeepGrade: Evalezy returns a red-pen checked copy and publishes prices; DeepGrade adds on-screen marking and OMR.
+Where Evalezy fits
+Evalezy fits schools and coaching institutes that check English handwritten copies after every test and want to know the cost before a sales call: ₹25,000 a year for 35,000 pages, or ₹1 a page, with failed, stopped and unreadable copies free and any number of teachers. AI does the first check, the teacher reviews and releases, and each student gets their own copy back in red pen.
+Help is on WhatsApp , by email and in the video tutorials ; schools that want hands at the desk can add Evalezy OnSite . Start with the 7-day trial (60 pages, about 5 copies) or book a demo .
+
+Book a demo
+
+## How to choose
+
+- Check the language first. Hindi or regional-language copies point to Acadine or Eklavvya today; for Evalezy, send us samples before you plan on it.
+- Get every price in the same unit. Ask quoted vendors for a price per page or per copy at your yearly volume, with GST shown, and what failed or unreadable copies cost.
+- Count your pages, not just students. A flat licence suits heavy writers; paying by the page suits institutes whose volume swings between test weeks.
+- Ask who helps, how, and when. Which channel, which hours, a reply time in writing, and whether anyone will come on site.
+- Pilot on copies your teachers already marked. Run 30–50 through each tool and compare question by question. Our buyer’s guide has a checklist.
+
+## Sources
+
+- Evalezy pricing (checked 30 November 2026)
+- EddyOwl pricing (checked 30 November 2026)
+- EddyOwl for institutions (plans, trial, onboarding) (checked 30 November 2026)
+- EddyOwl contact (checked 30 November 2026)
+- Eklavvya pricing (checked 30 November 2026)
+- Eklavvya AI grading for coaching institutes (pilot, onboarding) (checked 30 November 2026)
+- Eklavvya contact (checked 30 November 2026)
+- Acadine terms (subscription pricing) (checked 30 November 2026)
+- Acadine documentation (checked 30 November 2026)
+- Chanakya AI pricing and pilot (checked 30 November 2026)
+- Chanakya AI answer sheet checking (checked 30 November 2026)
+- Chanakya AI contact (checked 30 November 2026)
+- Chanakya AI launch press release (Tribune, 7 July 2025) (checked 30 November 2026)
+- DeepGrade by Smartail (checked 30 November 2026)
+- Smartail contact (checked 30 November 2026)
+- Smartail and Bharath Cloud partnership (Analytics India Magazine, 10 Feb 2026) (checked 30 November 2026)
+
+## Frequently asked questions
+Which AI copy checking software in India publishes its price? +
+Of the tools compared here, Evalezy and EddyOwl, as of 30 November 2026: Evalezy from ₹25,000 a year for 35,000 pages or ₹1 a page (excluding GST), EddyOwl from ₹5,000 a month per institution. Acadine, Chanakya AI and DeepGrade quote; Eklavvya’s AI evaluation is in its quoted Enterprise plan.
+
+How much does AI copy checking cost per answer sheet? +
+On Evalezy, a 12-page copy costs at most ₹12 pay as you go (blank pages are not counted), or ₹0.71 to ₹0.45 a page on a yearly plan. EddyOwl’s flat licence makes its cost per copy depend on how many tests you run. The others do not publish a price.
+
+Which tools give a free trial or pilot? +
+Evalezy: 7 days, 60 free pages, no card. EddyOwl: 14 or 30 days (its pages differ). Eklavvya: 100 papers free for coaching institutes. Chanakya AI: a free pilot on one real test. DeepGrade: a trial button without published terms. Acadine: none published.
+
+Can a vendor come to our school and do the scanning? +
+Evalezy OnSite is a paid add-on: a printer that scans and prints (₹49,000 once, included with Scale and Enterprise) and our team at your school for ₹15,000 a day or 5 days for ₹60,000, plus GST; teachers still release the marks. Chanakya AI’s Managed plan lists printing, collection and scanning as handled. The others publish no on-site help.
+
+Do these prices include GST? +
+Evalezy’s prices exclude 18% GST and come with a GST invoice. The other vendors’ pages do not say, so ask for a quote with tax shown.
+
+On this page
+
+- How we compared
+- Price compared
+- Cost per copy and per student
+- Support compared
+- What each one checks
+- Each tool, and when it is the better choice
+- How to choose
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Compare
+Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+Read
+Compare
+Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
+Read
+Compare
+Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# AI Copy Checking Cost for Schools: A Yearly Budget | Evalezy
+URL: https://evalezy.com/blog/ai-copy-checking-cost-for-schools/
+
+- Home
+- / Blog
+- / What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+Guides
+
+# What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+What AI answer sheet checking costs a CBSE or state-board school in a year: pages per student, the plan that fits 1,000 or 1,500 students, teacher hours saved.
+By the Evalezy team · 30 November 2026· 8 min read
+
+## Key takeaways
+
+- Evalezy charges for the pages it checks. Blank pages, failed and unreadable copies are not charged. Yearly plans are pools of pages for any number of teachers; pay as you go is ₹1 a page.
+- With our exam calendar (25 copies and 250 written pages per student a year), a 1,000-student school costs about ₹1,38,819 a year, or ₹139 per student, before GST.
+- For a 1,500-student school the cheapest way is the Pro plan: about ₹133 per student a year.
+- Teachers still review every copy. Even after that review, the 1,000-student school gets back about 2,667 hours of checking a year (our assumptions, shown below).
+- Valued at average secondary-teacher pay (₹206 an hour), those hours are worth about ₹5.5 lakh. Teachers are salaried, so it is time returned to teaching, not cash.
+
+A principal asked to approve AI copy checking has two questions. What will it cost the school for a year? And what does the school get back? This guide works out both for a CBSE or state-board school, with every assumption written down so you can swap in your own numbers. For why schools use AI checking at all, read AI exam evaluation in schools and coaching institutes . Here we stick to the money.
+The short answer
+For a school of 1,000 students writing about 250 pages each a year, Evalezy costs about ₹1,38,819 a year (₹139 per student, or about ₹12 a month) before 18% GST. After reviewing every copy, teachers get back about 2,667 hours of checking.
+
+## How AI copy checking is priced for a school
+Evalezy charges for the pages it actually checks. A blank page, such as an unused back sheet, is not counted. Failed, stopped and unreadable copies are free, and so are teacher edits. A re-check is a fresh check and is charged again.
+There are two ways to buy pages. A yearly plan is a pool of pages valid for 12 months, for any number of teachers, with AI reports for every student and class included. Pay as you go is ₹1 a page with no yearly fee, bought 500 pages or more at a time. All prices in this guide exclude 18% GST.
+Evalezy yearly plans, for any number of teachers.Plan | Price a year | Pages | Per page | About (12-page copies) |
+
+Starter | ₹25,000 | 35,000 | ₹0.71 | 2,900 copies |
+Basic | ₹60,000 | 1,00,000 | ₹0.60 | 8,300 copies |
+Growth | ₹1,20,000 | 2,20,000 | ₹0.55 | 18,300 copies |
+Pro | ₹2,00,000 | 4,00,000 | ₹0.50 | 33,300 copies |
+Scale | ₹5,00,000 | 11,00,000 | ₹0.45 | 91,600 copies |
+
+If a plan runs short, you add pages at the plan’s own per-page price plus 15%, or move to a bigger plan and pay only the difference. When you renew, up to 20% of the pages you did not use carry over. The calculator on the pricing page picks the cheapest way for your numbers.
+
+## How many pages a school checks in a year
+The bill follows pages, so start with your exam calendar. We assume a common secondary pattern: five main subjects, three unit or periodic tests, a half-yearly exam and an annual exam (a pre-board for Classes 10 and 12). Pages means pages a student writes on, front and back counted.
+Our assumed exam year for one student. Replace with your own calendar.Exam | Copies per student | Written pages a copy | Pages per student |
+
+Unit or periodic tests | 3 × 5 subjects = 15 | 6 | 90 |
+Half-yearly exam | 1 × 5 subjects = 5 | 16 | 80 |
+Annual exam or pre-board | 1 × 5 subjects = 5 | 16 | 80 |
+A year | 25 copies | 10 on average | 250 pages |
+
+This is generous for a whole school. Classes 1 and 2 write far less, and many schools start with Classes 6 to 12 only. Notebook and homework checking is not included. If your copies are shorter, the cost falls page for page; if you add class tests, it rises by the same rule.
+
+## AI copy checking cost for a school of 1,000 or 1,500 students
+Students × 250 pages, bought the cheapest way, as the pricing-page calculator does it. Excludes 18% GST.School | Pages a year | Cheapest way to buy | Cost a year | Per student a year | Per 10-page copy |
+
+Classes 9–12 only (400 students) | 1,00,000 | Basic plan | ₹60,000 | ₹150 | ₹6 |
+Whole school (1,000 students) | 2,50,000 | Growth plan + 30,000 pages at ₹0.63 | ₹1,38,819 | ₹139 | ₹5.55 |
+Whole school (1,500 students) | 3,75,000 | Pro plan | ₹2,00,000 | ₹133 | ₹5.33 |
+
+For the 1,000-student school, the cheapest way is the Growth plan + 30,000 pages at ₹0.63, ₹1,38,819 for the year. The plan covers most of the year and the last 30,000 pages are added at the top-up price, which works out cheaper than buying the next plan up. The 1,500-student school buys the Pro plan for ₹2,00,000, with about 25,000 pages to spare; up to 20% of what is left carries over on renewal. A school that starts with Classes 9 to 12 only pays ₹60,000.
+Per student, the bigger school pays a little less, because larger plans cost less a page. Either way, the figure is about ₹12 a student a month, and you can test the plan’s size on one exam before you commit.
+
+## Teacher hours spent checking copies in a school
+Now the other side. We assume a teacher takes 6 minutes to check a 6-page unit test by hand and 15 minutes for a 16-page term paper. For scale, CBSE’s 2025 instructions ask board examiners to evaluate 20 answer books in an 8-hour day, about 24 minutes each, so our school figures are on the low side.
+With AI checking, the teacher does not stop working on the copy. Evalezy never publishes marks: they land as a draft, the teacher reads the answers, changes any mark and presses Release Result. We assume that review takes 2 minutes for a unit test and 5 minutes for a term paper, about a third of the time by hand. Time your own first batch: if review takes longer, the saving is smaller.
+240 minutes a student a year by hand, 80 minutes in review (our assumptions).School | Hours checking by hand | Hours reviewing AI-checked copies | Hours given back |
+
+400 students | 1,600 | 533 | 1,067 |
+1,000 students | 4,000 | 1,333 | 2,667 |
+1,500 students | 6,000 | 2,000 | 4,000 |
+
+For one subject teacher with five sections of 40, that is about 160 hours a year of checking by hand, against about 53 hours of review. Our guide to teacher time spent checking copies and what it costs works this out per teacher and per copy.
+
+## What those hours cost in teacher salary
+Teachers are paid a salary, not by the copy, so these hours are not cash the school gets back. They are hours that return to teaching, planning and remedial classes instead of evenings of checking. To put a value on them, divide pay by working hours. We assume 1,600 working hours a year (about 230 days of 7 hours) and count basic pay (plus DA on government scales) only, without house rent or other allowances or employer contributions, which understates the real cost.
+The 1,000-student school. Evalezy for the year: ₹1,38,819.Teacher | Pay a month | Cost of an hour | Value of 2,667 hours |
+
+Private school teacher, all-India average (UNESCO, 2018–19 survey data) | ₹13,564 | ₹102 | ₹2.7 lakh |
+Secondary school teacher, average base pay (PayScale India, self-reported) | ₹27,435 | ₹206 | ₹5.5 lakh |
+Kendriya Vidyalaya TGT, entry: ₹44,900 basic + 63% DA | ₹73,187 | ₹549 | ₹14.6 lakh |
+
+At the lowest pay in the table, the hours given back are worth about 2 times what the year of checking costs; at the KV rate, about 10.5 times. The UNESCO average uses 2018–19 survey data, so today’s pay is likely higher; we keep it as a floor. If you are weighing AI against checking by hand on more than cost, read AI vs manual answer sheet checking .
+
+## How to budget for AI copy checking
+
+- 1 Try it free
+The free trial runs 7 days with 60 pages, about 5 copies, and needs no card. Use a few real copies from your last exam.
+
+- 2 Pilot one exam on pay as you go
+One section of 40 writing a 16-page term paper is 640 pages, ₹640 at ₹1 a page. Time the review per copy.
+
+- 3 Count last year’s pages
+List every exam, the classes that wrote it and the pages a copy. Put the totals into the pricing calculator.
+
+- 4 Buy the plan that covers most of the year
+Top up at the plan price plus 15% if you run short, or upgrade and pay the difference.
+
+- 5 Track review minutes
+Record the minutes per copy teachers spend in review, exam by exam. That is your real saving.
+
+## What the price does not cover
+
+- Scanning. Copies go in as PDFs or phone photos, from a scanner or the Evalezy app (iPhone now, Android coming soon). For a printer that scans and prints the checked copies, Evalezy OnSite is an add-on kit at ₹49,000 once (+ GST).
+- Teacher review time. It is in the hours above, not in the price.
+- Hindi and regional-language answers. Evalezy is built and tested on English copies. For other languages, send us samples first.
+- Drawings. Maps and diagrams are judged by their labels and written explanation, not as drawings, so teachers should look at those answers closely in review.
+For colleges and coaching institutes the numbers look different: see answer script evaluation cost for colleges and universities and test series checking cost for coaching institutes .
+Where Evalezy fits
+Evalezy checks scanned or phone-photographed handwritten copies. You upload up to 200 PDFs at a time ; it reads each student’s name and roll number and matches the copy to your class list, asking you to pick when a match is unclear.
+Every answer is marked against one marking scheme per question , in half-mark steps, and the student’s own copy comes back checked in red pen . Marks are a draft until a teacher releases them in teacher review . A copy usually takes 1–8 minutes, and 100 copies take about 2–3 hours on current capacity.
+
+Book a demo
+
+## Sources
+
+- CBSE, Marking Scheme: Home Science (064), Senior Secondary School Examination 2025, General Instructions (20 answer books in an 8-hour day) (checked 30 November 2026)
+- UNESCO and TISS, No Teacher, No Class: State of the Education Report for India 2021, Table on teacher salaries (PLFS 2018–19 data): private school teachers average ₹13,564 a month (checked 30 November 2026)
+- PayScale, Average Secondary School Teacher Salary in India (₹3,29,221 a year, updated 25 March 2026) (checked 30 November 2026)
+- KVS and NVS, Recruitment Notification 01/2025: TGT at Pay Level 7 (₹44,900–1,42,400) (checked 30 November 2026)
+- ThePrint, Centre approves 3% hike in DA: dearness allowance 63% of basic pay from 1 July 2026 (28 October 2026) (checked 30 November 2026)
+
+## Frequently asked questions
+How much does AI copy checking cost per student? +
+It depends on how many pages each student writes. With 250 written pages per student a year, a 1,000-student school pays about ₹139 per student a year and a 1,500-student school about ₹133, before 18% GST. Put your own numbers into the calculator on the Evalezy pricing page.
+
+Do we pay per teacher? +
+No. Every Evalezy plan is a pool of pages with no limit on the number of teachers. Add every subject teacher; you pay only for the pages checked.
+
+What happens if we run out of pages before the year ends? +
+Add pages at your plan’s own per-page price plus 15%, or move to a bigger plan and pay only the difference. Pay as you go is ₹1 a page with no yearly fee.
+
+Are blank pages and unreadable copies charged? +
+No. Blank pages are not counted, and failed, stopped and unreadable copies are free. Reading names and matching copies to students is free, and so are teacher edits. A re-check is a fresh check and is charged again.
+
+Is GST extra? +
+Yes. Prices exclude 18% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice. There is no setup fee.
+
+Does AI checking mean the school needs fewer teachers? +
+No. Evalezy never publishes a result: marks land as a draft and a teacher reviews, edits and releases them. What changes is where the teacher’s time goes: less first-pass marking, more reviewing and teaching.
+
+On this page
+
+- How AI copy checking is priced
+- How many pages a school checks
+- Cost for a 1,000 or 1,500-student school
+- Teacher hours spent checking
+- What those hours cost in salary
+- How to budget for it
+- What the price does not cover
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Read
+Guides
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+Read
+Guides
+How Many Hours Teachers Spend Checking Copies, and What That Time Costs
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# Answer Script Evaluation Cost for Colleges (2026) | Evalezy
+URL: https://evalezy.com/blog/answer-script-evaluation-cost-colleges-universities/
+
+- Home
+- / Blog
+- / Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Guides
+
+# Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Answer script evaluation cost for colleges and universities: examiner fees, faculty hours and AI checking for 3,000 and 20,000+ students, worked out in rupees.
+By the Evalezy team · 30 November 2026· 8 min read
+
+## Key takeaways
+
+- The per-script fee is the small part of answer script evaluation. The large part is faculty time: at UGC entry pay plus DA, an Assistant Professor’s hour costs about ₹705.
+- With our assumptions (20 copies and 320 written pages per student a year), an autonomous college of 3,000 students checking every exam needs 9,60,000 pages: the Scale plan, ₹5,00,000 a year before GST.
+- An affiliated college that checks only its internal tests needs 2,40,000 pages: ₹1,32,546 a year.
+- A university of 20,000+ students checking every exam is in Enterprise territory: from ₹10,00,000 a year for 25,00,000 pages, price agreed with us.
+- AI checking does not remove the examiner. It turns marking every answer into reviewing a marked script, which is where the hours come back.
+
+A registrar or controller of examinations sees the cost of evaluation as a line in the budget: so many rupees per answer script, plus the valuation camp. That line is the small part. The large part is faculty time, which never appears as a bill. This guide puts both on one page for a college of 3,000 students and a university of 20,000 or more, and works out what AI checking would cost instead. Every assumption is written down; change it to yours.
+
+## What answer script evaluation costs today
+Examiner remuneration. Universities pay evaluators a fee per script, set by circular. As reported in May 2023, Guru Nanak Dev University paid ₹18 per undergraduate and ₹21 per postgraduate answer sheet, and Panjab University ₹24 and ₹27. Your rates may differ, but the order of magnitude is tens of rupees a script.
+Faculty time. The fee is paid on top of salary, and the hours come out of teaching. An Assistant Professor starts at Academic Level 10, ₹57,700 a month under the 7th Pay Commission scheme for university teachers; with dearness allowance at 63% of basic pay, that is about ₹94,051 a month. We assume 1,600 working hours a year and count basic pay and DA only, without house rent or other allowances, so an hour costs at least ₹705. Pay at self-financing colleges can be lower; use your own figure.
+How long does a script take? CBSE asks its board examiners to evaluate 20 answer books in an 8-hour day, about 24 minutes each. We assume 20 minutes for a 24-page university script, which puts ₹235 of salary time into every script, against a fee of ₹18 to ₹27.
+
+## How many pages a college checks in a year
+Our assumed year for one student. Practicals, assignments and projects are not included.Exam | Copies per student a year | Written pages a copy | Pages per student a year |
+
+End-semester script | 2 semesters × 5 papers = 10 | 24 | 240 |
+Internal or mid-semester test | 2 semesters × 5 papers = 10 | 8 | 80 |
+A year | 20 copies | | 320 pages |
+
+Only written pages count. Answer booklets often have 32 pages or more, but Evalezy does not charge for blank pages, so a student who writes 18 pages costs 18 pages. Prices in this guide exclude 18% GST.
+
+## AI checking cost for a college of 3,000 students
+Bought the cheapest way, as the pricing-page calculator does it. Excludes GST.Case | Pages a year | Cheapest way to buy | Cost a year | Per student a year | Per 24-page script |
+
+Autonomous college, all exams (3,000 students) | 9,60,000 | Scale plan | ₹5,00,000 | ₹167 | ₹12.50 |
+Affiliated college, internal tests only (3,000 students) | 2,40,000 | Growth plan + 20,000 pages at ₹0.63 | ₹1,32,546 | ₹44 | ₹13.25 |
+University, internal tests only (20,000 students) | 16,00,000 | Scale plan + 5,00,000 pages at ₹0.52 | ₹7,61,350 | ₹38 | ₹11.42 |
+
+An autonomous college sets and checks its own end-semester papers, so it checks everything: 9,60,000 pages, which the Scale plan covers for ₹5,00,000, with about 1,40,000 pages to spare (up to 20% of unused pages carry over on renewal). That plan also includes the Evalezy OnSite kit, an all-in-one printer that scans copies and prints the checked ones, at no extra cost.
+An affiliated college sends end-semester scripts to the university and checks only its internal tests: 2,40,000 pages, ₹1,32,546 a year. That is often the easier place to start, because the college controls the paper, the marking scheme and the timetable.
+
+## Cost for a university of 20,000+ students
+Checking every exam for 20,000 students is about 64,00,000 pages a year on our assumptions. From 25,00,000 pages a year that is Enterprise: from ₹10,00,000 a year, from ₹0.40 a page, with the price and terms agreed with us rather than bought online. Plan the evaluation timetable with us before the exam season as well, because the volume is large.
+Most universities will not move everything at once. Starting with internal tests is about 16,00,000 pages: the Scale plan + 5,00,000 pages at ₹0.52, ₹7,61,350 a year. A smaller pilot, one faculty or one programme, can run on pay as you go at ₹1 a page. If a plan runs short mid-year, add pages at the plan’s price plus 15% or upgrade and pay the difference.
+
+## Cost per script: examiner remuneration vs AI checking
+Faculty time at ₹705 an hour. Review minutes are our assumption.Per 24-page script | Cash paid | Faculty time |
+
+Examiner remuneration (GNDU, PU, 2023) | ₹18 to ₹27 | 20 min, about ₹235 of salary |
+Evalezy, pay as you go | ₹24 | 7 min review, about ₹82 |
+Evalezy, Scale plan price | ₹10.91 | 7 min review, about ₹82 |
+Evalezy, Enterprise | from ₹9.60 | 7 min review, about ₹82 |
+
+Read the table honestly. On cash alone, AI checking costs about the same as the examiner fee or less: ₹24 a script on pay as you go and ₹10.91 at the Scale plan price, against ₹18 to ₹27. It does not remove the examiner: someone still reads every script, checks the marks and releases them. If the examiner is paid the same fee to review, the AI cost comes on top, and what the university buys is faculty time and faster results. Reviewing a marked script takes less of a teacher’s time than marking it from scratch. Whether review is paid at a different rate is a policy decision for the university, not something software decides.
+
+## Faculty hours given back
+By hand, our year is 280 minutes of checking per student. With AI checking we assume 7 minutes to review an end-semester script and 3 minutes for an internal test, 100 minutes per student, about a third. Time your own first batch: if review takes longer, the saving is smaller.
+All exams checked. Basic pay and DA only, no other allowances. Salaried hours, not cash saved.Institution | Hours by hand | Hours of review | Hours given back | Value at ₹705 an hour |
+
+College, 3,000 students | 14,000 | 5,000 | 9,000 | ₹63.5 lakh |
+University, 20,000 students | 93,333 | 33,333 | 60,000 | ₹4.2 crore |
+
+These hours are already paid for through salaries, so they are not money the institution gets back. They are weeks of faculty time that can go into teaching, research and faster results. For the same calculation for school teachers and coaching faculty, see teacher time spent checking copies and what it costs .
+
+## Where AI checking fits in university evaluation, and where it does not
+
+- Good fit: internal tests, mid-semester exams, assignments written by hand and end-semester papers at autonomous colleges, where one marking scheme per question keeps every copy marked the same way.
+- Blind evaluation: Evalezy matches each copy to a student by the name and roll number on page 1. If identities must be masked, an on-screen marking platform may fit better; see on-screen marking vs AI evaluation .
+- Languages: Evalezy is built and tested on English answers. For Hindi or regional-language papers, send us samples first.
+- Diagrams and long scripts: drawings are judged by their labels and written explanation, and copies up to 40 pages are read in full.
+- Your own exam system: the Evaluation API grades copies sent from it. API pricing is set separately from the plans on this page.
+Other institutions
+Schools and coaching institutes buy differently: see what AI copy checking costs a school for a year and test series checking cost for coaching institutes .
+
+Where Evalezy fits
+You upload up to 200 PDFs at a time (60 MB each, one per student). Evalezy reads each name and roll number, matches the copy to your student list and asks you to pick when a match is unclear. The question paper is read into questions , and each gets one marking scheme you can edit.
+Marks are a draft until faculty release them in review ; each student then gets the checked copy by email. A copy usually takes 1–8 minutes and 100 copies about 2–3 hours on current capacity. Failed and unreadable copies are not charged, and plans have no limit on the number of teachers.
+
+Book a demo
+
+## Sources
+
+- The Tribune, Hike in honorarium of teachers on exam duties demanded (GNDU and Panjab University rates per answer sheet), 12 May 2023 (checked 30 November 2026)
+- MHRD letter No. 1-7/2015-U.II(1), 2 November 2017, scheme of revision of pay of teachers in universities and colleges (Assistant Professor at Academic Level 10, entry pay ₹57,700), via UGC (checked 30 November 2026)
+- ThePrint, Centre approves 3% hike in DA: dearness allowance 63% of basic pay from 1 July 2026 (28 October 2026) (checked 30 November 2026)
+- CBSE, Marking Scheme: Home Science (064), Senior Secondary School Examination 2025, General Instructions (20 answer books in an 8-hour day) (checked 30 November 2026)
+
+## Frequently asked questions
+How much do universities pay examiners per answer script? +
+It is set by each university’s circulars and differs between universities. As reported in May 2023, Guru Nanak Dev University paid ₹18 per undergraduate and ₹21 per postgraduate answer sheet, and Panjab University ₹24 and ₹27. Check your own university’s current circular.
+
+What does AI checking cost per answer script? +
+Evalezy charges by the page checked, and blank pages are not counted. A script with 24 written pages costs ₹24 on pay as you go and ₹10.91 at the Scale plan’s per-page price, before 18% GST. Enterprise starts from ₹0.40 a page.
+
+Which plan fits a university of 20,000 students? +
+Checking every exam for 20,000 students is about 64,00,000 pages a year on our assumptions, above the 25,00,000 pages where Enterprise starts. Enterprise is agreed with us, not bought online. A university that starts with internal tests only needs about 16,00,000 pages.
+
+Does AI checking replace the examiner? +
+No. Evalezy never publishes a result. Marks land as a draft; the examiner reads the answers, changes any mark and releases the result. A mark the examiner edits is never overwritten by a later AI run.
+
+Can AI checking be used for blind evaluation? +
+Evalezy matches each copy to a student by the name and roll number on the first page. If your evaluation must be blind, with masked identities, an on-screen marking platform may fit better.
+
+On this page
+
+- What evaluation costs today
+- How many pages a college checks
+- Cost for a college of 3,000 students
+- Cost for a university of 20,000+
+- Cost per script: remuneration vs AI
+- Faculty hours given back
+- Where AI checking fits, and where not
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Guides
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+Read
+Guides
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+Read
+Guides
+How Many Hours Teachers Spend Checking Copies, and What That Time Costs
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# Test Series Checking Cost for Coaching Institutes | Evalezy
+URL: https://evalezy.com/blog/test-series-copy-checking-cost-coaching-institutes/
+
+- Home
+- / Blog
+- / Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+Guides
+
+# Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+What checking a coaching test series costs per test and per student: weekly tests, UPSC mains mocks and multi-centre batches, vs faculty time and turnaround.
+By the Evalezy team · 30 November 2026· 7 min read
+
+## Key takeaways
+
+- Checking cost is pages × price a page. An 8-page weekly test costs ₹8 a student on pay as you go and less on a yearly plan (prices before GST).
+- A centre of 300 students writing 40 weekly tests a year pays about ₹60,000 for the year: ₹5 per test per student.
+- A UPSC mains test series of 400 aspirants and 20 full-length mocks costs about ₹16.57 per mock per aspirant.
+- By hand, one 300-copy weekly test is about 40 hours of checking; with AI checking, faculty review instead of marking from scratch.
+- Turnaround matters as much as price: a test checked before the next one is written is the one students learn from.
+
+For a coaching institute, checking is a weekly cost, not a yearly one. Every test that goes unchecked for a week is a test students cannot learn from, and every copy checked by hand is faculty time not spent teaching. This guide works out what AI checking costs per test and per student for three kinds of institutes, and compares it with faculty time and paid checkers. Every assumption is written down so you can replace it with your own.
+
+## Cost of checking a test, per student
+Evalezy charges for the pages it checks. Blank pages are not counted, and failed, stopped and unreadable copies are free. You can pay as you go at ₹1 a page, bought 500 pages or more at a time with no yearly fee, or buy a yearly plan: a pool of pages for any number of teachers, at a lower price a page. Prices in this guide exclude 18% GST.
+Cost of checking one copy. Pages are our assumptions for each format.Copy | Written pages | Pay as you go | Starter (₹0.71 a page) | Basic (₹0.60 a page) | Growth (₹0.55 a page) | Pro (₹0.50 a page) | Scale (₹0.45 a page) |
+
+Daily answer-writing sheet | 4 | ₹4 | ₹2.86 | ₹2.40 | ₹2.18 | ₹2 | ₹1.82 |
+Weekly subjective test | 8 | ₹8 | ₹5.71 | ₹4.80 | ₹4.36 | ₹4 | ₹3.64 |
+Full-length mains mock | 30 | ₹30 | ₹21.43 | ₹18 | ₹16.36 | ₹15 | ₹13.64 |
+
+A plan’s price a page only holds if you use the pool. The examples below pick the cheapest way to buy a whole year of tests, as the calculator on the pricing page does: a plan, a plan plus pages added at its price plus 15%, or pay as you go.
+
+## Three worked examples
+Excludes GST. Change students, tests or pages in the pricing calculator.Institute | Copies a year | Pages a year | Cheapest way to buy | Cost a year | Per test per student |
+
+A: weekly test, one centre (300 students, 40 tests, 8 pages) | 12,000 | 96,000 | Basic plan | ₹60,000 | ₹5 |
+B: UPSC mains test series (400 students, 20 tests, 30 pages) | 8,000 | 2,40,000 | Growth plan + 20,000 pages at ₹0.63 | ₹1,32,546 | ₹16.57 |
+C: weekly test, several centres (2,000 students, 40 tests, 8 pages) | 80,000 | 6,40,000 | Pro plan + 2,40,000 pages at ₹0.57 | ₹3,38,000 | ₹4.22 |
+
+- A: one centre, weekly test. 300 students write an 8-page subjective test every week for 40 weeks: 96,000 pages, the Basic plan, ₹60,000 a year.
+- B: UPSC mains test series. 400 aspirants write 20 full-length mocks, which we assume run to 30 written pages: 2,40,000 pages, the Growth plan + 20,000 pages at ₹0.63. For daily answer writing at scale, see UPSC answer writing evaluation at scale .
+- C: several centres. 2,000 students on the same weekly test: 6,40,000 pages, the Pro plan + 2,40,000 pages at ₹0.57. Larger plans cost less a page, so per test the bigger institute pays less.
+
+## AI checking cost vs faculty time and paid copy checkers
+We assume 8 minutes to check an 8-page weekly test by hand and 30 minutes for a full-length mock. With AI checking, a faculty member still reviews every copy before results go out; we assume 3 and 10 minutes for that review, about a third. Time your own first batch; if review takes longer, the saving is smaller.
+Faculty hour: ₹50,000 a month (our assumption) over 1,600 working hours a year.Institute | Hours by hand | Hours of review | Hours given back | Value at ₹375 an hour | Evalezy a year |
+
+A: weekly test, one centre | 1,600 | 600 | 1,000 | ₹3.8 lakh | ₹60,000 |
+B: UPSC mains test series | 4,000 | 1,333 | 2,667 | ₹10 lakh | ₹1,32,546 |
+C: weekly test, several centres | 10,667 | 4,000 | 6,667 | ₹25 lakh | ₹3,38,000 |
+
+Faculty pay in coaching varies widely. We use ₹50,000 a month as a mid-level figure. At the top end, PTI reported in 2023 that one Kota institute paid IIT graduates who joined as faculty ₹25 to ₹50 lakh a year after a year of training; at ₹25 lakh, an hour costs about ₹1,563, and an hour of that faculty’s time spent checking copies is an hour not spent teaching.
+If you pay checkers per copy
+Many institutes pay part-time checkers by the copy. Rates are not published, so use your own: multiply your rate by the copies a year. For institute A that is 12,000 copies, so an illustrative ₹10 a copy would be ₹1,20,000 and ₹20 would be ₹2,40,000. Someone still has to check the checkers; with AI checking, that review is the faculty’s job and every copy is marked to the same scheme.
+
+## Turnaround: often worth more than the price a copy
+By hand, one 300-copy weekly test is about 40 hours of checking: a full working week for one faculty member, or a full day for five. Results come back when the class has moved on.
+With Evalezy, the first results appear in about 10 minutes and 100 copies take about 2 to 3 hours on current capacity, so a 300-copy test uploaded in the evening is ready to review by the next morning. With thousands of copies a week, as at institute C, upload each centre’s copies as soon as its test ends and plan the timing with us. Faculty get a bell alert and an email when a batch is done. On release, each student is emailed their checked copy, and results can also go out on WhatsApp through Automations. Because one marking scheme per question is used for every copy, two batches at two centres are marked the same way.
+
+## What to check with AI, and what not
+
+- MCQ papers: JEE and NEET mocks are mostly objective. Bubble sheets belong on OMR; see OMR vs AI answer sheet checking .
+- Written answers: board-prep papers, subjective tests in JEE and NEET programmes, and UPSC or state PSC answer writing are where AI checking saves faculty time.
+- Languages: Evalezy is built and tested on English answers. For Hindi-medium copies, send us samples first.
+- Diagrams and maps: judged by their labels and written explanation, not as drawings.
+Comparing tools for UPSC answer evaluation? Read UPSC AI answer evaluation apps compared . For the same cost maths for schools and colleges, see what AI copy checking costs a school and answer script evaluation cost for colleges ; for the faculty-hour maths in detail, teacher time spent checking copies and what it costs .
+Where Evalezy fits
+You upload up to 200 PDFs at a time , one per student, or photograph copies in the Evalezy app (iPhone now, Android coming soon). Evalezy reads each name and roll number, matches the copy to your batch and asks you to pick when a match is unclear.
+Each answer is marked against one marking scheme per question , in half-mark steps, on the student’s own copy in red pen. Marks stay a draft until faculty release them in review , and a mark a teacher edits is never overwritten by a later AI run.
+
+Book a demo
+
+## Sources
+
+- ThePrint (PTI), Kota factory: a high-paying consumer of its own products (₹25 to ₹50 lakh a year for IIT-graduate faculty after training, at one Kota institute), 15 January 2023 (checked 30 November 2026)
+
+## Frequently asked questions
+How much does it cost to check one test per student? +
+Multiply the written pages by the price a page. An 8-page test is ₹8 on pay as you go and ₹5.71 at the Starter plan’s price a page, before 18% GST. Blank pages are not counted.
+
+Is there a fee per faculty member or checker? +
+No. Plans are pools of pages with no limit on the number of teachers. Every faculty member and checker can review copies; you pay only for the pages checked.
+
+How fast are copies checked? +
+A copy usually takes 1 to 8 minutes and the first results appear in about 10 minutes. 100 copies take about 2 to 3 hours on current capacity, so a batch of a few hundred copies uploaded in the evening is ready to review the next morning. Faculty get a bell alert and an email when the batch is done.
+
+Can it check Hindi-medium UPSC answers? +
+Evalezy is built and tested on English answers. For Hindi-medium copies, send us samples first.
+
+Should MCQ tests go through AI checking? +
+Usually not. Bubble sheets belong on OMR, which reads filled bubbles directly. Use AI checking for written answers: subjective tests, board-prep papers and answer writing.
+
+On this page
+
+- Cost of checking a test, per student
+- Three worked examples
+- Against faculty time and paid checkers
+- Turnaround
+- What to check with AI, and what not
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Guides
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+Read
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Read
+Guides
+How Many Hours Teachers Spend Checking Copies, and What That Time Costs
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# Teacher Hours Spent Checking Copies: The Salary Cost | Evalezy
+URL: https://evalezy.com/blog/teacher-time-checking-answer-sheets-salary-cost/
+
+- Home
+- / Blog
+- / How Many Hours Teachers Spend Checking Copies, and What That Time Costs
+Guides
+
+# How Many Hours Teachers Spend Checking Copies, and What That Time Costs
+How many hours teachers spend checking answer sheets, what that time costs at Indian teacher salaries, and how much AI checking gives back after review.
+By the Evalezy team · 30 November 2026· 8 min read
+
+## Key takeaways
+
+- On our assumptions, a school subject teacher spends about 160 hours a year checking copies, a college teacher about 168 and a coaching faculty member about 320.
+- Divided over 1,600 working hours, a teacher’s hour costs from about ₹102 (private-school average) to ₹705 (Assistant Professor at UGC entry pay plus DA), and more for senior coaching faculty.
+- A 15-minute copy costs ₹51 to ₹137 of teacher time at typical school pay. Evalezy checks a 12-page copy for ₹8.57 to ₹12 before GST.
+- Evalezy never publishes marks, so the teacher still reviews every copy. Time saved is time by hand minus review time, not all of it.
+- Salaries do not fall when checking gets faster. The gain is hours returned to teaching, and results that come back sooner.
+
+Every teacher knows checking copies takes hours. This guide puts a number on those hours and on what they cost, for Indian schools, colleges and coaching institutes, using published pay scales and salary data, and then works out honestly how much of that time AI checking gives back. Every assumption is stated, so you can redo the sums with your own numbers.
+
+## How many hours a teacher spends checking copies
+We could not find a national survey of checking time in India, so we build it up from copies and minutes. For scale, CBSE asks its board examiners to evaluate 20 answer books in an 8-hour day, about 24 minutes each. School and coaching copies are shorter, so we assume less.
+Exam copies only. Notebooks, homework and assignments are not included.Teacher | A year of copies (our assumptions) | Copies | Hours checking by hand |
+
+School subject teacher | 5 sections of 40 students; 3 unit tests (6 pages, 6 min) and 2 term papers (16 pages, 15 min) each | 1,000 | 160 |
+College teacher | 3 courses of 60 students, 2 semesters; an internal test (8 pages, 8 min) and an end-semester script (24 pages, 20 min) each | 720 | 168 |
+Coaching faculty | 60 weekly-test copies a week (8 pages, 8 min) for 40 weeks | 2,400 | 320 |
+
+160 hours is about 23 working days of 7 hours. Those hours rarely fit into the timetable; for many teachers they come out of free periods, evenings and weekends. For ways to cut them without software, see how to check answer sheets faster .
+
+## What an hour of a teacher’s time costs in India
+We divide yearly pay by 1,600 working hours (about 230 days of 7 hours) and count pay only: basic pay plus dearness allowance for government scales, without house rent and other allowances or employer contributions. That understates the real cost, so treat these as floors.
+Government scales at entry pay with DA at 63% of basic pay (from 1 July 2026).Teacher | Pay a month | An hour | A 15-minute copy by hand |
+
+Private school teacher, all-India average (UNESCO, 2018–19 data) | ₹13,564 | ₹102 | ₹25 |
+Secondary school teacher, average base pay (PayScale India) | ₹27,435 | ₹206 | ₹51 |
+Kendriya Vidyalaya PRT, Level 6 entry: ₹35,400 + DA | ₹57,702 | ₹433 | ₹108 |
+Kendriya Vidyalaya TGT, Level 7 entry: ₹44,900 + DA | ₹73,187 | ₹549 | ₹137 |
+Kendriya Vidyalaya PGT, Level 8 entry: ₹47,600 + DA | ₹77,588 | ₹582 | ₹145 |
+Assistant Professor, UGC Academic Level 10 entry: ₹57,700 + DA | ₹94,051 | ₹705 | ₹176 |
+Coaching faculty, mid-level (our assumption) | ₹50,000 | ₹375 | ₹94 |
+Coaching faculty, IIT graduate at a Kota institute (PTI, lower end) | ₹2,08,333 | ₹1,563 | ₹391 |
+
+The gap is wide. The UNESCO figure, from 2018–19 survey data, shows how little many private-school teachers are paid; today’s pay is likely higher. Government and university scales sit far above it, and senior coaching faculty above those. Use the row closest to your staff, or your own payroll.
+
+## How much time AI checking gives back
+AI checking does not take the teacher out of the loop. Evalezy never publishes marks: they land as a draft, and the teacher reads the answers, changes any mark and presses Release Result. So the time saved is time by hand minus review time. We assume review takes about a third of the time by hand (2 minutes for a 6-minute unit test, 5 for a 15-minute term paper). Because that is an assumption, the table also shows a slower review at half the time by hand.
+A year of copies, from the first table.Teacher | Hours by hand | Hours of review | Hours given back | If review takes half the time |
+
+School subject teacher | 160 | 53 | 107 | 80 |
+College teacher | 168 | 60 | 108 | 84 |
+Coaching faculty | 320 | 120 | 200 | 160 |
+
+Review goes faster when scans are clear and the marking scheme is specific. Our guide to correcting an AI-checked copy before release shows how review works in practice.
+
+## AI checking cost per copy vs the teacher’s cost per copy
+Take one 12-page copy that takes 15 minutes by hand and 5 minutes to review. Evalezy charges by the page checked: ₹0.71 a page on the Starter plan, so ₹8.57 for the copy, or ₹12 on pay as you go at ₹1 a page. Prices exclude 18% GST.
+Cost of one 12-page copy: teacher time at each pay level, plus the Evalezy price where AI checks it.Teacher | By hand | AI + review (Starter price) | AI + review (pay as you go) |
+
+Private school teacher, all-India average (UNESCO, 2018–19 data) | ₹25 | ₹17 | ₹20 |
+Secondary school teacher, average base pay (PayScale India) | ₹51 | ₹26 | ₹29 |
+Kendriya Vidyalaya TGT, Level 7 entry: ₹44,900 + DA | ₹137 | ₹54 | ₹58 |
+Assistant Professor, UGC Academic Level 10 entry: ₹57,700 + DA | ₹176 | ₹67 | ₹71 |
+Coaching faculty, mid-level (our assumption) | ₹94 | ₹40 | ₹43 |
+
+At the lowest pay in the table, AI checking costs less per copy only if review takes under about 8 minutes on pay as you go, or 10 minutes at the plan price. At Kendriya Vidyalaya or college pay, it costs less even with a slow review. For whole institutions, see the worked examples for schools , colleges and universities and coaching institutes .
+
+## What the numbers do not say
+
+- Salaries do not fall. Teachers are paid by the month, not by the copy. The value is hours returned to teaching, planning and remedial classes, and results that reach students sooner.
+- AI checking does not replace the teacher. The teacher decides every mark that goes out. See how automated checking reduces teacher workload for how the work changes.
+- Some copies need more review. Maps and diagrams are judged by labels and written explanation, not as drawings, and Evalezy is built and tested on English answers. Those copies deserve a closer look.
+- Your minutes are not ours. Every figure above moves with the time per copy. Measure it.
+
+## Measure it with your own copies
+
+- 1 Time ten copies by hand
+Pick one recent test and time ten copies, start to finish, including totalling.
+
+- 2 Check a few copies with AI
+The free trial runs 7 days with 60 pages, about 5 copies, with no card.
+
+- 3 Time the review
+Review the AI-checked copies as you would before release, and time it per copy.
+
+- 4 Do the sum
+Minutes by hand minus review minutes, times copies a year, times your teachers’ hourly pay. Then put your pages into the pricing calculator.
+
+Where Evalezy fits
+Evalezy reads scanned or phone-photographed handwritten copies, marks each answer against one marking scheme per question and returns the student’s own copy checked in red pen , with marks per question and the total circled.
+Marks stay a draft until a teacher releases them in teacher review ; a mark the teacher edits is never overwritten by a later AI run. A copy usually takes 1–8 minutes and 100 copies about 2–3 hours on current capacity. You pay by the page checked, from a yearly plan with no limit on teachers or pay as you go .
+
+Book a demo
+
+## Sources
+
+- CBSE, Marking Scheme: Home Science (064), Senior Secondary School Examination 2025, General Instructions (20 answer books in an 8-hour day) (checked 30 November 2026)
+- UNESCO and TISS, No Teacher, No Class: State of the Education Report for India 2021 (private school teachers average ₹13,564 a month, PLFS 2018–19 data) (checked 30 November 2026)
+- PayScale, Average Secondary School Teacher Salary in India (₹3,29,221 a year, updated 25 March 2026) (checked 30 November 2026)
+- KVS and NVS, Recruitment Notification 01/2025: PRT Level 6 (₹35,400), TGT Level 7 (₹44,900), PGT Level 8 (₹47,600) (checked 30 November 2026)
+- ThePrint, Centre approves 3% hike in DA: dearness allowance 63% of basic pay from 1 July 2026 (28 October 2026) (checked 30 November 2026)
+- MHRD letter No. 1-7/2015-U.II(1), 2 November 2017: Assistant Professor at Academic Level 10, entry pay ₹57,700 (via UGC) (checked 30 November 2026)
+- ThePrint (PTI), Kota factory: a high-paying consumer of its own products (₹25 to ₹50 lakh a year for IIT-graduate faculty after training), 15 January 2023 (checked 30 November 2026)
+
+## Frequently asked questions
+How long does it take a teacher to check one answer sheet? +
+It depends on the paper. CBSE asks its board examiners to evaluate 20 answer books in an 8-hour day, about 24 minutes each. School tests are shorter: we assume 6 minutes for a 6-page unit test and 15 minutes for a 16-page term paper. Time ten of your own copies to get your number.
+
+How many hours a year does a teacher spend checking copies? +
+On our assumptions, about 160 hours for a school subject teacher with 200 students, 168 hours for a college teacher with three courses of 60, and 320 hours for a coaching faculty member checking 60 copies a week.
+
+What is a teacher’s hour worth in India? +
+Divide yearly pay by working hours. At 1,600 hours a year, it ranges from about ₹102 at the all-India private-school average to about ₹549 for a Kendriya Vidyalaya TGT and ₹705 for an Assistant Professor, counting pay only.
+
+Does AI checking save all of the checking time? +
+No. Evalezy never publishes a result: marks land as a draft and the teacher reviews, edits and releases them. The time saved is the time by hand minus the review time. We assume review takes about a third of the time by hand; measure your own.
+
+Is AI checking cheaper than a teacher checking by hand? +
+Per copy, usually yes once teacher time is counted: a 12-page copy costs ₹8.57 to ₹12 with Evalezy before 18% GST, plus the teacher’s review time. But salaries are fixed, so the real return is hours given back to teaching, not a smaller pay bill.
+
+On this page
+
+- Hours spent checking copies
+- What a teacher’s hour costs
+- How much time AI checking gives back
+- AI cost vs teacher cost per copy
+- What the numbers do not say
+- Measure it with your own copies
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Guides
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+Read
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Read
+Guides
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# Evalezy New Pricing 2026: Plans from ₹0.45 a Page | Evalezy
+URL: https://evalezy.com/blog/evalezy-new-pricing-2026/
+
+- Home
+- / Blog
+- / Evalezy’s New Pricing from 30 November 2026: Yearly Page Plans from ₹0.45 a Page, Pay as You Go and OnSite
+Guides
+
+# Evalezy’s New Pricing from 30 November 2026: Yearly Page Plans from ₹0.45 a Page, Pay as You Go and OnSite
+From 30 November 2026, Evalezy’s new pricing: yearly plans of pages from ₹25,000 (₹0.71 to ₹0.45 a page), pay as you go at ₹1 a page, and OnSite. Excl. GST.
+By the Evalezy team · 30 November 2026· 6 min read
+
+## Key takeaways
+
+- From 30 November 2026, Evalezy’s plans are yearly pools of pages: 5 plans from ₹25,000 for 35,000 pages to ₹5,00,000 for 11,00,000 pages.
+- A page costs ₹0.45 to ₹0.71 on a plan, from ₹0.40 on Enterprise, and ₹1 on pay as you go, with no yearly fee.
+- You pay for the pages actually checked. Blank pages are not counted, and no plan limits the number of teachers.
+- Evalezy OnSite is now an add-on to any plan: a printer kit for ₹49,000 once, included with Scale and Enterprise.
+- All prices exclude 18% GST. You buy online through Razorpay and get a GST invoice.
+
+On 30 November 2026 Evalezy moved to new pricing. Plans are now yearly pools of pages: you buy pages for the year, and every page of an answer sheet that Evalezy checks uses one. The bigger the plan, the less each page costs, from ₹0.71 on Starter down to ₹0.45 on Scale. If you would rather not commit to a year, pay as you go at ₹1 a page. Evalezy OnSite, the printer kit for schools, is now an add-on to any plan. All prices in this post exclude 18% GST.
+This post lists the new prices and what changed. For how pages are counted, what one copy costs and how to pick a plan from your own numbers, read AI copy checking price per page: how to pick a plan .
+Try it on your own copies first
+7 days, 60 free pages, no card needed.
+
+See the plans Start free trial
+
+## The new yearly plans
+Each plan is a pool of pages valid for 12 months, shared by any number of teachers, with AI reports for every student and for the class included.
+Prices exclude 18% GST. A copy is counted as 12 pages, front and back, only to picture what a plan covers.Plan | Price a year | Pages | Price a page | About (copies of 12 pages) |
+
+Starter | ₹25,000 | 35,000 | ₹0.71 | 2,900 |
+Basic | ₹60,000 | 1,00,000 | ₹0.60 | 8,300 |
+Growth | ₹1,20,000 | 2,20,000 | ₹0.55 | 18,300 |
+Pro | ₹2,00,000 | 4,00,000 | ₹0.50 | 33,300 |
+Scale | ₹5,00,000 | 11,00,000 | ₹0.45 | 91,600 |
+Enterprise | From ₹10,00,000 | 25,00,000+ | From ₹0.40 | 2,08,300+ |
+Pay as you go | No yearly fee | From 500 | ₹1 | Buy pages when you need them |
+
+Every plan does the same things: question paper import, AI-drafted marking schemes, reading names and matching copies to students, the red-pen checked copy, teacher review and release, and result emails. Plans differ only in the number of pages. With GST, Starter comes to ₹29,500 for the year.
+
+## Enterprise: 25,00,000 pages a year or more
+For universities, exam bodies and large groups of schools. Enterprise starts at ₹10,00,000 a year for 25,00,000 pages or more, from ₹0.40 a page, and includes the OnSite kit. The price and terms are agreed with us, not bought online, so talk to us before your exam window.
+
+## Pay as you go: ₹1 a page, no yearly fee
+No plan? Buy pages when you need them at ₹1 a page, from 500 pages (₹500) upward. Pages bought this way do not expire, so pay as you go suits a tutor, a small coaching centre, or a school trying AI checking on one exam.
+Once you check more than 25,000 pages a year, Starter costs less: ₹25,000 buys 35,000 pages, where pay as you go would charge ₹35,000 for the same pages. The price-per-page guide works through more examples.
+
+## What you pay for
+
+- Pages actually checked. A 7-page copy uses 7 pages. A sheet written on both sides is 2 pages.
+- Blank pages are not counted, in the dashboard and in the app.
+- A typed long answer counts as 1 page when Evalezy grades an online test in the dashboard.
+- Free: failed, stopped and unreadable copies, reading names and matching copies to students, and teacher edits.
+- Charged again: a re-check, because it is a fresh check that replaces the marks.
+Plan pages are valid for 12 months, and up to 20% of the pages you did not use carry over when you renew. If you run short, add pages at your plan’s own price a page plus 15% (₹0.82 a page on Starter), or move up to a bigger plan during the year and pay only the difference.
+
+## Evalezy OnSite is now an add-on
+OnSite is no longer a plan of its own. It is an add-on to any plan, sold through a demo call rather than online:
+Add-on | Price (+ GST) | What you get |
+
+OnSite kit | ₹49,000 once | An all-in-one printer that scans and prints, with setup. Included at no extra cost with Scale and Enterprise. |
+Visit | ₹15,000 a day, or 5 days for ₹60,000 | A member of our team at your school for the day, scanning, checking and printing. Teachers still review and release the marks. |
+
+Teachers scan each copy to a PDF on the printer, upload the PDFs to Evalezy, review and release the marks, then print the checked copies on the same printer. Copies scanned this way use your plan’s pages like any other copy. The checking runs online, as on every plan, so the school needs an internet connection. See how OnSite works or book an OnSite demo .
+
+## What changed from the old plans
+Before 30 November, Evalezy’s pricing had three earlier versions: pay by the page with no subscription (1 October 2026), a yearly fee plus ₹1 a page (4 November), and plans with AI credits included (9 November). The new pricing replaces all three.
+| Before 30 November 2026 | From 30 November 2026 |
+
+Plans | Plans with credits (9 November): the old Starter, ₹5,000 with 100 credits, and Team, ₹20,000 with 2,000 credits | 5 yearly plans of pages, from ₹25,000 for 35,000 pages to ₹5,00,000 for 11,00,000 pages, plus Enterprise |
+Unit | Credits | Pages, which you can count on the copy |
+Teachers | Each plan had a set number of users | Any number of teachers on every plan |
+More pages | Extra credits at ₹1 each | Your plan’s price a page + 15%, or pay as you go at ₹1 |
+OnSite | A bundle (21 November): ₹40,000 with 5,000 credits; on-site support ₹10,000 more | An add-on: kit ₹49,000 once (included with Scale and Enterprise); visits ₹15,000 a day |
+
+Why it is simpler:
+
+- One unit you can count. Students × copies × pages gives the pages you need, so a plan is easy to size.
+- No seat counting. A department, a school or a group of centres shares one pool, with no teacher limit.
+- A printed price for every page. Each plan shows its price a page, so you can compare plans with each other and with pay as you go.
+- Pages you did not write on are not charged. Blank pages are not counted.
+
+## How to buy
+Plans and pay-as-you-go pages are bought online in the Evalezy app: choose a plan, create your account (or log in), and pay through Razorpay by UPI, card or net banking. You get a GST invoice, and there is no setup fee.
+Buy Starter Buy Basic Buy Growth Buy Pro Buy Scale
+Not sure which plan?
+Start with the free trial : 7 days, 60 free pages (about 5 copies), 1 teacher, no card. When it ends, uploads stop and your reports stay for 30 days. Then put your own numbers into the calculator on the pricing page . Enterprise and OnSite are agreed on a call: book a demo .
+
+Where Evalezy fits
+Evalezy checks scanned or phone-photographed answer copies and returns each student’s own copy checked in a teacher-like pen , with marks per question and every mark waiting for teacher review before release. Upload a class with bulk upload , scan in the Evalezy app , or add OnSite for a printer at your school.
+
+Book a demo
+
+## Frequently asked questions
+How much does Evalezy cost in 2026? +
+Since 30 November 2026, Evalezy sells yearly plans that are pools of pages: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). Enterprise starts at ₹10,00,000 a year for 25,00,000 pages or more. Without a plan, pay as you go at ₹1 a page, from 500 pages. Prices exclude 18% GST.
+
+Is there a free plan or a free trial? +
+There is no free plan, but there is a free trial: 7 days, 60 free pages (about 5 copies of 12 pages), 1 teacher, and no card needed. When it ends, uploads stop and your reports stay for 30 days.
+
+What is Evalezy’s price per page? +
+₹0.71 a page on Starter, falling to ₹0.45 on Scale, and from ₹0.40 on Enterprise. Pay as you go is ₹1 a page. Pages you add to a plan cost the plan’s price a page plus 15%. All before GST.
+
+Do Evalezy’s prices include GST? +
+No. Prices exclude 18% GST, and you get a GST invoice. For example, Starter is ₹25,000 + GST = ₹29,500 for the year.
+
+How many teachers can use one plan? +
+Any number. A plan is a pool of pages that the whole institute shares; no plan limits the number of teachers.
+
+Is Evalezy OnSite a separate plan? +
+No. Since 30 November 2026 it is an add-on to any plan: the OnSite kit (an all-in-one printer that scans and prints, with setup) is ₹49,000 once plus GST, included with Scale and Enterprise. A visit from our team is ₹15,000 a day, or 5 days for ₹60,000, plus GST. OnSite is sold through a demo call.
+
+On this page
+
+- The new yearly plans
+- Enterprise
+- Pay as you go
+- What you pay for
+- OnSite is now an add-on
+- What changed
+- How to buy
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Guides
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+Read
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
+Read
+Guides
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# AI Copy Checking Price per Page and per Copy (2026) | Evalezy
+URL: https://evalezy.com/blog/ai-copy-checking-price-per-page/
+
+- Home
+- / Blog
+- / AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI checking
+
+# AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+What AI answer sheet checking costs per page (₹0.45 to ₹1) and per copy, what counts as a page, worked plan examples, and when pay as you go beats a plan.
+By the Evalezy team · 30 November 2026· 7 min read
+
+## Key takeaways
+
+- Evalezy charges by the page actually checked: ₹0.45 to ₹0.71 a page on a yearly plan, from ₹0.40 on Enterprise, and ₹1 on pay as you go, before 18% GST.
+- Blank pages are not counted, a sheet written on both sides is 2 pages, and a long answer typed in an online test counts as 1 page.
+- A 12-page copy costs ₹5.45 to ₹12 to check on a plan or pay as you go. The 12-page copy is only a guide: you pay for the pages a copy really has.
+- Below 25,000 pages a year, pay as you go is cheapest; above that, a plan is. The calculator on the pricing page does the sum for you.
+- Running short? Add pages at your plan’s price + 15%, or upgrade and pay only the difference. Up to 20% of unused plan pages carry over when you renew.
+
+AI copy checking can be priced by the copy, the student, the teacher or the month. Evalezy prices by the page, and since its new pricing on 30 November 2026 every plan is a yearly pool of pages. This guide explains what counts as a page, what one answer copy costs, and how to work out which plan fits your institute. All prices exclude 18% GST.
+
+## What counts as a page
+
+- Every page Evalezy checks counts once. Front and back are counted separately, so a sheet written on both sides is 2 pages.
+- Blank pages are not counted in the dashboard or the app: an empty back, or unused sheets at the end of a booklet.
+- A typed long answer is 1 page. Essays, letters and emails typed in an online test count as 1 page each. A blank typed answer gets 0 at once and costs nothing.
+A copy is one student’s answer sheet. To picture what a plan covers, we count a copy as 12 pages, but that is only a guide: the sample copy on this site has 7 pages and uses 7.
+The API is billed differently
+The Evaluation API for developers has its own pricing: it charges every page of the PDF it quotes at upload, blank pages included. Everything in this guide is about the dashboard and the app. See the API page .
+
+## What a page and a copy cost
+Plan prices assume you use the plan’s pages. Prices exclude 18% GST. | A page | 8-page copy | 12-page copy | 20-page copy |
+
+Starter | ₹0.71 | ₹5.71 | ₹8.57 | ₹14.29 |
+Basic | ₹0.60 | ₹4.80 | ₹7.20 | ₹12 |
+Growth | ₹0.55 | ₹4.36 | ₹6.55 | ₹10.91 |
+Pro | ₹0.50 | ₹4 | ₹6 | ₹10 |
+Scale | ₹0.45 | ₹3.64 | ₹5.45 | ₹9.09 |
+Enterprise | From ₹0.40 | From ₹3.20 | From ₹4.80 | From ₹8 |
+Pay as you go | ₹1 | ₹8 | ₹12 | ₹20 |
+
+A plan’s price a page only holds if you use its pages. A plan you fill halfway costs twice as much a page, which is why picking the right size matters more than picking the lowest price a page.
+
+## How to pick a plan
+
+- 1 Count the pages you check in a year
+Students × copies a student × pages a copy, leaving out blank pages. 400 students writing 25 copies of 10 pages is 1,00,000 pages.
+
+- 2 Compare every way to buy
+Pay as you go, each plan on its own, and each plan with pages added at its top-up price when the pool runs short. The cheapest of these is your answer.
+
+- 3 Look one plan up
+If you are close to the top of a plan, the next plan can cost less than the pages you would add.
+
+The calculator on the pricing page does exactly this from three numbers. Done for every volume, it gives this table:
+Boundaries are rounded to 100 pages. Prices exclude 18% GST.Pages you check in a year | Cheapest way to buy | What you pay a year |
+
+Up to 25,000 | Pay as you go | ₹1 a page (500 pages or more at a time) |
+About 25,000 to 77,600 | Starter, adding pages above 35,000 | ₹25,000, + ₹0.82 a page above 35,000 |
+About 77,600 to 1,86,900 | Basic, adding pages above 1,00,000 | ₹60,000, + ₹0.69 a page above 1,00,000 |
+About 1,86,900 to 3,47,500 | Growth, adding pages above 2,20,000 | ₹1,20,000, + ₹0.63 a page above 2,20,000 |
+About 3,47,500 to 9,21,700 | Pro, adding pages above 4,00,000 | ₹2,00,000, + ₹0.57 a page above 4,00,000 |
+About 9,21,700 to 25,00,000 | Scale, adding pages above 11,00,000 | ₹5,00,000, + ₹0.52 a page above 11,00,000 |
+25,00,000 or more | Enterprise | From ₹0.40 a page, agreed with us |
+
+## Worked examples
+Institute | Pages a year | Cheapest way | A year | With 18% GST | A page |
+
+A tutor or small coaching centre
+60 × 20 × 6 pages | 7,200 | Pay as you go | ₹7,200 | ₹8,496 | ₹1 |
+A small school
+150 × 20 × 10 pages | 30,000 | Starter | ₹25,000 | ₹29,500 | ₹0.83 |
+A school
+400 × 25 × 10 pages | 1,00,000 | Basic | ₹60,000 | ₹70,800 | ₹0.60 |
+A coaching institute
+1,000 × 40 × 8 pages | 3,20,000 | Growth + 1,00,000 added pages | ₹1,82,730 | ₹2,15,621 | ₹0.57 |
+A group of schools
+4,000 × 25 × 10 pages | 10,00,000 | Scale | ₹5,00,000 | ₹5,90,000 | ₹0.50 |
+
+Take a coaching institute: 1,000 students × 40 tests × 8 pages is 3,20,000 pages. Growth covers 2,20,000; the other 1,00,000 are added at ₹0.63 a page (Growth’s price plus 15%), for ₹1,82,730 in all. That is less than buying Pro for ₹2,00,000.
+Want a printer at the school as well? The Evalezy OnSite kit is included with Scale and Enterprise; on other plans it is an add-on for ₹49,000 once, plus GST. See how OnSite works .
+
+## Pay as you go or a plan?
+Pay as you go costs ₹1 a page with no yearly fee, bought 500 pages or more at a time, and those pages do not expire. Starter costs ₹25,000 for 35,000 pages. The two cost the same at 25,000 pages a year, about 2,000 copies of 12 pages. Below that, pay as you go is cheaper; above it, Starter is, even with part of its pool unused.
+
+- Pay as you go suits a few tests a term, a trial run on one exam, or volumes that change a lot from year to year.
+- A plan suits regular tests through the year, many teachers sharing one pool, and anyone checking more than 25,000 pages a year.
+
+## Running short: add pages or upgrade
+On a plan you can add pages at the plan’s own price a page plus 15%, 500 pages or more at a time. Or move up to a bigger plan during the year and pay only the difference. Which costs less depends on how many pages you are short:
+Upgrade cost = the difference between the two plan prices, before GST.Your plan | Added pages cost | Next plan up | Upgrade costs | Upgrading costs less once you need more than |
+
+Starter | ₹0.82 a page | Basic | ₹35,000 | 42,600 more pages |
+Basic | ₹0.69 a page | Growth | ₹60,000 | 86,900 more pages |
+Growth | ₹0.63 a page | Pro | ₹80,000 | 1,27,500 more pages |
+Pro | ₹0.57 a page | Scale | ₹3,00,000 | 5,21,700 more pages |
+
+## Unused pages and renewal
+Plan pages are valid for 12 months. When you renew, up to 20% of the pages you did not use carry over: finish a year with 7,000 of Starter’s 35,000 pages unused, and up to 1,400 move into the next year. Pages bought as pay as you go do not expire. So size a plan to the pages you are sure to check, and add pages if a heavy term comes.
+
+## What is free, what is charged again
+What | Charged? |
+
+Blank pages | No |
+Failed, stopped and unreadable copies | No |
+Reading names and matching copies to students | No |
+Teacher edits to marks and remarks | No |
+A re-check of a copy | Yes, again: it is a fresh check that replaces the marks |
+
+Count your own pages
+Try 7 days free with 60 pages, then size a plan from what you checked.
+
+Open the calculator Start free trial
+
+Where Evalezy fits
+Evalezy reads scanned or phone-photographed answer sheets, marks each answer against one scheme per question and returns the student’s own copy checked in red pen , with every mark waiting for teacher review . For the full list of plans and what changed on 30 November 2026, read Evalezy’s new pricing ; to see it on your own copies, book a demo .
+
+Book a demo
+
+## Frequently asked questions
+What is the price per page for AI copy checking on Evalezy? +
+₹0.71 a page on Starter, falling to ₹0.45 on Scale, from ₹0.40 on Enterprise, and ₹1 a page on pay as you go with no yearly fee. Prices exclude 18% GST.
+
+How much does it cost to check one answer sheet? +
+It depends on its pages. A 12-page copy costs ₹8.57 on Starter, ₹5.45 on Scale and ₹12 on pay as you go, before GST. Blank pages are not counted, and failed or unreadable copies are free.
+
+Are blank pages charged? +
+No. In the dashboard and the app, blank pages are not counted, so an empty back or an unused sheet costs nothing. (The Evaluation API for developers is billed differently; see the API page.)
+
+When is pay as you go cheaper than a yearly plan? +
+When you check fewer than 25,000 pages a year, about 2,000 copies of 12 pages. At that point Starter (₹25,000) and pay as you go cost the same; above it, the plan is cheaper. Pay-as-you-go pages do not expire.
+
+What happens to unused pages at the end of the year? +
+Plan pages are valid for 12 months. When you renew, up to 20% of the pages you did not use carry over. Pages bought as pay as you go do not expire.
+
+Is a re-check charged? +
+Yes. A re-check is a fresh check that replaces the marks, so its pages are charged again. Teacher edits are free and are kept.
+
+On this page
+
+- What counts as a page
+- What a page and a copy cost
+- How to pick a plan
+- Worked examples
+- Pay as you go or a plan?
+- Running short: add pages or upgrade
+- Unused pages and renewal
+- What is free, what is charged again
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+AI checking
+Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+Read
+AI checking
+Highlight Spelling and Grammar Errors on English Answer Sheets with AI
+Read
+AI checking
+How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
 
 
 ---
@@ -5382,7 +6516,7 @@ Compare
 
 # Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Can ChatGPT or Gemini check handwritten answer sheets? A prompt for fairer marks, where chatbots break for a whole class, and how AI copy checkers differ.
-By the Evalezy team · 14 November 2026· 8 min read
+By the Evalezy team · Updated 30 November 2026· 8 min read
 
 ## Key takeaways
 
@@ -5518,13 +6652,13 @@ See the sample
 
 ## Keep reading
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 Read
 Compare
 Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
-Read
-Compare
-OMR vs AI Answer Sheet Checking: Which Exams Need Which
 Read
 
 ## See your own copies checked.
@@ -5545,7 +6679,7 @@ Compare
 
 # Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 Gradescope groups answers so staff grade faster. Compare Evalezy, Crowdmark, Top Marks AI and EssayGrader on who marks, paper, checked copy and price.
-By the Evalezy team · 14 November 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -5557,7 +6691,7 @@ By the Evalezy team · 14 November 2026· 9 min read
 
 Gradescope is the name most teachers hear first when they look for a way to grade paper exams on a computer. It is excellent at what it was built for: university courses where instructors and TAs grade scanned work on screen. Schools and coaching institutes, especially in India, often want something different. This guide compares Gradescope with the alternatives that check handwritten answer sheets, using each vendor’s own public pages.
 How we compared
-Facts about other tools come from our evaluation landscape research , read in October 2026, which scores 38 tools on the same 14 capabilities. “Not documented” means we could not find it on the vendor’s pages, not that it is impossible. We make Evalezy, so check our claims on the sample copy .
+Facts about other tools come from our evaluation landscape research , read in October 2026, which scores 41 tools on the same 14 capabilities. “Not documented” means we could not find it on the vendor’s pages, not that it is impossible. We make Evalezy, so check our claims on the sample copy .
 
 ## What Gradescope does
 Gradescope is owned by Turnitin and used mainly by universities and colleges. Its public pages describe:
@@ -5669,13 +6803,13 @@ See the sample
 
 ## Keep reading
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Read
 Compare
 Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
-Read
-Compare
-OMR vs AI Answer Sheet Checking: Which Exams Need Which
 Read
 
 ## See your own copies checked.
@@ -5696,7 +6830,7 @@ Compare
 
 # Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Eklavvya alternatives compared from public sources: Evalezy, Acadine, CrazyGoldFish, Coempt and MeritTrac on teacher review, checked copy, languages and price.
-By the Evalezy team · 14 November 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -5708,7 +6842,7 @@ By the Evalezy team · 14 November 2026· 9 min read
 
 Eklavvya is one of the best-known Indian names in digital evaluation, used by universities and exam bodies for on-screen marking and, more recently, AI-assisted scoring. It is built for large, formal exams. If your need is different, for example checking class tests or a coaching test series, or you want a price before a demo, this guide compares Eklavvya with the alternatives on what matters for checking handwritten answer sheets.
 How we compared
-Facts about other tools come from their public pages, read in October 2026 for our evaluation landscape research (38 tools, 14 capabilities). “Not described” means we could not find it, not that it cannot be done. We make Evalezy; check our claims on the sample copy .
+Facts about other tools come from their public pages, read in October 2026 for our evaluation landscape research (41 tools, 14 capabilities). “Not described” means we could not find it, not that it cannot be done. We make Evalezy; check our claims on the sample copy .
 
 ## What Eklavvya does
 Eklavvya (Splashgain Technology Solutions) serves universities, schools, coaching institutes and certification bodies. Its pages describe:
@@ -5826,13 +6960,13 @@ See the sample
 
 ## Keep reading
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Read
 Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Read
-Compare
-OMR vs AI Answer Sheet Checking: Which Exams Need Which
 Read
 
 ## See your own copies checked.
@@ -5853,7 +6987,7 @@ Compare
 
 # OMR vs AI Answer Sheet Checking: Which Exams Need Which
 OMR reads bubbles; AI checking reads handwritten answers with partial marks. What each can check, which exams need which, and how to run a mixed paper.
-By the Evalezy team · 14 November 2026· 8 min read
+By the Evalezy team · Updated 30 November 2026· 8 min read
 
 ## Key takeaways
 
@@ -5974,13 +7108,13 @@ See the sample
 
 ## Keep reading
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Read
 Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -6001,7 +7135,7 @@ Compare
 
 # UPSC AI Answer Evaluation Apps Compared: SuperKalam, AnswerWriting, PrepAiro, Likhit and More
 SuperKalam, AnswerWriting, PrepAiro, Likhit and CollectorBabu compared on price, criteria, Hindi and human review, and what test-series institutes need instead.
-By the Evalezy team · 14 November 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -6118,13 +7252,13 @@ See the sample
 
 ## Keep reading
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Read
 Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -6145,7 +7279,7 @@ AI checking
 
 # Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Pick the pen Evalezy writes with before checking: 8 handwritings, red, blue, green, black or custom ink, darkness and size, with a full-page preview.
-By the Evalezy team · 9 November 2026· 7 min read
+By the Evalezy team · Updated 30 November 2026· 7 min read
 
 ## Key takeaways
 
@@ -6257,13 +7391,13 @@ See the sample
 
 ## Keep reading
 AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+Read
+AI checking
 Highlight Spelling and Grammar Errors on English Answer Sheets with AI
 Read
 AI checking
 How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
-Read
-AI checking
-AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
 Read
 
 ## See your own copies checked.
@@ -6389,7 +7523,7 @@ Case studies
 Case Study: A Class IX Social Science Copy, Photographed on a Phone and Checked by AI
 Read
 Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
 Read
 
 ## See your own copies checked.
@@ -6410,7 +7544,7 @@ Assessment
 
 # How to Correct an AI-Checked Answer Copy Before Students See It
 AI marks are a draft. How teachers review each answer, fix marks and remarks, update the checked copy PDF and release results only when they are right.
-By the Evalezy team · 9 November 2026· 7 min read
+By the Evalezy team · Updated 30 November 2026· 7 min read
 
 ## Key takeaways
 
@@ -6539,7 +7673,7 @@ AI checking
 
 # Highlight Spelling and Grammar Errors on English Answer Sheets with AI
 Evalezy underlines spelling and grammar errors on handwritten English copies with the correction, lists them in feedback and deducts no marks. How to set it up.
-By the Evalezy team · 9 November 2026· 6 min read
+By the Evalezy team · Updated 30 November 2026· 6 min read
 
 ## Key takeaways
 
@@ -6624,13 +7758,13 @@ See the sample
 
 ## Keep reading
 AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+Read
+AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Read
 AI checking
 How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
-Read
-AI checking
-AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
 Read
 
 ## See your own copies checked.
@@ -6651,7 +7785,7 @@ Guides
 
 # Try AI Copy Checking Free: What to Do in Your 7-Day Trial
 Try Evalezy free for 7 days, no card: 1 teacher, 60 free pages. How to sign up, check one real test on day one and judge the results.
-By the Evalezy team · 9 November 2026· 6 min read
+By the Evalezy team · Updated 30 November 2026· 6 min read
 
 ## Key takeaways
 
@@ -6780,13 +7914,13 @@ See the sample
 
 ## Keep reading
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-Answer Sheet Moderation: A Checklist Before Releasing Results
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -6807,7 +7941,7 @@ Compare
 
 # Acadine Alternatives: AI Answer Sheet Checking Tools Compared (2026)
 Looking for an Acadine alternative? Evalezy, Eklavvya, CrazyGoldFish and Smart Paper compared on teacher review, the checked copy, languages and price.
-By the Evalezy team · Updated 14 November 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -6819,7 +7953,7 @@ By the Evalezy team · Updated 14 November 2026· 9 min read
 
 Acadine is one of a handful of Indian tools that check handwritten answer sheets with AI. It is also much more than a checker: it sells itself as an operating system for coaching institutes and schools. That is the right fit for some institutes and more than others need. If you are looking for an Acadine alternative, this guide compares it with the other Indian AI copy checkers on what matters when the job is checking copies.
 How we compared
-Every fact about another tool comes from its own public pages, read in October 2026 for our evaluation landscape research , which scores 38 tools, Evalezy included, on the same 14 capabilities. “Not described” means we could not find it on the vendor’s pages, not that it is impossible. We make Evalezy, so read our claims with that in mind and check them on our sample copy .
+Every fact about another tool comes from its own public pages, read in October 2026 for our evaluation landscape research , which scores 41 tools, Evalezy included, on the same 14 capabilities. “Not described” means we could not find it on the vendor’s pages, not that it is impossible. We make Evalezy, so read our claims with that in mind and check them on our sample copy .
 
 ## What Acadine does
 Acadine (by Ardonik Technologies) is built for Indian coaching institutes and schools, from single-branch centres to multi-city networks. Its public pages describe:
@@ -6936,13 +8070,13 @@ See the sample
 
 ## Keep reading
 Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
 Read
 Compare
 Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -7076,7 +8210,7 @@ Case studies
 Case Study: A Class IX Social Science Copy, Photographed on a Phone and Checked by AI
 Read
 Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
 Read
 
 ## See your own copies checked.
@@ -7097,7 +8231,7 @@ Case studies
 
 # Case Study: A Class IX Social Science Copy, Photographed on a Phone and Checked by AI
 A 7-page Class IX Social Science copy, shot on a phone, checked by Evalezy: 38 questions, half marks, red-pen notes and one slip a teacher should catch.
-By the Evalezy team · 29 October 2026· 7 min read
+By the Evalezy team · Updated 30 November 2026· 7 min read
 
 ## Key takeaways
 
@@ -7187,7 +8321,7 @@ Case studies
 Case Study: One Maths Answer Copy, Checked by a Teacher and by AI
 Read
 Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
 Read
 
 ## See your own copies checked.
@@ -7208,7 +8342,7 @@ Guides
 
 # The Evalezy App: Scan and Check Answer Sheets From Your Phone
 The Evalezy app, now on iPhone: create the test from the paper, photograph each copy, run the AI check for the whole class and share the checked copies.
-By the Evalezy team · Updated 9 November 2026· 6 min read
+By the Evalezy team · Updated 30 November 2026· 6 min read
 
 ## Key takeaways
 
@@ -7307,13 +8441,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-Answer Sheet Moderation: A Checklist Before Releasing Results
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -7334,7 +8468,7 @@ AI checking
 
 # How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
 How AI exam evaluation software helps schools and coaching institutes check answer sheets faster, give better feedback and cut manual grading.
-By the Evalezy team · 26 October 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -7468,13 +8602,13 @@ See the sample
 
 ## Keep reading
 AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+Read
+AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Read
 AI checking
 Highlight Spelling and Grammar Errors on English Answer Sheets with AI
-Read
-AI checking
-AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
 Read
 
 ## See your own copies checked.
@@ -7495,7 +8629,7 @@ AI checking
 
 # AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
 Compare AI vs manual answer sheet checking to understand differences in grading time, consistency, feedback, costs, and teacher control.
-By the Evalezy team · 26 October 2026· 10 min read
+By the Evalezy team · Updated 30 November 2026· 10 min read
 
 ## Key takeaways
 
@@ -7645,13 +8779,13 @@ See the sample
 
 ## Keep reading
 AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+Read
+AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Read
 AI checking
 Highlight Spelling and Grammar Errors on English Answer Sheets with AI
-Read
-AI checking
-How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
 Read
 
 ## See your own copies checked.
@@ -7672,7 +8806,7 @@ AI checking
 
 # Best AI Grading Software for Teachers: Features, Benefits, and How to Choose
 Looking for AI grading software for teachers? The features, evaluation workflows and selection criteria to compare before you choose.
-By the Evalezy team · 26 October 2026· 10 min read
+By the Evalezy team · Updated 30 November 2026· 10 min read
 
 ## Key takeaways
 
@@ -7735,7 +8869,7 @@ Assessment tools in learning platforms | Answers submitted in that platform | Co
 - Understand the pricing. The unit you pay for, what is included and what costs extra, and whether failed or repeated checks are charged.
 - Test it on your own copies. Give each tool the same 30–50 copies your teachers have already marked, with your scheme, and compare marks question by question. Ofqual’s researchers wrote in January 2026 that AI marking performance varies significantly across contexts, so results on someone else’s copies do not tell you much about yours.
 Comparing named products?
-Use only facts you can verify on the vendor’s own pages, and note the date you read them. Our best AI copy checking software guide and landscape research do exactly that for 38 tools, with a source for every capability and a note on where each one is the better choice.
+Use only facts you can verify on the vendor’s own pages, and note the date you read them. Our best AI copy checking software guide and landscape research do exactly that for 41 tools, with a source for every capability and a note on where each one is the better choice.
 
 Where Evalezy fits
 Evalezy is built for one job: checking handwritten answer sheets. You add the question paper (or upload the question paper PDF and Evalezy reads it into questions), and Evalezy drafts a marking scheme for every question , with criteria that add up to the marks. You can edit it, write your own or add a model answer.
@@ -7809,13 +8943,13 @@ See the sample
 
 ## Keep reading
 AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+Read
+AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Read
 AI checking
 Highlight Spelling and Grammar Errors on English Answer Sheets with AI
-Read
-AI checking
-How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
 Read
 
 ## See your own copies checked.
@@ -7836,7 +8970,7 @@ Guides
 
 # How to Reduce Teachers' Workload With Automated Answer Sheet Checking
 Discover how automated answer sheet checking can help teachers manage exam workloads, streamline grading, and provide timely feedback to students.
-By the Evalezy team · 26 October 2026· 10 min read
+By the Evalezy team · Updated 30 November 2026· 10 min read
 
 ## Key takeaways
 
@@ -7990,13 +9124,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-Answer Sheet Moderation: A Checklist Before Releasing Results
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -8237,13 +9371,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -8357,13 +9491,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -8384,7 +9518,7 @@ Guides
 
 # UPSC Mains Answer Writing Evaluation at Scale (and Where AI Helps)
 How to run UPSC Mains answer writing evaluation at scale: a GS rubric, mentor workflow, daily cadence, and where an AI first evaluation helps or mentors judge.
-By the Evalezy team · 1 October 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -8555,13 +9689,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -8582,7 +9716,7 @@ For developers
 
 # Handwritten Answer Grading API: OCR, Vision Models, Build vs Buy
 Why OCR fails on student handwriting, what a production grading pipeline needs, build vs buy, and how the Evalezy API grades uploaded PDF answer sheets.
-By the Evalezy team · Updated 2 October 2026· 8 min read
+By the Evalezy team · Updated 30 November 2026· 8 min read
 
 ## Key takeaways
 
@@ -8829,13 +9963,13 @@ See the sample
 
 ## Keep reading
 Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
 Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
+Guides
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
+Guides
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 
 ## See your own copies checked.
@@ -9022,13 +10156,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -9226,7 +10360,7 @@ Guides
 
 # How to Check 200 Answer Sheets Faster Without Losing Fairness
 Practical copy checking tips for teachers: mark question by question, fix the scheme first, work in passes, moderate a sample and use feedback codes.
-By the Evalezy team · 1 October 2026· 9 min read
+By the Evalezy team · Updated 30 November 2026· 9 min read
 
 ## Key takeaways
 
@@ -9371,13 +10505,13 @@ See the sample
 
 ## Keep reading
 Guides
-Try AI Copy Checking Free: What to Do in Your 7-Day Trial
+What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 Read
 Guides
-The Evalezy App: Scan and Check Answer Sheets From Your Phone
+Answer Script Evaluation Cost for Colleges and Universities: AI Checking vs Examiner Remuneration
 Read
 Guides
-How to Reduce Teachers' Workload With Automated Answer Sheet Checking
+Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 Read
 
 ## See your own copies checked.
@@ -9398,7 +10532,7 @@ AI checking
 
 # AI Answer Sheet Evaluation: How It Works and 12 Questions to Ask
 How AI answer sheet evaluation reads handwriting and marks against a scheme, plus 12 questions to ask any AI copy checking vendor before you buy.
-By the Evalezy team · 1 October 2026· 8 min read
+By the Evalezy team · Updated 30 November 2026· 8 min read
 
 ## Key takeaways
 
@@ -9535,13 +10669,13 @@ See the sample
 
 ## Keep reading
 AI checking
+AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+Read
+AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
 Read
 AI checking
 Highlight Spelling and Grammar Errors on English Answer Sheets with AI
-Read
-AI checking
-How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
 Read
 
 ## See your own copies checked.

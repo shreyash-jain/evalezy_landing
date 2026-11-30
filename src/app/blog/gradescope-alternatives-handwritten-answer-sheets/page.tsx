@@ -61,7 +61,7 @@ export default function Page() {
         <p>
           Facts about other tools come from our{" "}
           <Link href="/research/ai-answer-sheet-evaluation-landscape-2026/">evaluation landscape research</Link>, read in
-          October 2026, which scores 38 tools on the same 14 capabilities. “Not documented” means we could not find it on
+          October 2026, which scores 41 tools on the same 14 capabilities. “Not documented” means we could not find it on
           the vendor’s pages, not that it is impossible. We make Evalezy, so check our claims on the{" "}
           <Link href="/sample/">sample copy</Link>.
         </p>

@@ -57,7 +57,7 @@ export default function Page() {
         <p>
           Every fact about another tool comes from its own public pages, read in October 2026 for our{" "}
           <Link href="/research/ai-answer-sheet-evaluation-landscape-2026/">evaluation landscape research</Link>, which
-          scores 38 tools, Evalezy included, on the same 14 capabilities. “Not described” means we could not find it on
+          scores 41 tools, Evalezy included, on the same 14 capabilities. “Not described” means we could not find it on
           the vendor’s pages, not that it is impossible. We make Evalezy, so read our claims with that in mind and check
           them on our <Link href="/sample/">sample copy</Link>.
         </p>
