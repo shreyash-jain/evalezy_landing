@@ -263,7 +263,7 @@ export default function Page() {
       <ul>
         <li>
           <strong>Scanning.</strong> Copies go in as PDFs or phone photos, from a scanner or the{" "}
-          <Link href="/app/">Evalezy app</Link> (iPhone now, Android coming soon). For a printer that scans and prints the
+          <Link href="/app/">Evalezy app</Link> (iPhone and Android). For a printer that scans and prints the
           checked copies, <Link href="/onsite/">Evalezy OnSite</Link> is an add-on kit at {inr(ONSITE.kit_inr)} once
           (+ GST).
         </li>

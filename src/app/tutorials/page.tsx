@@ -38,7 +38,7 @@ export default function Page() {
       lede={
         <>
           Short videos with voice and captions for every step: sign up, create a test from the question paper, add the copies,
-          check them with AI and download the checked copies. The same steps work on the website and in the iPhone app.
+          check them with AI and download the checked copies. The same steps work on the website and in the iPhone and Android app.
         </>
       }
       visual={<Video t={FULL_TUTORIAL} className="max-w-[300px]" />}

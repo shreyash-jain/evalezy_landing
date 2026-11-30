@@ -1,6 +1,6 @@
 import { BlogShell, postMetadata, Callout, Steps, Table, WhereEvalezyFits } from "@/components/BlogShell";
 import Link from "next/link";
-import { APP_STORE_URL, TRIAL_DAYS, signupHref } from "@/lib/site";
+import { APP_STORE_URL, PLAY_STORE_URL, TRIAL_DAYS, signupHref } from "@/lib/site";
 
 const SLUG = "evalezy-app-check-answer-sheets-on-phone";
 export const metadata = postMetadata(SLUG);
@@ -10,7 +10,7 @@ export default function Page() {
     <BlogShell
       slug={SLUG}
       takeaways={[
-        "The Evalezy app is on the App Store for iPhone (Android coming soon). It puts Evalezy’s copy checking on a phone: no scanner, no laptop.",
+        "The Evalezy app is on the App Store for iPhone and on Google Play for Android. It puts Evalezy’s copy checking on a phone: no scanner, no laptop.",
         "Four steps: create or pick the test, scan each student’s copy with the camera (or pick PDFs), check them all, and download the checked copies as one zip.",
         "Each copy’s photos become one PDF; Evalezy reads the student’s name, matches the copy and checks it, the same as in the dashboard.",
         "Same login, same tests and the same pages as the dashboard: you pay by the page checked. Failed and unreadable copies are free.",
@@ -26,7 +26,7 @@ export default function Page() {
       faqs={[
         {
           q: "Where can I download the Evalezy app?",
-          a: "On the App Store for iPhone, as “Evalezy: AI Copy Checking”. Android is in testing on Google Play and coming soon; until then, Android users can use the same app in the browser at evalezy.vacademy.io.",
+          a: "On the App Store for iPhone, as “Evalezy: AI Copy Checking”, and on Google Play for Android, as “Evalezy”. You can also use the same app in the browser at evalezy.vacademy.io.",
         },
         {
           q: "Does the app cost extra?",
@@ -51,10 +51,10 @@ export default function Page() {
         for that moment: a teacher takes photos of each student’s copy on their phone, sends the whole class for AI
         checking, and gets every copy back checked in red pen.
       </p>
-      <Callout title="Now on iPhone" tone="tip">
+      <Callout title="Now on iPhone and Android" tone="tip">
         <p>
-          The Evalezy app is live on the <a href={APP_STORE_URL} rel="noopener">App Store</a> for iPhone. Android is in
-          testing and coming soon. Try it free for {TRIAL_DAYS} days with no card:{" "}
+          The Evalezy app is live on the <a href={APP_STORE_URL} rel="noopener">App Store</a> for iPhone and on{" "}
+          <a href={PLAY_STORE_URL} rel="noopener">Google Play</a> for Android. Try it free for {TRIAL_DAYS} days with no card:{" "}
           <a href={signupHref()}>start your trial</a>.
         </p>
       </Callout>

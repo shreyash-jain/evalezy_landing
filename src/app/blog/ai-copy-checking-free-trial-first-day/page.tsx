@@ -1,12 +1,11 @@
 import { BlogShell, postMetadata, Callout, Steps, Table, WhereEvalezyFits } from "@/components/BlogShell";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { ENTERPRISE, EXTRA_CREDIT_INR, PLANS, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, copiesFor, perPage, perPageText, planPeriod, signupHref } from "@/lib/site";
+import { APP_STORE_URL, ENTERPRISE, EXTRA_CREDIT_INR, PLANS, PLAY_STORE_URL, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, copiesFor, perPage, perPageText, planPeriod, signupHref } from "@/lib/site";
 
 const SLUG = "ai-copy-checking-free-trial-first-day";
 export const metadata = postMetadata(SLUG);
 
-const APP_STORE_URL = "https://apps.apple.com/in/app/evalezy-ai-copy-checking/id6831890999";
 const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
 function TrialCta({ label = `Start your ${TRIAL_DAYS}-day free trial` }: { label?: string }) {
@@ -52,7 +51,7 @@ export default function Page() {
         },
         {
           q: "Can I sign up on my phone?",
-          a: "Yes. Sign up on the web or in the Evalezy app (on the App Store for iPhone; Android is coming soon). Continue with Google is available on the web; in the app, sign up with your email.",
+          a: "Yes. Sign up on the web or in the Evalezy app (on the App Store for iPhone and on Google Play for Android). Continue with Google is available on the web; in the app, sign up with your email.",
         },
         {
           q: "What happens to my checked copies when the trial ends?",
@@ -93,8 +92,9 @@ export default function Page() {
         ]}
       />
       <p>
-        On iPhone you can also <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">get the Evalezy app
-        from the App Store</a> and sign up there; Android is coming soon.
+        You can also get the Evalezy app from the{" "}
+        <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">App Store</a> on iPhone or{" "}
+        <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">Google Play</a> on Android, and sign up there.
       </p>
 
       <h2 id="day-one">Day 1: check one real test</h2>
