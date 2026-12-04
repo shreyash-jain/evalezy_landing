@@ -6,7 +6,7 @@ import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Tracking } from "@/components/Tracking";
-import { COMPANY, DOCS_URL, SALES_EMAIL, SITE, SITE_NAME, WHATSAPP_NUMBER, PLANS, PLAN_MONTHS, PRICE_USD, TRIAL_CREDITS, TRIAL_DAYS, EXTRA_CREDIT_INR, MIN_TOP_UP_PAGES, cheapestPlan, perPage, perPageText, planPeriod } from "@/lib/site";
+import { COMPANY, DOCS_URL, SALES_EMAIL, SITE, SITE_NAME, WHATSAPP_NUMBER, PLANS, PLAN_MONTHS, PRICE_USD, TRIAL_CREDITS, TRIAL_DAYS, EXTRA_CREDIT_INR, MIN_TOP_UP_PAGES, SETUP_FEE_INR, cheapestPlan, perPage, perPageText, planPeriod } from "@/lib/site";
 
 /*
  * Fonts are self-hosted (src/fonts/*.woff2, latin + latin-ext + ₹ and maths symbols, cut from the Google Fonts
@@ -132,6 +132,7 @@ const jsonLd = {
         { "@type": "Offer", name: "Free trial", price: "0", priceCurrency: "INR", description: `${TRIAL_DAYS}-day free trial, no card: 1 teacher, ${TRIAL_CREDITS} free pages` },
         ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} (${planPeriod()})`, price: String(p.price_inr), priceCurrency: "INR", description: `${p.credits.toLocaleString("en-IN")} pages checked, valid for ${PLAN_MONTHS} months (${perPageText(perPage(p))} a page); any number of teachers; AI reports included; excluding GST` })),
         { "@type": "Offer", name: "Pay as you go (per page)", price: String(EXTRA_CREDIT_INR), priceCurrency: "INR", description: `${perPageText(EXTRA_CREDIT_INR)} per answer-sheet page checked, no yearly fee; buy any number of pages from ${MIN_TOP_UP_PAGES}; these pages do not expire; excluding GST` },
+        ...(SETUP_FEE_INR > 0 ? [{ "@type": "Offer", name: "One-time setup and support", price: String(SETUP_FEE_INR), priceCurrency: "INR", description: "Charged once per account with the first payment (any yearly plan or the first pay-as-you-go pages): training, mobile app setup and a week of dedicated support; not charged on renewals, upgrades or later top-ups; excluding GST" }] : []),
         { "@type": "Offer", name: "Evaluation API, outside India (per page)", price: String(PRICE_USD), priceCurrency: "USD", description: `Evaluation API price outside India: $${PRICE_USD} per credit; 1 credit is 1 answer-sheet page` },
       ],
       publisher: { "@id": `${SITE}/#org` },

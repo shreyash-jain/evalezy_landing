@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { EXTRA_CREDIT_INR, OFFER_API, PLANS, PLAN_MONTHS, TRIAL_CREDITS, TRIAL_DAYS, type Plan } from "@/lib/site";
+import { EXTRA_CREDIT_INR, OFFER_API, PLANS, PLAN_MONTHS, SETUP_FEE_INR, TRIAL_CREDITS, TRIAL_DAYS, type Plan } from "@/lib/site";
 
 export interface Offer {
   days: number;
@@ -9,9 +9,11 @@ export interface Offer {
   plans: Plan[];
   months: number;
   extra: number;
+  /** One-time setup and support charge on the first payment, rupees before GST; 0 = none. */
+  setup: number;
 }
 
-const BUILT: Offer = { days: TRIAL_DAYS, credits: TRIAL_CREDITS, plans: PLANS, months: PLAN_MONTHS, extra: EXTRA_CREDIT_INR };
+const BUILT: Offer = { days: TRIAL_DAYS, credits: TRIAL_CREDITS, plans: PLANS, months: PLAN_MONTHS, extra: EXTRA_CREDIT_INR, setup: SETUP_FEE_INR };
 const count = (n: unknown, fallback: number) => (Number.isInteger(n) && (n as number) >= 0 ? (n as number) : fallback);
 const okPlan = (p: Partial<Plan>): p is Plan =>
   typeof p?.key === "string" && typeof p?.name === "string" && [p.price_inr, p.credits].every((n) => Number.isInteger(n)) &&
@@ -36,6 +38,8 @@ export function useTrialOffer(): Offer {
           plans,
           months: count(o.plan_validity_months, PLAN_MONTHS) || PLAN_MONTHS,
           extra: typeof o.extra_credit_price_inr === "number" && o.extra_credit_price_inr >= 0 ? o.extra_credit_price_inr : EXTRA_CREDIT_INR,
+          // null = no setup charge; a missing key (older API) keeps the build's value.
+          setup: o.setup_fee_inr === null ? 0 : Number.isInteger(o.setup_fee_inr) && o.setup_fee_inr >= 0 && o.setup_fee_inr <= 1000000 ? o.setup_fee_inr : SETUP_FEE_INR,
         };
       })
       .catch(() => BUILT);

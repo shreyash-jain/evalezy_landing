@@ -5,7 +5,7 @@
  * when its pool runs short. From ENTERPRISE.pages up, the price is agreed with us. Every Evalezy number
  * comes from src/lib/site.ts (plans from the health dashboard), so the posts follow a price change.
  */
-import { ENTERPRISE, EXTRA_CREDIT_INR, MIN_TOP_UP_PAGES, PLANS, TOP_UP_MARKUP_PERCENT, perPage, perPageText, type Plan } from "@/lib/site";
+import { ENTERPRISE, EXTRA_CREDIT_INR, MIN_TOP_UP_PAGES, PLANS, SETUP_FEE_INR, TOP_UP_MARKUP_PERCENT, perPage, perPageText, type Plan } from "@/lib/site";
 
 /** ₹1,38,819: rupees, rounded, Indian grouping. */
 export const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
@@ -15,6 +15,9 @@ export const num = (n: number) => Math.round(n).toLocaleString("en-IN");
 const oneDecimal = (n: number) => String(Math.round(n * 10) / 10);
 export const approx = (n: number) =>
   n >= 1e7 ? `₹${oneDecimal(n / 1e7)} crore` : n >= 1e5 ? `₹${oneDecimal(n / 1e5)} lakh` : inr(Math.round(n / 100) * 100);
+/** After "Prices exclude GST.": the yearly figures leave out the one-time setup charge (empty when there is none). */
+export const setupNote =
+  SETUP_FEE_INR > 0 ? ` Yearly figures leave out the one-time ${inr(SETUP_FEE_INR)} setup and support charge that comes with your first payment and is not charged on renewals.` : "";
 /** ₹0.55, ₹5.45, ₹1: a price with paise. */
 export const paise = (n: number) => perPageText(n);
 

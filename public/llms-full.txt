@@ -1,6 +1,6 @@
 # Evalezy — full site text
 
-Generated 2026-11-30 from https://evalezy.com. Short summary: https://evalezy.com/llms.txt
+Generated 2026-12-04 from https://evalezy.com. Short summary: https://evalezy.com/llms.txt
 
 
 ---
@@ -501,7 +501,7 @@ Cost | Teacher time, or a fee per copy to outside checkers | By the page checked
 More in Evalezy vs checking by hand and how to check 200 answer sheets faster .
 
 ## What it costs
-Yearly plans start at ₹25,000 a year for 35,000 pages, for any number of teachers, or pay as you go at ₹1 a page. Prices exclude GST. No setup fee, and a free 7-day trial with 60 pages, no card. You are charged for the pages actually checked: a class of 40 copies of 8 pages each uses 320 pages. Blank pages are not counted. Failed, stopped and unreadable copies are free, and reading names is free.
+Yearly plans start at ₹25,000 a year for 35,000 pages, for any number of teachers, or pay as you go at ₹1 a page. Prices exclude GST. Your first payment includes a one-time ₹5,000 setup and support charge. There is a free 7-day trial with 60 pages, no card. You are charged for the pages actually checked: a class of 40 copies of 8 pages each uses 320 pages. Blank pages are not counted. Failed, stopped and unreadable copies are free, and reading names is free.
 Full pricing
 
 ## Choosing copy checking software?
@@ -1417,7 +1417,7 @@ What you get
 ## A printer for your school, added to your plan.
 
 - An all-in-one printer that scans and prints, for your school
-- Setup and online support from our team
+- Printer setup and online support from our team
 - Copies scanned on it use your plan's pages: nothing extra per page
 - Question paper import, AI marking schemes and name matching
 - Teacher review and release, and result emails with the checked copy
@@ -1426,13 +1426,13 @@ What you get
 Our team at your school: ₹15,000 a day, or 5 days for ₹60,000.
 
 ### What a school pays
-Plan | Pages a year | First year, with the kit | Each year after |
+Plan | Pages a year | First year, with the kit and setup | Each year after |
 
-Starter | 35,000 | ₹74,000 | ₹25,000 |
-Basic | 1,00,000 | ₹1,09,000 | ₹60,000 |
-Growth | 2,20,000 | ₹1,69,000 | ₹1,20,000 |
+Starter | 35,000 | ₹79,000 | ₹25,000 |
+Basic | 1,00,000 | ₹1,14,000 | ₹60,000 |
+Growth | 2,20,000 | ₹1,74,000 | ₹1,20,000 |
 
-Before GST. The kit is paid once; the plan renews each year. On Starter a page costs ₹0.71.
+Before GST. The kit is paid once; the plan renews each year. The first year also includes the account's one-time ₹5,000 software setup and support charge (training, mobile app setup and a week of support), which is separate from the kit. On Starter a page costs ₹0.71.
 
 Support
 
@@ -1479,6 +1479,9 @@ An add-on to any Evalezy plan: an all-in-one printer for your school, set up for
 
 Do we need a plan as well? +
 Yes. OnSite is the printer and its setup; the checking uses the pages of your Evalezy plan. Plans start at ₹25,000 a year for 35,000 pages, about 2,900 copies.
+
+Is the kit the same as the setup and support charge? +
+No. The kit's setup is for the printer. Every new Evalezy account also pays a one-time software setup and support charge of ₹5,000 plus GST with its first payment: training on the software, setting up the mobile app and a week of dedicated support. It is charged once, not on renewals, and the kit does not include or replace it.
 
 Does the checking happen on the printer, without internet? +
 No. The printer scans and prints at your school; the checking runs on Evalezy online, the same as on every plan, so you need an internet connection. Evalezy is not installed on your own servers.
@@ -1765,7 +1768,7 @@ URL: https://evalezy.com/pricing/
 Pricing
 
 # Yearly plans from ₹0.45 a page. Or pay as you go at ₹1.
-Plans start at ₹25,000 a year for 35,000 pages, about 2,900 copies. Every plan has any number of teachers and AI reports included. No plan? Pay ₹1 a page, with no yearly fee. Try it free for 7 days with 60 pages, no card needed. Prices exclude 18% GST.
+Plans start at ₹25,000 a year for 35,000 pages, about 2,900 copies. Every plan has any number of teachers and AI reports included. No plan? Pay ₹1 a page, with no yearly fee. Your first payment includes a one-time ₹5,000 setup and support charge. Try it free for 7 days with 60 pages, no card needed. Prices exclude 18% GST.
 Book a demo
 
 The 7-page sample copyThe sample copy on this site
@@ -1853,11 +1856,17 @@ Start free trial Or open an instant demo: just name, email and phone
 ## Pay as you go
 ₹1 / page + GST
 No yearly fee
+Your first purchase includes the one-time ₹5,000 setup and support charge.
 
 - Buy 500 pages or more, whenever you need them
 - Pages you buy do not expire
 - Checked copies, reports and result emails
 Create an account Start on the free trial, then add pages in the app.
+
+## One-time setup and support: ₹5,000 + GST
+Added to your first payment, whichever plan or pages you buy: training on the software, setting up the mobile app and a week of dedicated support. Not charged on renewals, upgrades or later top-ups. The free trial needs no payment.
+
+Enterprise: included in the agreed price
 
 - 1 Choose plan →
 - 2 Create account →
@@ -1875,10 +1884,10 @@ Scale | ₹5,00,000 | 11,00,000 | ₹0.45 | 91,600 | ~4,400 | ~3,400 |
 Enterprise | ₹10,00,000+ | 25,00,000+ | from ₹0.40 | 2,08,300+ | 10,000+ | 7,800+ |
 Pay as you go | No yearly fee | From 500 | ₹1 | Buy pages when you need them |
 
-Student figures are a guide for one year: a school student writes about 250 pages (25 copies of 10 pages), a college student about 320 (16 copies of 20 pages), a coaching student about 320 (40 tests of 8 pages). Prices exclude 18% GST.
+Student figures are a guide for one year: a school student writes about 250 pages (25 copies of 10 pages), a college student about 320 (16 copies of 20 pages), a coaching student about 320 (40 tests of 8 pages). Prices exclude 18% GST. Prices in this table are for the pages only: your first payment also includes the one-time ₹5,000 setup and support charge (not charged on renewals; part of the agreed price on Enterprise).
 
 ## Work out your cost
-Students × copies × pages gives the pages you need in a year. We then show the cheapest way to buy them.
+Students × copies × pages gives the pages you need in a year. We then show the cheapest way to buy them, and what the first year costs with the one-time setup charge.
 What will I pay in a year?
 Pick the closest match, then put in your own numbers.
 
@@ -1890,10 +1899,13 @@ That is 1,00,000 pages a year, about 8,300 copies of 12 pages.
 Cheapest for you: Basic
 Basic plan: 1,00,000 pages for the year ₹60,000
 Pages left over at the end of the year 0
-Total for the year
-₹60,000
-₹70,800 with GST · ₹0.60 a page
-₹40,000 less than pay as you go (₹1,00,000)
+One-time setup and support, first payment only ₹5,000
+First year: plan + setup
+₹65,000
+₹76,700 with GST
+Each year after: plan only ₹60,000
+₹0.60 a page, without the setup charge · ₹70,800 a year with GST
+₹40,000 a year less than pay as you go (₹1,00,000 a year)
 
 Buy Basic Or try it free for 7 days first
 
@@ -1904,6 +1916,7 @@ A copy is 12 pages, only as a guideWe show plans in copies of 12 pages (front an
 Pages last 12 monthsA plan's pages are valid for a year from the day you pay. When you renew, up to 20% of the pages you did not use carry over.
 Need more pages mid-year?Add any number, from 500, at your plan's own per-page price plus 15%. Pages you add do not expire.
 Upgrade any timeMove to a bigger plan during the year and pay only the difference.
+One-time setup and supportYour first payment, whether a yearly plan or your first pay-as-you-go pages, includes ₹5,000 plus GST for training on the software, setting up the mobile app and a week of dedicated support. It is charged once per account, never on renewals, upgrades or later top-ups. The free trial stays free, and on Enterprise it is part of the agreed price.
 GST and invoicesPrices exclude 18% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice by email.
 Worked examples: how page billing works and how to pick a plan , and what a year costs for a school , a college or university and a coaching institute .
 
@@ -1976,10 +1989,13 @@ Request API access API pricing details
 
 ## Pricing questions
 How much does it cost? +
-Plans are yearly. Each one is a pool of pages, valid for 12 months, that any number of teachers can use: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ₹1 a page. There is no setup fee. Prices exclude 18% GST.
+Plans are yearly. Each one is a pool of pages, valid for 12 months, that any number of teachers can use: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ₹1 a page. Your first payment also includes a one-time setup and support charge of ₹5,000, never charged on renewals. Prices exclude 18% GST.
 
 Can we pay as we go, without a yearly plan? +
-Yes. Pay as you go is ₹1 a page with no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way do not expire. Prices exclude 18% GST.
+Yes. Pay as you go is ₹1 a page with no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way do not expire. Your first purchase also includes the one-time ₹5,000 setup and support charge; later purchases are just the pages. Prices exclude 18% GST.
+
+Is there a setup charge? +
+Yes, once. Every new account pays a one-time setup and support charge of ₹5,000 plus 18% GST with its first payment, whatever it buys: any yearly plan, or the first pay-as-you-go pages. It covers training on the software, setting up the mobile app and one week of dedicated support. It is never charged again: not on renewals, upgrades or later top-ups. For example, Starter's first year is ₹25,000 + ₹5,000 = ₹30,000 and each renewal is ₹25,000; a first pay-as-you-go purchase of 500 pages is ₹500 + ₹5,000 = ₹5,500, and the next 500 pages are ₹500. The free trial stays free with no card, and on Enterprise setup is part of the agreed price. Prices exclude GST.
 
 What is a copy, and how are pages counted? +
 You are charged for the pages actually checked, so a 7-page copy uses 7 pages. To picture what a plan covers we show a copy as 12 pages, front and back counted: 35,000 pages is about 2,900 copies, 1,00,000 pages is about 8,300 copies, 2,20,000 pages is about 18,300 copies, 4,00,000 pages is about 33,300 copies, 11,00,000 pages is about 91,600 copies. Your own copies may be shorter or longer. A long answer typed in an online test counts as 1 page.
@@ -2021,7 +2037,7 @@ Is the API priced differently? +
 The API counts in credits: 1 credit is 1 page, and a credit costs ₹1 in India (excluding GST) or $0.01 elsewhere. A handwritten PDF is charged 1 credit per page, blank pages included, because the API charges the pages it quotes at upload. A typed answer counts as 1 page (1 credit) for each non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
 
 How do we pay, and do we get a GST invoice? +
-Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. Prices on this site exclude 18% GST.
+Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. If you have a coupon code from our team, enter it at checkout; it applies to that payment. Prices on this site exclude 18% GST.
 
 Is there an Enterprise plan? +
 Yes, for 25,00,000 pages a year or more: from ₹10,00,000 a year, from ₹0.40 a page. The price is agreed with us, not bought online, so talk to us before your exam window.
@@ -2899,10 +2915,13 @@ Yes. Stop it from the progress screen; it halts within seconds and a stopped che
 
 ## Pricing
 How much does it cost? +
-Plans are yearly. Each one is a pool of pages, valid for 12 months, that any number of teachers can use: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ₹1 a page. There is no setup fee. Prices exclude 18% GST.
+Plans are yearly. Each one is a pool of pages, valid for 12 months, that any number of teachers can use: Starter ₹25,000 for 35,000 pages (₹0.71 a page); Basic ₹60,000 for 1,00,000 pages (₹0.60 a page); Growth ₹1,20,000 for 2,20,000 pages (₹0.55 a page); Pro ₹2,00,000 for 4,00,000 pages (₹0.50 a page); Scale ₹5,00,000 for 11,00,000 pages (₹0.45 a page). AI reports for each student and each class are included in every plan. Without a plan, pay as you go at ₹1 a page. Your first payment also includes a one-time setup and support charge of ₹5,000, never charged on renewals. Prices exclude 18% GST.
 
 Can we pay as we go, without a yearly plan? +
-Yes. Pay as you go is ₹1 a page with no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way do not expire. Prices exclude 18% GST.
+Yes. Pay as you go is ₹1 a page with no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way do not expire. Your first purchase also includes the one-time ₹5,000 setup and support charge; later purchases are just the pages. Prices exclude 18% GST.
+
+Is there a setup charge? +
+Yes, once. Every new account pays a one-time setup and support charge of ₹5,000 plus 18% GST with its first payment, whatever it buys: any yearly plan, or the first pay-as-you-go pages. It covers training on the software, setting up the mobile app and one week of dedicated support. It is never charged again: not on renewals, upgrades or later top-ups. For example, Starter's first year is ₹25,000 + ₹5,000 = ₹30,000 and each renewal is ₹25,000; a first pay-as-you-go purchase of 500 pages is ₹500 + ₹5,000 = ₹5,500, and the next 500 pages are ₹500. The free trial stays free with no card, and on Enterprise setup is part of the agreed price. Prices exclude GST.
 
 What is a copy, and how are pages counted? +
 You are charged for the pages actually checked, so a 7-page copy uses 7 pages. To picture what a plan covers we show a copy as 12 pages, front and back counted: 35,000 pages is about 2,900 copies, 1,00,000 pages is about 8,300 copies, 2,20,000 pages is about 18,300 copies, 4,00,000 pages is about 33,300 copies, 11,00,000 pages is about 91,600 copies. Your own copies may be shorter or longer. A long answer typed in an online test counts as 1 page.
@@ -2944,7 +2963,7 @@ Is the API priced differently? +
 The API counts in credits: 1 credit is 1 page, and a credit costs ₹1 in India (excluding GST) or $0.01 elsewhere. A handwritten PDF is charged 1 credit per page, blank pages included, because the API charges the pages it quotes at upload. A typed answer counts as 1 page (1 credit) for each non-blank long answer, and objective answers are free. The price is fixed and quoted before grading; failed and cancelled copies are not charged, and re-evaluating a copy is charged again. Details at docs.evalezy.com/platform/pricing.
 
 How do we pay, and do we get a GST invoice? +
-Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. Prices on this site exclude 18% GST.
+Plans and pages are bought online in the app and paid through Razorpay: UPI, cards or net banking. You get a GST invoice. If you have a coupon code from our team, enter it at checkout; it applies to that payment. Prices on this site exclude 18% GST.
 
 Is there an Enterprise plan? +
 Yes, for 25,00,000 pages a year or more: from ₹10,00,000 a year, from ₹0.40 a page. The price is agreed with us, not bought online, so talk to us before your exam window.
@@ -4704,7 +4723,7 @@ In Acadine's teacher guide, admins upload the sheets, AI evaluates them within 2
 Acadine's homepage claims 98%+ accuracy, benchmarked against faculty. Evalezy publishes no accuracy percentage. Instead we published one maths copy checked by a teacher and by Evalezy, page by page: Evalezy caught 2 slips the teacher ticked and misread 5 answers the teacher got right. That is why our marks wait for a teacher. Ask any vendor, us included, to check a batch your teachers have already marked.
 
 ## Price
-Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages, and pay as you go at ₹1 a page (excluding GST), with no setup fee, and nothing for failed, stopped or unreadable copies.
+Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages, and pay as you go at ₹1 a page (excluding GST), with nothing for failed, stopped or unreadable copies. The first payment also includes a one-time setup and support charge of ₹5,000.
 
 What most AI graders returnQ | Score | Remark |
 
@@ -5463,7 +5482,7 @@ The five: Acadine (an institute suite for coaching and schools, claiming 200+ in
 ## Price compared
 Published prices, read 30 November 2026. Evalezy figures are from evalezy.com/pricing.Tool | How it charges | Published price | Free trial or pilot | GST |
 
-Evalezy | Yearly pool of pages, or pay as you go by the page checked | ₹25,000 a year for 35,000 pages (₹0.71 a page), down to ₹0.45 a page on larger plans; ₹1 a page with no yearly fee | 7 days, 60 pages, no card | Excluded (18%) |
+Evalezy | Yearly pool of pages, or pay as you go by the page checked | ₹25,000 a year for 35,000 pages (₹0.71 a page), down to ₹0.45 a page on larger plans; ₹1 a page with no yearly fee; a one-time ₹5,000 setup and support charge with the first payment | 7 days, 60 pages, no card | Excluded (18%) |
 EddyOwl | Flat licence per institution, capped by teachers and students | ₹5,000 a month (5 instructors, 150 students); ₹15,000 a month or ₹1,50,000 a year (25 instructors, 1,000 students); Enterprise custom | Yes: 14 days (pricing page) or 30 days (institutions page) | Not stated |
 Eklavvya | Annual subscription in exam credits; AI evaluation is an Enterprise feature | Not published for AI evaluation (the free plan of 25 exam credits has none) | Pilot of 100 papers free (coaching page) | Not stated |
 Acadine | Subscription agreed per institution | Not published; book a demo | Not published | Not stated |
@@ -5635,7 +5654,7 @@ For a school of 1,000 students writing about 250 pages each a year, Evalezy cost
 
 ## How AI copy checking is priced for a school
 Evalezy charges for the pages it actually checks. A blank page, such as an unused back sheet, is not counted. Failed, stopped and unreadable copies are free, and so are teacher edits. A re-check is a fresh check and is charged again.
-There are two ways to buy pages. A yearly plan is a pool of pages valid for 12 months, for any number of teachers, with AI reports for every student and class included. Pay as you go is ₹1 a page with no yearly fee, bought 500 pages or more at a time. All prices in this guide exclude 18% GST.
+There are two ways to buy pages. A yearly plan is a pool of pages valid for 12 months, for any number of teachers, with AI reports for every student and class included. Pay as you go is ₹1 a page with no yearly fee, bought 500 pages or more at a time. All prices in this guide exclude 18% GST. Yearly figures leave out the one-time ₹5,000 setup and support charge that comes with your first payment and is not charged on renewals.
 Evalezy yearly plans, for any number of teachers.Plan | Price a year | Pages | Per page | About (12-page copies) |
 
 Starter | ₹25,000 | 35,000 | ₹0.71 | 2,900 copies |
@@ -5740,7 +5759,7 @@ Are blank pages and unreadable copies charged? +
 No. Blank pages are not counted, and failed, stopped and unreadable copies are free. Reading names and matching copies to students is free, and so are teacher edits. A re-check is a fresh check and is charged again.
 
 Is GST extra? +
-Yes. Prices exclude 18% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice. There is no setup fee.
+Yes. Prices exclude 18% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice. Your first payment also includes a one-time setup and support charge of ₹5,000, not charged on renewals.
 
 Does AI checking mean the school needs fewer teachers? +
 No. Evalezy never publishes a result: marks land as a draft and a teacher reviews, edits and releases them. What changes is where the teacher’s time goes: less first-pass marking, more reviewing and teaching.
@@ -5811,7 +5830,7 @@ End-semester script | 2 semesters × 5 papers = 10 | 24 | 240 |
 Internal or mid-semester test | 2 semesters × 5 papers = 10 | 8 | 80 |
 A year | 20 copies | | 320 pages |
 
-Only written pages count. Answer booklets often have 32 pages or more, but Evalezy does not charge for blank pages, so a student who writes 18 pages costs 18 pages. Prices in this guide exclude 18% GST.
+Only written pages count. Answer booklets often have 32 pages or more, but Evalezy does not charge for blank pages, so a student who writes 18 pages costs 18 pages. Prices in this guide exclude 18% GST. Yearly figures leave out the one-time ₹5,000 setup and support charge that comes with your first payment and is not charged on renewals.
 
 ## AI checking cost for a college of 3,000 students
 Bought the cheapest way, as the pricing-page calculator does it. Excludes GST.Case | Pages a year | Cheapest way to buy | Cost a year | Per student a year | Per 24-page script |
@@ -5940,7 +5959,7 @@ By the Evalezy team · 30 November 2026· 7 min read
 For a coaching institute, checking is a weekly cost, not a yearly one. Every test that goes unchecked for a week is a test students cannot learn from, and every copy checked by hand is faculty time not spent teaching. This guide works out what AI checking costs per test and per student for three kinds of institutes, and compares it with faculty time and paid checkers. Every assumption is written down so you can replace it with your own.
 
 ## Cost of checking a test, per student
-Evalezy charges for the pages it checks. Blank pages are not counted, and failed, stopped and unreadable copies are free. You can pay as you go at ₹1 a page, bought 500 pages or more at a time with no yearly fee, or buy a yearly plan: a pool of pages for any number of teachers, at a lower price a page. Prices in this guide exclude 18% GST.
+Evalezy charges for the pages it checks. Blank pages are not counted, and failed, stopped and unreadable copies are free. You can pay as you go at ₹1 a page, bought 500 pages or more at a time with no yearly fee, or buy a yearly plan: a pool of pages for any number of teachers, at a lower price a page. Prices in this guide exclude 18% GST. Yearly figures leave out the one-time ₹5,000 setup and support charge that comes with your first payment and is not charged on renewals.
 Cost of checking one copy. Pages are our assumptions for each format.Copy | Written pages | Pay as you go | Starter (₹0.71 a page) | Basic (₹0.60 a page) | Growth (₹0.55 a page) | Pro (₹0.50 a page) | Scale (₹0.45 a page) |
 
 Daily answer-writing sheet | 4 | ₹4 | ₹2.86 | ₹2.40 | ₹2.18 | ₹2 | ₹1.82 |
@@ -6277,7 +6296,7 @@ Why it is simpler:
 - Pages you did not write on are not charged. Blank pages are not counted.
 
 ## How to buy
-Plans and pay-as-you-go pages are bought online in the Evalezy app: choose a plan, create your account (or log in), and pay through Razorpay by UPI, card or net banking. You get a GST invoice, and there is no setup fee.
+Plans and pay-as-you-go pages are bought online in the Evalezy app: choose a plan, create your account (or log in), and pay through Razorpay by UPI, card or net banking. You get a GST invoice. Since 4 December 2026 your first payment also includes a one-time setup and support charge of ₹5,000 plus GST: training on the software, setting up the mobile app and a week of dedicated support. It is not charged on renewals, upgrades or later top-ups.
 Buy Starter Buy Basic Buy Growth Buy Pro Buy Scale
 Not sure which plan?
 Start with the free trial : 7 days, 60 free pages (about 5 copies), 1 teacher, no card. When it ends, uploads stop and your reports stay for 30 days. Then put your own numbers into the calculator on the pricing page . Enterprise and OnSite are agreed on a call: book a demo .
@@ -6358,7 +6377,7 @@ By the Evalezy team · 30 November 2026· 7 min read
 - Below 25,000 pages a year, pay as you go is cheapest; above that, a plan is. The calculator on the pricing page does the sum for you.
 - Running short? Add pages at your plan’s price + 15%, or upgrade and pay only the difference. Up to 20% of unused plan pages carry over when you renew.
 
-AI copy checking can be priced by the copy, the student, the teacher or the month. Evalezy prices by the page, and since its new pricing on 30 November 2026 every plan is a yearly pool of pages. This guide explains what counts as a page, what one answer copy costs, and how to work out which plan fits your institute. All prices exclude 18% GST.
+AI copy checking can be priced by the copy, the student, the teacher or the month. Evalezy prices by the page, and since its new pricing on 30 November 2026 every plan is a yearly pool of pages. This guide explains what counts as a page, what one answer copy costs, and how to work out which plan fits your institute. All prices exclude 18% GST. Your first payment, whatever you buy, also includes a one-time setup and support charge of ₹5,000 (training, mobile app setup and a week of dedicated support); it is not charged on renewals, upgrades or later top-ups, and it does not change the price of a page.
 
 ## What counts as a page
 
@@ -7881,7 +7900,7 @@ Scale | 11,00,000 | ₹0.45 | ₹5,00,000 |
 Enterprise | 25,00,000+ | From ₹0.40 | From ₹10,00,000: talk to us |
 Pay as you go | Any number, from 500 | ₹1 | No yearly fee |
 
-You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free. On the trial and on pay as you go, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages; on a yearly plan they are included.
+You are charged for the pages actually checked, and blank pages are not counted. Your first payment, whether a plan or your first pages, also includes a one-time setup and support charge of ₹5,000 (training, mobile app setup and a week of dedicated support); the trial itself is free. Failed and unreadable copies are free. On the trial and on pay as you go, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages; on a yearly plan they are included.
 Check your own copies free for 7 days
 No card needed. 1 teacher, 60 free pages.
 

@@ -11,6 +11,7 @@ import {
   PLANS,
   PLAN_MONTHS,
   ROLLOVER_PERCENT,
+  SETUP_FEE_INR,
   TOP_UP_MARKUP_PERCENT,
   TRIAL_CREDITS,
   TRIAL_DAYS,
@@ -217,7 +218,8 @@ export default function Page() {
       <h2 id="buy">How to buy</h2>
       <p>
         Plans and pay-as-you-go pages are bought online in the Evalezy app: choose a plan, create your account (or log in), and pay
-        through Razorpay by UPI, card or net banking. You get a GST invoice, and there is no setup fee.
+        through Razorpay by UPI, card or net banking. You get a GST invoice.
+        {SETUP_FEE_INR > 0 && ` Since 4 December 2026 your first payment also includes a one-time setup and support charge of ${inr(SETUP_FEE_INR)} plus GST: training on the software, setting up the mobile app and a week of dedicated support. It is not charged on renewals, upgrades or later top-ups.`}
       </p>
       <div className="!mt-5 flex flex-wrap gap-2">
         {PLANS.map((p) => (

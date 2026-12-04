@@ -86,6 +86,14 @@ export const perPageText = (rupees: number): string => {
 };
 export const PLAN_MONTHS: number = trialOffer.plan_validity_months;
 export const EXTRA_CREDIT_INR: number = trialOffer.extra_credit_price_inr;
+/**
+ * One-time setup and support charge (owner, 4 Dec 2026), in rupees before GST: training, mobile app setup and a
+ * week of dedicated support. Charged once per account with the first payment (any yearly plan or the first
+ * pay-as-you-go pages), never on renewals, upgrades or later top-ups. The free trial stays free; Enterprise has
+ * it in the agreed price. From the offer API's setup_fee_inr (null there = none, 0 here); 5,000 if the key is missing.
+ */
+const setupFee = (trialOffer as { setup_fee_inr?: number | null }).setup_fee_inr;
+export const SETUP_FEE_INR: number = setupFee === undefined ? 5000 : setupFee ?? 0;
 /** "year" for 12 months, else "N months". */
 export const planPeriod = (months: number = PLAN_MONTHS) => (months === 12 ? "year" : months === 1 ? "month" : `${months} months`);
 export const cheapestPlan = (plans: Plan[] = PLANS) => plans.reduce((a, b) => (b.price_inr < a.price_inr ? b : a), plans[0]);

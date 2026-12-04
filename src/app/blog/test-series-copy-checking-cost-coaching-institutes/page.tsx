@@ -1,7 +1,7 @@
 import { BlogShell, postMetadata, Callout, Table, WhereEvalezyFits, Sources } from "@/components/BlogShell";
 import Link from "next/link";
 import { EXTRA_CREDIT_INR, GST_PERCENT, MIN_TOP_UP_PAGES, TOP_UP_MARKUP_PERCENT, perPage } from "@/lib/site";
-import { POOL_PLANS, approx, buyText, cheapestWay, inr, num, paise } from "@/lib/costGuide";
+import { POOL_PLANS, approx, buyText, cheapestWay, inr, num, paise, setupNote } from "@/lib/costGuide";
 
 const SLUG = "test-series-copy-checking-cost-coaching-institutes";
 export const metadata = postMetadata(SLUG);
@@ -96,7 +96,7 @@ export default function Page() {
         Evalezy charges for the pages it checks. Blank pages are not counted, and failed, stopped and unreadable copies
         are free. You can pay as you go at ₹{EXTRA_CREDIT_INR} a page, bought {num(MIN_TOP_UP_PAGES)} pages or more at a
         time with no yearly fee, or buy a yearly plan: a pool of pages for any number of teachers, at a lower price a
-        page. Prices in this guide exclude {GST_PERCENT}% GST.
+        page. Prices in this guide exclude {GST_PERCENT}% GST.{setupNote}
       </p>
       <Table
         head={["Copy", "Written pages", "Pay as you go", ...POOL_PLANS.map((p) => `${p.name} (${paise(perPage(p))} a page)`)]}

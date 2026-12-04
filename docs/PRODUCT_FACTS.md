@@ -74,7 +74,7 @@ prices exclude 18% GST.
 - **Enterprise:** from ₹10,00,000 a year for 25,00,000+ pages, from ₹0.40 a page. Agreed with us ("talk to us"),
   never bought online.
 - **Pay as you go:** ₹1 a page, no yearly fee. Buy any number of pages from 500 (₹500) upward. Pages bought this way
-  do not expire.
+  do not expire. The first purchase includes the one-time ₹5,000 setup and support charge (below).
 - **What is charged:** the pages actually checked. Blank pages are not counted (dashboard and app). A typed long
   answer in the dashboard counts as 1 page.
 - **A "copy" is 12 pages** (front and back counted), only to picture what a plan covers, e.g. 35,000 pages ≈ 2,900
@@ -87,7 +87,18 @@ prices exclude 18% GST.
   a fresh check). Teacher edits are free.
 - **No plan limits teachers.** Never write "for one teacher", "up to 15 teachers" or "more than 15 teachers".
 - **How it is bought:** plans and pages are bought online in the app, paid through Razorpay (UPI, cards, net
-  banking), with a GST invoice. No setup fee.
+  banking), with a GST invoice. If the team gave you a coupon code, it is entered at checkout and applies to that
+  payment (never promise a specific discount on the site).
+- **One-time setup and support charge (owner, 4 Dec 2026): ₹5,000 + 18% GST**, on every new account's FIRST payment,
+  whatever it buys: any yearly plan, or the first pay-as-you-go pages. It covers training on the software, setting
+  up the mobile app and one week of dedicated support. Charged once per account: never on renewals, upgrades or
+  later top-ups. The free trial stays free (no card); the charge comes with the first payment. Enterprise: setup is
+  part of the agreed price. It is separate from the OnSite kit (the kit's setup is the printer's). Examples, before
+  GST: Starter first year ₹25,000 + ₹5,000 = ₹30,000, renewal ₹25,000; first pay-as-you-go purchase of 500 pages
+  ₹500 + ₹5,000 = ₹5,500, the next 500 pages ₹500. Never write "no setup fee". The amount comes from the offer API's
+  `setup_fee_inr` (null = none) → `trialOffer.json` → `SETUP_FEE_INR` in `src/lib/site.ts` (`offer.setup` live);
+  show it from there, never a hard-coded 5,000. The /pricing/ calculator shows "First year: plan + setup" and "Each
+  year after: plan only"; the cheapest option and the saving against pay as you go are compared without it.
 - **Free trial: 7 days, 60 free pages (about 5 copies), 1 teacher, no card.** Sign-up with Google, or email with OTP
   plus username and password. After it ends uploads stop and reports stay for 30 days (owner, 4 Nov 2026,
   `Self_Signup_Flow_Plan`).
@@ -100,7 +111,7 @@ prices exclude 18% GST.
   teacher review, release emails). **(owner — confirm)**
 - **Words:** say "pages" (and "copies" where it helps). Do not say "AI credits" or "credits" in customer-facing copy,
   except on the API pages and sections, where the API's unit is still a credit (see "API" below).
-- **Where the numbers live:** plans, plan months, the pay-as-you-go price, trial days and trial pages are set on the
+- **Where the numbers live:** plans, plan months, the pay-as-you-go price, the setup charge, trial days and trial pages are set on the
   health dashboard (Products → Evalezy → Pricing and Trial) and read by the site at build (`scripts/trial-offer.mjs`
   → `src/content/trialOffer.json`, llms.txt) and live on the pricing cards, calculators and nav. The rules that are
   not on the health dashboard are constants in `src/lib/site.ts`: `PAGES_PER_COPY` (12), `TOP_UP_MARKUP_PERCENT`

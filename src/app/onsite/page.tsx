@@ -6,7 +6,7 @@ import { DemoForm } from "@/components/DemoForm";
 import { FaqList } from "@/components/ui";
 import { PenUnderline, TickList } from "@/components/Pen";
 import { JsonLd } from "@/components/JsonLd";
-import { ONSITE, PLANS, SITE, cheapestPlan, copiesFor, perPage, perPageText, planPeriod } from "@/lib/site";
+import { ONSITE, PLANS, SETUP_FEE_INR, SITE, cheapestPlan, copiesFor, perPage, perPageText, planPeriod } from "@/lib/site";
 
 const PATH = "/onsite/";
 export const metadata = pageMetadata(PATH);
@@ -19,6 +19,8 @@ const visitPack = `${ONSITE.visit_pack.days} days for ${inr(ONSITE.visit_pack.pr
 const starter = cheapestPlan();
 const includedIn = PLANS.filter((p) => ONSITE.kit_included_in.includes(p.key)).map((p) => p.name);
 const includedText = [...includedIn, "Enterprise"].join(" and ");
+/** The account's one-time software setup and support charge: separate from the kit, paid with the first plan payment. */
+const setup = inr(SETUP_FEE_INR);
 
 const STEPS = [
   { icon: ScanLine, t: "Scan", b: "Scan each student's copy on the OnSite printer, one PDF per student." },
@@ -27,7 +29,7 @@ const STEPS = [
   { icon: Printer, t: "Print", b: "Download the checked copies and print them on the same printer: the student's own copy with ticks, crosses, notes and the total circled." },
 ];
 
-/** What a school pays in its first year and after: a plan plus the kit, once. */
+/** What a school pays in its first year and after: a plan plus the kit and the account's setup charge, once. */
 const FIRST_YEAR = PLANS.filter((p) => !ONSITE.kit_included_in.includes(p.key)).slice(0, 3);
 
 const WHY = [
@@ -39,6 +41,9 @@ const WHY = [
 const FAQS = [
   { q: "What is Evalezy OnSite?", a: `An add-on to any Evalezy plan: an all-in-one printer for your school, set up for you. Teachers scan the answer sheets on the printer, Evalezy checks them, and the checked copies are printed on the same printer. The kit costs ${kit} once, plus 18% GST, with online support. It is included with ${includedText}.` },
   { q: "Do we need a plan as well?", a: `Yes. OnSite is the printer and its setup; the checking uses the pages of your Evalezy plan. Plans start at ${inr(starter.price_inr)} a ${planPeriod()} for ${num(starter.credits)} pages, about ${num(copiesFor(starter.credits))} copies.` },
+  ...(SETUP_FEE_INR > 0
+    ? [{ q: "Is the kit the same as the setup and support charge?", a: `No. The kit's setup is for the printer. Every new Evalezy account also pays a one-time software setup and support charge of ${setup} plus GST with its first payment: training on the software, setting up the mobile app and a week of dedicated support. It is charged once, not on renewals, and the kit does not include or replace it.` }]
+    : []),
   { q: "Does the checking happen on the printer, without internet?", a: "No. The printer scans and prints at your school; the checking runs on Evalezy online, the same as on every plan, so you need an internet connection. Evalezy is not installed on your own servers." },
   { q: "Do copies scanned on the printer cost more?", a: "No. A copy scanned on the printer uses the same pages from your plan as a copy scanned with the phone app: one page for each page checked. Blank pages are not counted, and failed, stopped and unreadable copies are not charged." },
   { q: "How do the scanned copies get into Evalezy?", a: "Scan each student's copy as its own PDF and upload the PDFs in Evalezy, up to 200 at a time and up to 60 MB each. Evalezy reads the name and roll number on page one and matches each copy to your class list; a copy it cannot match waits for you to pick the student." },
@@ -124,7 +129,7 @@ export default function Page() {
               className="mt-6"
               items={[
                 "An all-in-one printer that scans and prints, for your school",
-                "Setup and online support from our team",
+                "Printer setup and online support from our team",
                 "Copies scanned on it use your plan's pages: nothing extra per page",
                 "Question paper import, AI marking schemes and name matching",
                 "Teacher review and release, and result emails with the checked copy",
@@ -142,7 +147,7 @@ export default function Page() {
                   <tr>
                     <th className="px-5 py-3 font-semibold">Plan</th>
                     <th className="px-5 py-3 font-semibold">Pages a {planPeriod()}</th>
-                    <th className="px-5 py-3 font-semibold">First year, with the kit</th>
+                    <th className="px-5 py-3 font-semibold">First year, with the kit{SETUP_FEE_INR > 0 ? " and setup" : ""}</th>
                     <th className="px-5 py-3 font-semibold">Each year after</th>
                   </tr>
                 </thead>
@@ -151,7 +156,7 @@ export default function Page() {
                     <tr key={p.key} className="border-t border-line">
                       <td className="px-5 py-3.5 text-slate-700">{p.name}</td>
                       <td className="px-5 py-3.5 font-mono text-sm">{num(p.credits)}</td>
-                      <td className="px-5 py-3.5 font-mono text-sm font-semibold text-ink">{inr(p.price_inr + ONSITE.kit_inr)}</td>
+                      <td className="px-5 py-3.5 font-mono text-sm font-semibold text-ink">{inr(p.price_inr + ONSITE.kit_inr + SETUP_FEE_INR)}</td>
                       <td className="px-5 py-3.5 font-mono text-sm">{inr(p.price_inr)}</td>
                     </tr>
                   ))}
@@ -159,7 +164,8 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-3 text-xs text-slate-500">
-              Before GST. The kit is paid once; the plan renews each {planPeriod()}. On {starter.name} a page costs {perPageText(perPage(starter))}.
+              Before GST. The kit is paid once; the plan renews each {planPeriod()}.
+              {SETUP_FEE_INR > 0 && ` The first year also includes the account's one-time ${setup} software setup and support charge (training, mobile app setup and a week of support), which is separate from the kit.`} On {starter.name} a page costs {perPageText(perPage(starter))}.
             </p>
           </div>
         </div>

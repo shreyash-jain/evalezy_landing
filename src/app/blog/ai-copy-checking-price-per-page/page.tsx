@@ -11,6 +11,7 @@ import {
   PLANS,
   PLAN_MONTHS,
   ROLLOVER_PERCENT,
+  SETUP_FEE_INR,
   TOP_UP_MARKUP_PERCENT,
   TRIAL_CREDITS,
   TRIAL_DAYS,
@@ -155,6 +156,7 @@ export default function Page() {
         its <Link href={ANNOUNCEMENT}>new pricing on 30 November 2026</Link> every plan is a yearly pool of pages. This guide
         explains what counts as a page, what one answer copy costs, and how to work out which plan fits your institute. All
         prices exclude {GST_PERCENT}% GST.
+        {SETUP_FEE_INR > 0 && ` Your first payment, whatever you buy, also includes a one-time setup and support charge of ₹${SETUP_FEE_INR.toLocaleString("en-IN")} (training, mobile app setup and a week of dedicated support); it is not charged on renewals, upgrades or later top-ups, and it does not change the price of a page.`}
       </p>
 
       <h2 id="page">What counts as a page</h2>

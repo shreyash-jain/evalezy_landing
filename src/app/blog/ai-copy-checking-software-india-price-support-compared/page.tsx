@@ -11,6 +11,7 @@ import {
   PAGES_PER_STUDENT,
   PLANS,
   SALES_EMAIL,
+  SETUP_FEE_INR,
   TOP_UP_MARKUP_PERCENT,
   TRIAL_CREDITS,
   TRIAL_DAYS,
@@ -144,7 +145,7 @@ export default function Page() {
         caption="Published prices, read 30 November 2026. Evalezy figures are from evalezy.com/pricing."
         head={["Tool", "How it charges", "Published price", "Free trial or pilot", "GST"]}
         rows={[
-          ["Evalezy", "Yearly pool of pages, or pay as you go by the page checked", `${inr(starter.price_inr)} a year for ${num(starter.credits)} pages (${perPageText(perPage(starter))} a page), down to ${perPageText(lowest)} a page on larger plans; ${payg} a page with no yearly fee`, `${TRIAL_DAYS} days, ${TRIAL_CREDITS} pages, no card`, `Excluded (${GST_PERCENT}%)`],
+          ["Evalezy", "Yearly pool of pages, or pay as you go by the page checked", `${inr(starter.price_inr)} a year for ${num(starter.credits)} pages (${perPageText(perPage(starter))} a page), down to ${perPageText(lowest)} a page on larger plans; ${payg} a page with no yearly fee${SETUP_FEE_INR > 0 ? `; a one-time ${inr(SETUP_FEE_INR)} setup and support charge with the first payment` : ""}`, `${TRIAL_DAYS} days, ${TRIAL_CREDITS} pages, no card`, `Excluded (${GST_PERCENT}%)`],
           ["EddyOwl", "Flat licence per institution, capped by teachers and students", "₹5,000 a month (5 instructors, 150 students); ₹15,000 a month or ₹1,50,000 a year (25 instructors, 1,000 students); Enterprise custom", "Yes: 14 days (pricing page) or 30 days (institutions page)", "Not stated"],
           ["Eklavvya", "Annual subscription in exam credits; AI evaluation is an Enterprise feature", "Not published for AI evaluation (the free plan of 25 exam credits has none)", "Pilot of 100 papers free (coaching page)", "Not stated"],
           ["Acadine", "Subscription agreed per institution", "Not published; book a demo", "Not published", "Not stated"],

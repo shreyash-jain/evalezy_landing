@@ -1,5 +1,6 @@
 import type { Comparison } from "./types";
 import { ALL_CAPS, CAP_LABELS, VENDORS, formatEntryPrice, type Vendor } from "@/app/research/data/landscape";
+import { SETUP_FEE_INR } from "@/lib/site";
 
 /**
  * COMPARISONS: against approaches (checking by hand, OSM, a general chatbot).
@@ -214,7 +215,7 @@ export const VENDOR_COMPARISONS: Comparison[] = [
       { heading: "The difference in one line", text: "Acadine is an institute operating system with AI checking inside it. Evalezy is a copy-checking engine: it does not schedule your lectures, but it documents 12 of the 14 checking capabilities in our research to Acadine's 8, and it plugs into the Vacademy platform or your own system through the API." },
       { heading: "Who releases the marks", text: "In Acadine's teacher guide, admins upload the sheets, AI evaluates them within 24 hours and results are published to students automatically; students can then challenge a grade. In Evalezy every AI mark lands as a draft, the teacher reviews the reasons per question, edits what they disagree with and presses Release Result. A teacher's edit is never overwritten by a later AI run." },
       { heading: "Accuracy claims", text: "Acadine's homepage claims 98%+ accuracy, benchmarked against faculty. Evalezy publishes no accuracy percentage. Instead we published one maths copy checked by a teacher and by Evalezy, page by page: Evalezy caught 2 slips the teacher ticked and misread 5 answers the teacher got right. That is why our marks wait for a teacher. Ask any vendor, us included, to check a batch your teachers have already marked." },
-      { heading: "Price", text: "Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages, and pay as you go at ₹1 a page (excluding GST), with no setup fee, and nothing for failed, stopped or unreadable copies." },
+      { heading: "Price", text: `Acadine does not publish prices; you book a demo. Evalezy publishes yearly plans of pages, from ₹25,000 for 35,000 pages, and pay as you go at ₹1 a page (excluding GST), with nothing for failed, stopped or unreadable copies.${SETUP_FEE_INR > 0 ? ` The first payment also includes a one-time setup and support charge of ₹${SETUP_FEE_INR.toLocaleString("en-IN")}.` : ""}` },
     ],
     faqs: [
       { q: "Is Evalezy an Acadine alternative?", a: "For checking handwritten answer sheets in English, yes: Evalezy marks every answer against a scheme per question, returns the student's own copy checked in red pen, matches copies to students by name and roll number and keeps the teacher in charge of release, with published prices. If you want one suite for question papers, OMR, online tests, analytics and a branded app, or need Hindi answers checked, Acadine covers more of that today." },

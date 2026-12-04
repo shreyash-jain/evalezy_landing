@@ -7,13 +7,14 @@ import {
   ONSITE,
   PAGES_PER_COPY,
   ROLLOVER_PERCENT,
+  SETUP_FEE_INR,
   TOP_UP_MARKUP_PERCENT,
   TRIAL_CREDITS,
   TRIAL_DAYS,
   copiesFor,
   perPage,
 } from "@/lib/site";
-import { POOL_PLANS, approx, buyText, cheapestWay, effectivePerPage, inr, num, paise } from "@/lib/costGuide";
+import { POOL_PLANS, approx, buyText, cheapestWay, effectivePerPage, inr, num, paise, setupNote } from "@/lib/costGuide";
 
 const SLUG = "ai-copy-checking-cost-for-schools";
 export const metadata = postMetadata(SLUG);
@@ -108,7 +109,7 @@ export default function Page() {
         },
         {
           q: "Is GST extra?",
-          a: `Yes. Prices exclude ${GST_PERCENT}% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice. There is no setup fee.`,
+          a: `Yes. Prices exclude ${GST_PERCENT}% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice.${SETUP_FEE_INR > 0 ? ` Your first payment also includes a one-time setup and support charge of ${inr(SETUP_FEE_INR)}, not charged on renewals.` : ""}`,
         },
         {
           q: "Does AI checking mean the school needs fewer teachers?",
@@ -142,7 +143,7 @@ export default function Page() {
         There are two ways to buy pages. A <strong>yearly plan</strong> is a pool of pages valid for 12 months, for any
         number of teachers, with AI reports for every student and class included. <strong>Pay as you go</strong> is ₹
         {EXTRA_CREDIT_INR} a page with no yearly fee, bought {num(MIN_TOP_UP_PAGES)} pages or more at a time. All prices in
-        this guide exclude {GST_PERCENT}% GST.
+        this guide exclude {GST_PERCENT}% GST.{setupNote}
       </p>
       <Table
         head={["Plan", "Price a year", "Pages", "Per page", `About (${PAGES_PER_COPY}-page copies)`]}

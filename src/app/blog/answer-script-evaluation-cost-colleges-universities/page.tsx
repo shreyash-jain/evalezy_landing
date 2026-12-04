@@ -1,7 +1,7 @@
 import { BlogShell, postMetadata, Callout, Table, WhereEvalezyFits, Sources } from "@/components/BlogShell";
 import Link from "next/link";
 import { ENTERPRISE, EXTRA_CREDIT_INR, GST_PERCENT, ONSITE, ROLLOVER_PERCENT, TOP_UP_MARKUP_PERCENT, perPage } from "@/lib/site";
-import { POOL_PLANS, approx, buyText, cheapestWay, effectivePerPage, inr, num, paise } from "@/lib/costGuide";
+import { POOL_PLANS, approx, buyText, cheapestWay, effectivePerPage, inr, num, paise, setupNote } from "@/lib/costGuide";
 
 const SLUG = "answer-script-evaluation-cost-colleges-universities";
 export const metadata = postMetadata(SLUG);
@@ -127,7 +127,7 @@ export default function Page() {
       />
       <p>
         Only written pages count. Answer booklets often have 32 pages or more, but Evalezy does not charge for blank pages,
-        so a student who writes 18 pages costs 18 pages. Prices in this guide exclude {GST_PERCENT}% GST.
+        so a student who writes 18 pages costs 18 pages. Prices in this guide exclude {GST_PERCENT}% GST.{setupNote}
       </p>
 
       <h2 id="college">AI checking cost for a college of 3,000 students</h2>

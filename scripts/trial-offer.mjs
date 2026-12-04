@@ -33,6 +33,9 @@ try {
   }
   if (isCount(o.plan_validity_months) && o.plan_validity_months > 0) next.plan_validity_months = o.plan_validity_months;
   if (typeof o.extra_credit_price_inr === "number" && o.extra_credit_price_inr >= 0) next.extra_credit_price_inr = o.extra_credit_price_inr;
+  // One-time setup and support charge on the first payment: whole rupees, or null when there is none.
+  // A missing key (an API from before 4 Dec 2026) keeps the file's value.
+  if (o.setup_fee_inr === null || (Number.isInteger(o.setup_fee_inr) && o.setup_fee_inr >= 0 && o.setup_fee_inr <= 1000000)) next.setup_fee_inr = o.setup_fee_inr;
   source = "health dashboard (offer API)";
 } catch (e) {
   // Offer API not live yet: trial days still come from the sign-up config.
@@ -57,10 +60,13 @@ const planText = next.plans
   .map((p) => `${p.name} ${rs(p.price_inr)} a ${period} for ${p.credits.toLocaleString("en-IN")} pages (${perPage(p)}${p.users == null ? "" : p.users === 1 ? ", 1 user" : `, ${p.users} users`})`)
   .join(", ");
 const payg = `pay as you go ${rs(next.extra_credit_price_inr)} a page with no yearly fee`;
-const priceSentence = `Price: yearly plans that include a pool of pages: ${planText}; ${payg}; you are charged for the pages actually checked, blank pages are not counted, and failed, stopped and unreadable copies are free; prices exclude 18% GST; ${next.trial_days}-day free trial without a card (1 teacher, ${next.demo_credits} free pages) at https://evalezy.vacademy.io/signup/start.`;
+const setup = next.setup_fee_inr > 0
+  ? `the first payment (any yearly plan or the first pay-as-you-go pages) also carries a one-time setup and support charge of ${rs(next.setup_fee_inr)} (training, mobile app setup and a week of dedicated support), never charged on renewals, upgrades or later top-ups`
+  : "";
+const priceSentence = `Price: yearly plans that include a pool of pages: ${planText}; ${payg};${setup ? ` ${setup};` : ""} you are charged for the pages actually checked, blank pages are not counted, and failed, stopped and unreadable copies are free; prices exclude 18% GST; ${next.trial_days}-day free trial without a card (1 teacher, ${next.demo_credits} free pages) at https://evalezy.vacademy.io/signup/start.`;
 const fixed = llms
   .replace(/Price: [^\n]*?signup\/start\./, priceSentence)
-  .replace(/^- \[Pricing\]\(https:\/\/evalezy\.com\/pricing\/\): .*$/m, `- [Pricing](https://evalezy.com/pricing/): ${planText}; ${payg}; ${next.trial_days}-day free trial`)
+  .replace(/^- \[Pricing\]\(https:\/\/evalezy\.com\/pricing\/\): .*$/m, `- [Pricing](https://evalezy.com/pricing/): ${planText}; ${payg};${next.setup_fee_inr > 0 ? ` one-time setup and support ${rs(next.setup_fee_inr)} + GST with the first payment;` : ""} ${next.trial_days}-day free trial`)
   .replace(/\b\d+-day (free )?trial/g, (_m, free) => `${next.trial_days}-day ${free ?? ""}trial`)
   .replace(/\b\d+ free (AI credits|pages)/g, `${next.demo_credits} free pages`);
 if (fixed !== llms) writeFileSync(LLMS, fixed);

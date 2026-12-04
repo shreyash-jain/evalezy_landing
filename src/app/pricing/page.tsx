@@ -16,6 +16,7 @@ import {
   PAGES_PER_STUDENT,
   PLANS,
   ROLLOVER_PERCENT,
+  SETUP_FEE_INR,
   SITE,
   TOP_UP_MARKUP_PERCENT,
   TRIAL_CREDITS,
@@ -41,6 +42,7 @@ const students = (pages: number, perStudent: number) => {
 };
 const lowestPerPage = Math.min(...PLANS.map(perPage));
 const payg = `₹${EXTRA_CREDIT_INR}`;
+const setup = inr(SETUP_FEE_INR);
 
 const RULES: [string, string][] = [
   ["You pay for pages checked", "A plan is a pool of pages. Each page of a copy that Evalezy checks takes one page from it; on a yearly plan nothing else is counted. On pay as you go and the free trial, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages."],
@@ -49,6 +51,12 @@ const RULES: [string, string][] = [
   ["Pages last 12 months", `A plan's pages are valid for a ${planPeriod()} from the day you pay. When you renew, up to ${ROLLOVER_PERCENT}% of the pages you did not use carry over.`],
   ["Need more pages mid-year?", `Add any number, from ${num(MIN_TOP_UP_PAGES)}, at your plan's own per-page price plus ${TOP_UP_MARKUP_PERCENT}%. Pages you add do not expire.`],
   ["Upgrade any time", "Move to a bigger plan during the year and pay only the difference."],
+  ...(SETUP_FEE_INR > 0
+    ? ([[
+        "One-time setup and support",
+        `Your first payment, whether a yearly plan or your first pay-as-you-go pages, includes ${setup} plus GST for training on the software, setting up the mobile app and a week of dedicated support. It is charged once per account, never on renewals, upgrades or later top-ups. The free trial stays free, and on Enterprise it is part of the agreed price.`,
+      ]] as [string, string][])
+    : []),
   ["GST and invoices", `Prices exclude ${GST_PERCENT}% GST. You pay online through Razorpay (UPI, cards, net banking) and get a GST invoice by email.`],
 ];
 
@@ -72,7 +80,7 @@ export default function Page() {
       path={PATH}
       eyebrow="Pricing"
       h1={<>Yearly plans from <PenCircle>{paise(lowestPerPage)}</PenCircle> a page. Or pay as you go at {payg}.</>}
-      lede={`Plans start at ${inr(cheapest.price_inr)} a ${planPeriod()} for ${num(cheapest.credits)} pages, about ${num(copiesFor(cheapest.credits))} copies. Every plan has any number of teachers and AI reports included. No plan? Pay ${payg} a page, with no yearly fee. Try it free for ${TRIAL_DAYS} days with ${TRIAL_CREDITS} pages, no card needed. Prices exclude ${GST_PERCENT}% GST.`}
+      lede={`Plans start at ${inr(cheapest.price_inr)} a ${planPeriod()} for ${num(cheapest.credits)} pages, about ${num(copiesFor(cheapest.credits))} copies. Every plan has any number of teachers and AI reports included. No plan? Pay ${payg} a page, with no yearly fee.${SETUP_FEE_INR > 0 ? ` Your first payment includes a one-time ${setup} setup and support charge.` : ""} Try it free for ${TRIAL_DAYS} days with ${TRIAL_CREDITS} pages, no card needed. Prices exclude ${GST_PERCENT}% GST.`}
       secondary={null}
       visual={
         <div className="ruled mx-auto flex max-w-md items-center gap-6 rounded-[1.75rem] border border-line p-6 pl-16 shadow-paper">
@@ -125,6 +133,17 @@ export default function Page() {
               availability: "https://schema.org/InStock",
               description: "An all-in-one printer that scans and prints, with setup, added once to any plan. Excludes GST.",
             },
+            ...(SETUP_FEE_INR > 0
+              ? [{
+                  "@type": "Offer",
+                  name: "One-time setup and support",
+                  price: String(SETUP_FEE_INR),
+                  priceCurrency: "INR",
+                  url: `${SITE}${PATH}`,
+                  availability: "https://schema.org/InStock",
+                  description: "Charged once per account with the first payment (any yearly plan or the first pay-as-you-go pages): training on the software, mobile app setup and a week of dedicated support. Not charged on renewals, upgrades or later top-ups. Excludes GST.",
+                }]
+              : []),
           ],
         }}
       />
@@ -185,13 +204,14 @@ export default function Page() {
           </div>
           <p className="mt-3 text-xs text-slate-500">
             Student figures are a guide for one year: a school student writes about {PAGES_PER_STUDENT.school} pages (25 copies of 10 pages), a college student about {PAGES_PER_STUDENT.college} (16 copies of 20 pages), a coaching student about {PAGES_PER_STUDENT.coaching} (40 tests of 8 pages). Prices exclude {GST_PERCENT}% GST.
+            {SETUP_FEE_INR > 0 && ` Prices in this table are for the pages only: your first payment also includes the one-time ${setup} setup and support charge (not charged on renewals; part of the agreed price on Enterprise).`}
           </p>
         </div>
       </section>
 
       <section className="wrap scroll-mt-24 py-16 md:py-20" id="calculator">
         <h2 className="h-section text-ink">Work out your cost</h2>
-        <p className="mt-3 max-w-3xl text-slate-600">Students × copies × pages gives the pages you need in a year. We then show the cheapest way to buy them.</p>
+        <p className="mt-3 max-w-3xl text-slate-600">Students × copies × pages gives the pages you need in a year. We then show the cheapest way to buy them{SETUP_FEE_INR > 0 ? ", and what the first year costs with the one-time setup charge" : ""}.</p>
         <div className="mt-8"><PlanCalculator /></div>
       </section>
 

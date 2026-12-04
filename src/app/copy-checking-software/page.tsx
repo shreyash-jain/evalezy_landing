@@ -4,7 +4,7 @@ import { PageShell, FeatureRow, pageMetadata } from "@/components/PageShell";
 import { CheckedCopyStack, ScoreTableVsCopy } from "@/components/Visuals";
 import { TickList } from "@/components/Pen";
 import { BEST_PATH } from "@/content/bestTools";
-import { EXTRA_CREDIT_INR, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, perPageText, planPeriod } from "@/lib/site";
+import { EXTRA_CREDIT_INR, SETUP_FEE_INR, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, perPageText, planPeriod } from "@/lib/site";
 
 /*
  * Landing page for the head terms teachers type: "copy checking software", "copy checking app",
@@ -108,7 +108,7 @@ export default function Page() {
           <div>
             <h2 className="h-section text-ink">What it costs</h2>
             <p className="mt-4 text-lg leading-relaxed text-slate-600">
-              Yearly plans start at ₹{cheapestPlan().price_inr.toLocaleString("en-IN")} a {planPeriod()} for {cheapestPlan().credits.toLocaleString("en-IN")} pages, for any number of teachers, or pay as you go at {perPageText(EXTRA_CREDIT_INR)} a page. Prices exclude GST. No setup fee, and a free {TRIAL_DAYS}-day trial with {TRIAL_CREDITS} pages, no card. You are charged for the pages actually checked: a class of 40
+              Yearly plans start at ₹{cheapestPlan().price_inr.toLocaleString("en-IN")} a {planPeriod()} for {cheapestPlan().credits.toLocaleString("en-IN")} pages, for any number of teachers, or pay as you go at {perPageText(EXTRA_CREDIT_INR)} a page. Prices exclude GST.{SETUP_FEE_INR > 0 && ` Your first payment includes a one-time ₹${SETUP_FEE_INR.toLocaleString("en-IN")} setup and support charge.`} There is a free {TRIAL_DAYS}-day trial with {TRIAL_CREDITS} pages, no card. You are charged for the pages actually checked: a class of 40
               copies of 8 pages each uses 320 pages. Blank pages are not counted. Failed, stopped and unreadable copies are free, and reading names is free.
             </p>
             <Link href="/pricing/" className="mt-6 inline-flex items-center gap-1 font-semibold text-pen-700">Full pricing <ArrowRight className="h-4 w-4" /></Link>

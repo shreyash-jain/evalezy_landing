@@ -1,7 +1,7 @@
 import { BlogShell, postMetadata, Callout, Steps, Table, WhereEvalezyFits } from "@/components/BlogShell";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { APP_STORE_URL, ENTERPRISE, EXTRA_CREDIT_INR, PLANS, PLAY_STORE_URL, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, copiesFor, perPage, perPageText, planPeriod, signupHref } from "@/lib/site";
+import { APP_STORE_URL, ENTERPRISE, EXTRA_CREDIT_INR, PLANS, PLAY_STORE_URL, SETUP_FEE_INR, TRIAL_CREDITS, TRIAL_DAYS, cheapestPlan, copiesFor, perPage, perPageText, planPeriod, signupHref } from "@/lib/site";
 
 const SLUG = "ai-copy-checking-free-trial-first-day";
 export const metadata = postMetadata(SLUG);
@@ -155,7 +155,7 @@ export default function Page() {
           ["Pay as you go", "Any number, from 500", perPageText(EXTRA_CREDIT_INR), "No yearly fee"],
         ]}
       />
-      <p>You are charged for the pages actually checked, and blank pages are not counted. No setup fee. Failed and unreadable copies are free. On the trial and on pay as you go, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages; on a yearly plan they are included.</p>
+      <p>You are charged for the pages actually checked, and blank pages are not counted.{SETUP_FEE_INR > 0 && ` Your first payment, whether a plan or your first pages, also includes a one-time setup and support charge of ${inr(SETUP_FEE_INR)} (training, mobile app setup and a week of dedicated support); the trial itself is free.`} Failed and unreadable copies are free. On the trial and on pay as you go, reading a question paper (a few pages, shown before it starts) and AI reports (10 pages for a class report) also use pages; on a yearly plan they are included.</p>
       <TrialCta label="Start free trial" />
 
       <WhereEvalezyFits>

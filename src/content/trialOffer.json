@@ -39,5 +39,6 @@
     }
   ],
   "plan_validity_months": 12,
-  "extra_credit_price_inr": 1
+  "extra_credit_price_inr": 1,
+  "setup_fee_inr": 5000
 }

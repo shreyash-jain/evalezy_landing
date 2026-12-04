@@ -263,10 +263,14 @@ export function PlanCalculator() {
     { key: "payg", name: "Pay as you go", plan: null as Plan | null, base: 0, extraPages: Math.max(need, need > 0 ? MIN_TOP_UP_PAGES : 0), extraRate: payg },
     ...offer.plans.filter(isPagePool).map((p) => ({ key: p.key, name: p.name, plan: p as Plan | null, base: p.price_inr, extraPages: Math.max(0, need - p.credits), extraRate: topUpPrice(p, payg) })),
   ].map((o) => ({ ...o, total: o.base + o.extraPages * o.extraRate }));
+  // The one-time setup charge comes with the first payment whatever is bought, so it is the same on every
+  // option: the cheapest choice and the saving are worked out on yearly costs without it.
   const best = options.reduce((a, b) => (b.total < a.total ? b : a));
   const enterprise = need >= ENTERPRISE.pages;
   const paygTotal = options[0].total;
   const saving = paygTotal - best.total;
+  const setup = offer.setup;
+  const firstYear = best.total + setup;
   return (
     <div className="grid overflow-hidden rounded-[1.75rem] border border-line bg-white shadow-paper md:grid-cols-2">
       <div className="flex flex-col gap-5 p-6">
@@ -329,14 +333,31 @@ export function PlanCalculator() {
                 <span>{num(best.plan.credits - need)}</span>
               </p>
             )}
-            <div className="mt-2 border-t border-line pt-3">
-              <p className="text-sm text-slate-500">Total for the year</p>
-              <p className="h-display text-4xl text-pen" data-testid="calc-total">{inrRound(best.total)}</p>
-              <p className="mt-1 text-sm text-slate-500">
-                {inrRound(best.total * (1 + GST_PERCENT / 100))} with GST{need > 0 ? ` · ${rupees(best.total / need)} a page` : ""}
+            {setup > 0 && (
+              <p className="flex justify-between gap-4 text-sm text-slate-600" data-testid="calc-setup">
+                <span>One-time setup and support, first {best.plan ? "payment" : "purchase"} only</span>
+                <span>{inrRound(setup)}</span>
               </p>
+            )}
+            <div className="mt-2 border-t border-line pt-3">
+              <p className="text-sm text-slate-500">
+                {setup > 0 ? `First year: ${best.plan ? "plan" : "pages"} + setup` : "Total for the year"}
+              </p>
+              <p className="h-display text-4xl text-pen" data-testid="calc-total">{inrRound(firstYear)}</p>
+              <p className="mt-1 text-sm text-slate-500">{inrRound(firstYear * (1 + GST_PERCENT / 100))} with GST</p>
+              {setup > 0 && (
+                <p className="mt-3 flex justify-between gap-4 text-sm text-slate-600" data-testid="calc-later">
+                  <span>Each year after: {best.plan ? "plan only" : "pages only"}</span>
+                  <span className="font-semibold text-ink">{inrRound(best.total)}</span>
+                </p>
+              )}
+              {need > 0 && (
+                <p className="mt-1 text-sm text-slate-500">
+                  {rupees(best.total / need)} a page{setup > 0 ? ", without the setup charge" : ""} · {inrRound(best.total * (1 + GST_PERCENT / 100))} a year with GST
+                </p>
+              )}
               {best.plan && saving > 0 && (
-                <p className="mt-2 text-sm font-semibold text-pen-700" data-testid="calc-saving">{inrRound(saving)} less than pay as you go ({inrRound(paygTotal)})</p>
+                <p className="mt-2 text-sm font-semibold text-pen-700" data-testid="calc-saving">{inrRound(saving)} a year less than pay as you go ({inrRound(paygTotal)} a year)</p>
               )}
             </div>
             {best.plan ? (
@@ -458,6 +479,9 @@ export function PlanCards() {
           <h2 className="h-card text-xl text-ink">Pay as you go</h2>
           <p className="h-display mt-4 text-4xl text-ink">{rupees(offer.extra)}<span className="text-lg text-slate-500"> / page + GST</span></p>
           <p className="mt-1 text-sm font-semibold text-pen-700">No yearly fee</p>
+          {offer.setup > 0 && (
+            <p className="mt-1 text-sm text-slate-600">Your first purchase includes the one-time {inrRound(offer.setup)} setup and support charge.</p>
+          )}
           <TickList
             className="mt-6 flex-1"
             items={[`Buy ${num(MIN_TOP_UP_PAGES)} pages or more, whenever you need them`, "Pages you buy do not expire", "Checked copies, reports and result emails"]}
@@ -466,6 +490,22 @@ export function PlanCards() {
           <p className="mt-3 text-center text-xs text-slate-500">Start on the free trial, then add pages in the app.</p>
         </div>
       </div>
+      {offer.setup > 0 && <SetupNote setup={offer.setup} />}
+    </div>
+  );
+}
+
+/** The one-time setup and support charge, under the plan cards. */
+function SetupNote({ setup }: { setup: number }) {
+  return (
+    <div className="mt-6 flex flex-col gap-2 rounded-[1.25rem] border border-line bg-paper-2 p-6 md:flex-row md:items-center md:justify-between md:gap-8" data-testid="setup-note">
+      <div>
+        <h2 className="h-card text-lg text-ink">One-time setup and support: {inrRound(setup)} + GST</h2>
+        <p className="mt-1 leading-relaxed text-slate-600">
+          Added to your first payment, whichever plan or pages you buy: training on the software, setting up the mobile app and a week of dedicated support. Not charged on renewals, upgrades or later top-ups. The free trial needs no payment.
+        </p>
+      </div>
+      <p className="shrink-0 text-sm text-slate-500">Enterprise: included in the agreed price</p>
     </div>
   );
 }
