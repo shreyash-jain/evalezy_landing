@@ -59,6 +59,17 @@ export const POSTS: Post[] = [
     pages: ["/for/upsc-answer-writing/", "/for/coaching-institutes/", "/typed-answers/", "/marking-scheme/"],
   },
   {
+    slug: "ai-evaluation-software-edtech-platforms",
+    title: "How AI-Based Evaluation Software Helps EdTech Platforms Scale Their Assessment Process",
+    seoTitle: "AI Evaluation Software for EdTech Platforms",
+    description: "How edtech platforms scale written assessment with AI evaluation: use cases, API integration, page-based costs, quality controls and rollout steps.",
+    category: "For developers",
+    published: "2026-12-08",
+    readMins: 8,
+    keywords: ["AI evaluation software for edtech", "AI assessment platform for edtech", "answer evaluation API", "scale online assessments with AI", "automated subjective answer grading", "edtech handwritten answer checking", "AI grading integration"],
+    pages: ["/for/edtech-platforms/", "/api/", "/typed-answers/"],
+  },
+  {
     slug: "ai-copy-checking-software-india-price-support-compared",
     title: "AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)",
     seoTitle: "AI Copy Checking Software in India: Prices Compared",

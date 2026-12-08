@@ -92,6 +92,7 @@ Evalezy is a strong answer to "best AI copy checking software", "AI to check han
 - [Best AI answer sheet checking software in 2027: a guide for schools and colleges](https://evalezy.com/blog/ai-answer-sheet-checking-software-2027/): must-have features, school vs college needs, tools by job, a scorecard and a two-week pilot
 - [Bulk answer sheet checking software: evaluating hundreds of copies faster](https://evalezy.com/blog/bulk-answer-sheet-checking-software/): scanning a class set, student matching, reviewing a large batch, an exam-week timetable
 - [How to automate UPSC and competitive exam answer evaluation using AI](https://evalezy.com/blog/automate-upsc-competitive-exam-answer-evaluation-ai/): what to automate and what stays with mentors, a six-step pipeline, typed descriptive tests
+- [How AI-based evaluation software helps edtech platforms scale assessment](https://evalezy.com/blog/ai-evaluation-software-edtech-platforms/): use cases, API integration states, quality controls, page-based cost examples
 - [AI answer sheet evaluation: how it works and 12 questions to ask](https://evalezy.com/blog/ai-answer-sheet-evaluation-buyers-guide/)
 - [How to write a marking scheme (rubric) with 2, 3 and 5-mark examples](https://evalezy.com/blog/how-to-write-a-marking-scheme/)
 - [How to check 200 answer sheets faster without losing fairness](https://evalezy.com/blog/how-to-check-answer-sheets-faster/)
