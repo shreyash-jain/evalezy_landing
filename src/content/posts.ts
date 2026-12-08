@@ -48,6 +48,17 @@ export const POSTS: Post[] = [
     pages: ["/for/schools/", "/marking-scheme/", "/copy-checking-software/", "/teacher-review/"],
   },
   {
+    slug: "ai-copy-checking-icse-isc-answer-sheets",
+    title: "AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check",
+    seoTitle: "AI Copy Checking for ICSE and ISC Answer Sheets",
+    description: "AI checking for ICSE and ISC papers: turning CISCE examiner comments into a marking scheme, long language answers, Section B choice and a two-week pilot.",
+    category: "AI checking",
+    published: "2026-12-09",
+    readMins: 8,
+    keywords: ["AI copy checking ICSE", "ICSE answer sheet checking software", "ISC copy checking AI", "CISCE school answer sheet evaluation", "ICSE marking scheme", "AI evaluation for ICSE schools", "ICSE prelim copy checking"],
+    pages: ["/for/schools/", "/marking-scheme/", "/checked-copy/", "/copy-checking-software/"],
+  },
+  {
     slug: "ai-answer-sheet-checking-software-2027",
     title: "Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges",
     seoTitle: "AI Answer Sheet Checking Software 2027: Guide",
