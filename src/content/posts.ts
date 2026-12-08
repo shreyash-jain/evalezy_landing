@@ -26,6 +26,17 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "how-accurate-is-ai-copy-checking",
+    title: "How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question",
+    seoTitle: "How Accurate Is AI Copy Checking? A Real Test",
+    description: "One maths copy checked by a teacher and by AI: 22 of 32 questions got the same marks. See where they differed, who was right, and how to test your own copies.",
+    category: "AI checking",
+    published: "2026-12-09",
+    readMins: 7,
+    keywords: ["how accurate is AI copy checking", "AI copy checking accuracy", "AI vs teacher marking difference", "AI answer sheet checking accuracy", "teacher vs AI evaluation", "is AI copy checking reliable", "AI grading accuracy handwritten answers"],
+    pages: ["/side-by-side/", "/teacher-review/", "/compare/manual-checking/", "/how-it-works/"],
+  },
+  {
     slug: "ai-answer-sheet-checking-software-2027",
     title: "Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges",
     seoTitle: "AI Answer Sheet Checking Software 2027: Guide",
