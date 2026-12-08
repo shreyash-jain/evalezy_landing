@@ -59,6 +59,17 @@ export const POSTS: Post[] = [
     pages: ["/for/schools/", "/marking-scheme/", "/checked-copy/", "/copy-checking-software/"],
   },
   {
+    slug: "teacher-salary-vs-ai-copy-checking-cost-city-wise",
+    title: "Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities",
+    seoTitle: "Teacher vs AI Checking Cost, City by City",
+    description: "TGT salary bands in Delhi, Mumbai, Bengaluru, Hyderabad, Pune and Chennai turned into cost per copy, against AI checking plus teacher review, with charts.",
+    category: "Compare",
+    published: "2026-12-09",
+    readMins: 8,
+    keywords: ["teacher salary Delhi Mumbai Bangalore", "copy checking cost per answer sheet", "teachers vs AI copy checking", "AI vs teacher cost", "time taken to check answer sheets", "TGT salary private school 2026", "AI copy checking cost India"],
+    pages: ["/pricing/", "/compare/manual-checking/", "/for/schools/", "/for/coaching-institutes/"],
+  },
+  {
     slug: "ai-answer-sheet-checking-software-2027",
     title: "Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges",
     seoTitle: "AI Answer Sheet Checking Software 2027: Guide",
