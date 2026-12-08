@@ -20,6 +20,8 @@ export default function Page() {
         { id: "effects", label: "How manual grading affects teachers and students" },
         { id: "what-is-it", label: "What automated answer sheet checking is" },
         { id: "how-it-reduces", label: "How it reduces workload" },
+        { id: "software-features", label: "Software features that save time" },
+        { id: "review-time", label: "Keeping review time low" },
         { id: "how-to-introduce", label: "How to introduce it in six steps" },
         { id: "manual-vs-automated", label: "Manual vs automated checking" },
         { id: "best-practices", label: "Best practices for AI-assisted grading" },
@@ -57,8 +59,9 @@ export default function Page() {
         so the stack never really goes away.
       </p>
       <p>
-        <strong>Automated answer sheet checking</strong> uses AI to read students’ handwritten answers, mark them
-        against a marking scheme and hand the result to the teacher for review. This guide explains where checking time
+        <strong>AI-powered answer sheet evaluation software</strong>, often called automated answer sheet checking,
+        reads students’ handwritten answers, marks them against a marking scheme and hands the result to the teacher
+        for review. This guide explains where checking time
         goes, what automation can and cannot take off a teacher’s desk, and how to introduce it without losing control
         of the marks. For the bigger picture, see{" "}
         <Link href="/blog/ai-exam-evaluation-schools-coaching-institutes/">
@@ -173,6 +176,32 @@ export default function Page() {
         What does not disappear is judgement. Somebody still has to decide whether a borderline answer deserves the
         half mark, and whether the scheme itself was right. Automation moves the teacher from doing every step to
         checking the steps that need a teacher.
+      </p>
+
+      <h2 id="software-features">AI evaluation software features that actually save time</h2>
+      <p>
+        Not every feature reduces workload. Some tools mark quickly and then leave the teacher renaming files and typing
+        totals. These are the ones that remove hours:
+      </p>
+      <Table
+        head={["Feature", "Work it removes", "Check in the demo"]}
+        rows={[
+          ["Bulk upload", "Adding copies one at a time", "Send a whole section at once"],
+          ["Student name and roll number matching", "Renaming and sorting files", "Include two students with similar names"],
+          ["Question paper import", "Retyping questions and marks", "Upload your own paper, not a sample"],
+          ["A reusable marking scheme per question", "Deciding the same thing on every copy", "Edit a criterion and see that it is used"],
+          ["Notes written on the student’s copy", "Writing the same comment many times", "Read the notes as a student would"],
+          ["Release and delivery to students", "Collating and sending results", "Confirm nothing is sent before approval"],
+        ]}
+      />
+
+      <h2 id="review-time">Keeping review time low</h2>
+      <p>
+        Review is where the teacher’s time goes after switching, so organise it. Check the first five copies carefully
+        and fix any unclear criterion before the rest. Then open flagged copies, very low and very high scores and long
+        answers first, and sample the others. If one question keeps needing changes, the scheme for that question is the
+        problem. Note your review minutes per copy for two or three tests: that number, compared with your old checking
+        time, is the real workload saving.
       </p>
 
       <h2 id="how-to-introduce">How to introduce automated answer sheet checking</h2>
