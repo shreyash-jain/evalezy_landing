@@ -37,6 +37,17 @@ export const POSTS: Post[] = [
     pages: ["/side-by-side/", "/teacher-review/", "/compare/manual-checking/", "/how-it-works/"],
   },
   {
+    slug: "ai-copy-checking-cbse-answer-sheets",
+    title: "AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme",
+    seoTitle: "AI Copy Checking for CBSE Answer Sheets",
+    description: "How AI checks CBSE answer sheets: value points, step marks, half marks and examiner rules, what a teacher must still check, and instructions you can paste.",
+    category: "AI checking",
+    published: "2026-12-09",
+    readMins: 8,
+    keywords: ["AI copy checking CBSE", "CBSE answer sheet checking software", "CBSE copy checking with AI", "CBSE marking scheme AI evaluation", "CBSE pre-board copy checking", "AI answer sheet evaluation for CBSE schools", "CBSE step marking"],
+    pages: ["/for/schools/", "/marking-scheme/", "/copy-checking-software/", "/teacher-review/"],
+  },
+  {
     slug: "ai-answer-sheet-checking-software-2027",
     title: "Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges",
     seoTitle: "AI Answer Sheet Checking Software 2027: Guide",
