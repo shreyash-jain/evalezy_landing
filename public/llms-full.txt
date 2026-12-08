@@ -531,12 +531,12 @@ How accurate is AI copy checking? +
 We do not publish an accuracy percentage, because it depends on handwriting, scan quality and the marking scheme. Every mark comes with the answer as read and the reason, low-confidence questions are flagged, and nothing reaches students until a teacher releases it. When we checked one maths copy both ways, Evalezy caught 2 slips the teacher had ticked and the teacher caught 5 answers Evalezy misread.
 
 ## From the blog
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
-Guides
-Bulk Answer Sheet Checking Software: How Schools Can Evaluate Hundreds of Copies Faster
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+AI checking
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -617,12 +617,12 @@ Students get their checked copy by email. Until then they see "Results pending".
 Teacher review in detail
 
 ## From the blog
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Assessment
 How to Correct an AI-Checked Answer Copy Before Students See It
 Guides
 Try AI Copy Checking Free: What to Do in Your 7-Day Trial
-AI checking
-How AI Is Transforming Exam Evaluation in Schools and Coaching Institutes
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -724,12 +724,12 @@ How big is the checked PDF? +
 Page images are re-encoded so the checked PDF stays under 18 MB, small enough to email, even for a long phone-scanned copy.
 
 ## From the blog
+AI checking
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Guides
 Top Benefits of Automated Answer Sheet Checking for Coaching Institutes in 2027
 AI checking
 Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
-Case studies
-Case Study: One Answer Page, Checked in Nine Different Pens
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -1041,11 +1041,11 @@ Once per question, the first time a copy of that assessment is checked, and then
 
 ## From the blog
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
-Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 AI checking
-Highlight Spelling and Grammar Errors on English Answer Sheets with AI
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+AI checking
+How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -1147,12 +1147,12 @@ What does "Need review" mean? +
 A copy or question the system was less sure about: a low-confidence read, a copy that could not be matched to a student, or a question still waiting. Start your review there.
 
 ## From the blog
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+AI checking
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Guides
 How Many Hours Teachers Spend Checking Copies, and What That Time Costs
-AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
-Assessment
-How to Correct an AI-Checked Answer Copy Before Students See It
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -2052,12 +2052,12 @@ Can we get a printer for our school, or have your team do the checking on site? 
 Yes. Evalezy OnSite is an add-on to any plan. The OnSite kit is an all-in-one printer that scans and prints, with setup, for ₹49,000 plus GST, paid once on top of your plan. It is included at no extra cost with Scale and Enterprise. Scan the copies on it, Evalezy checks them online, and you print the checked copies on the same printer. For a visit, a member of our team comes to your school for a day and does the scanning, checking and printing: ₹15,000 a day, or 5 days for ₹60,000, plus GST. OnSite is sold through a demo call, not online: book one at evalezy.com/onsite.
 
 ## From the blog
+Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
 Guides
 Top Benefits of Automated Answer Sheet Checking for Coaching Institutes in 2027
 Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Guides
-What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -2198,12 +2198,12 @@ Where does the teacher review happen? +
 On the review screen: every answer as Evalezy read it, the marks, the reason and the criteria. A teacher changes any mark, and that edit is never overwritten. Students see nothing until the teacher releases.
 
 ## From the blog
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Case studies
 Case Study: One Maths Answer Copy, Checked by a Teacher and by AI
 AI checking
 AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
-Assessment
-Maths Step Marking: How to Award Partial Credit Fairly
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -2649,6 +2649,31 @@ Blog
 Practical writing for teachers, exam heads and edtech builders on checking answer sheets, marking schemes, scanning and using AI without losing control.
 Book a demo
 
+Compare
+
+## Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+A positioning map and scorecard of answer sheet evaluation tools in India and abroad: where Evalezy leads, where others do better, and what no score tells you.
+9 Dec 2026 · 7 min read
+Compare
+
+## Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+TGT salary bands in Delhi, Mumbai, Bengaluru, Hyderabad, Pune and Chennai turned into cost per copy, against AI checking plus teacher review, with charts.
+9 Dec 2026 · 8 min read
+AI checking
+
+## AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+AI checking for ICSE and ISC papers: turning CISCE examiner comments into a marking scheme, long language answers, Section B choice and a two-week pilot.
+9 Dec 2026 · 8 min read
+AI checking
+
+## AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+How AI checks CBSE answer sheets: value points, step marks, half marks and examiner rules, what a teacher must still check, and instructions you can paste.
+9 Dec 2026 · 8 min read
+AI checking
+
+## How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+One maths copy checked by a teacher and by AI: 22 of 32 questions got the same marks. See where they differed, who was right, and how to test your own copies.
+9 Dec 2026 · 7 min read
 Guides
 
 ## Top Benefits of Automated Answer Sheet Checking for Coaching Institutes in 2027
@@ -3432,12 +3457,12 @@ What does it cost a school? +
 You are charged for the pages actually checked, from a yearly plan of pages or pay as you go (see the pricing page). A section of 40 students writing an 8-page copy uses 320 pages for that paper. Blank pages are not counted, and failed and unreadable copies are free.
 
 ## From the blog
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
-Guides
-Bulk Answer Sheet Checking Software: How Schools Can Evaluate Hundreds of Copies Faster
-Guides
-What AI Copy Checking Costs a School for a Year: Worked Examples for 1,000 and 1,500 Students
+AI checking
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+AI checking
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -3546,12 +3571,12 @@ Can students upload their own answer photos? +
 Yes. In an online test set to manual evaluation, students upload their answer sheet as a PDF. You can check all submitted copies with one click, or have each one checked automatically as it is submitted.
 
 ## From the blog
+Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
 AI checking
 How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
 Guides
 Top Benefits of Automated Answer Sheet Checking for Coaching Institutes in 2027
-Guides
-Test Series Copy Checking Cost for Coaching Institutes: Per Test, Per Student
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -4444,12 +4469,12 @@ Is AI checking fair to students? +
 It applies the same criteria to every copy, which removes the drift that comes with fatigue and multiple checkers. Fairness still needs a good marking scheme, which is why you can edit every criterion before you run the check.
 
 ## From the blog
-Guides
-How Many Hours Teachers Spend Checking Copies, and What That Time Costs
-Case studies
-Case Study: One Maths Answer Copy, Checked by a Teacher and by AI
 AI checking
-AI vs Manual Answer Sheet Checking: Which Is Better for Modern Education?
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -4517,11 +4542,11 @@ Usually yes. Teams use Evalezy for the first evaluation and keep their own revie
 
 ## From the blog
 Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Compare
 Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Assessment
 On-Screen Marking (OSM) vs AI Evaluation: What Exam Bodies Should Know
-AI checking
-AI Answer Sheet Evaluation: How It Works and 12 Questions to Ask
 
 ## See your own copies checked.
 Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
@@ -5484,6 +5509,759 @@ More: all Evalezy research
 
 ---
 
+# How Accurate Is AI Copy Checking? A Real Test | Evalezy
+URL: https://evalezy.com/blog/how-accurate-is-ai-copy-checking/
+
+- Home
+- / Blog
+- / How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+AI checking
+
+# How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+One maths copy checked by a teacher and by AI: 22 of 32 questions got the same marks. See where they differed, who was right, and how to test your own copies.
+By the Evalezy team · 9 December 2026· 7 min read
+
+## Key takeaways
+
+- On one real maths copy (80 marks, 32 questions), the teacher and Evalezy gave the same marks on 22 questions and different marks on 10.
+- The teacher’s total was 48/80; Evalezy’s was 40/80, a gap of 8 marks before any review.
+- Of the 10 differences, the teacher was right on 5, Evalezy on 2, and 3 were half-mark judgement calls.
+- Once a teacher fixes the 5 misreads, the AI total is 45.5; that is why AI marks should be reviewed before release.
+- One copy is not an accuracy percentage. Measure it on 20 of your own marked copies before you trust any tool.
+
+## The short answer
+Schools ask us this first, and a vendor’s “99% accurate” tells you nothing without the copies behind it. So here is one copy in the open. A maths half-yearly mock test of 7 pages, photographed on a phone, was checked by a teacher and, separately, by Evalezy. No question paper was given to the AI; it drafted its own marking scheme.
+22 of 32 questions got the same marks One real maths copy, teacher vs Evalezy, question by question.
+- Same marks (22)
+- Teacher was right (5)
+- Evalezy was right (2)
+- Judgement call (3)
+22 5 2 3
+
+Source: the same copy, page by page . Differences were checked by hand against the student’s working. One copy, not an accuracy figure.
+Show the data as a table
+Outcome | Questions |
+
+Same marks | 22 |
+Teacher was right | 5 |
+Evalezy was right | 2 |
+Judgement call | 3 |
+
+## How big the difference was
+| Teacher | Evalezy |
+
+Total as checked | 48/80 | 40/80 |
+Written notes on the copy | 0 | 12 |
+Total after the errors we found are fixed | 47/80 | 45.5/80 |
+
+On every question where the two differed, Evalezy gave fewer marks than the teacher. So on this copy it was the stricter checker, partly for good reason and partly because it misread.
+Marks Evalezy gave below the teacher, by question Blue: the teacher was right. Red: Evalezy was right. Green: judgement call.
+- Q6 −1
+- Q18 −1
+- Q22 −0.5
+- Q25 −1
+- Q26 −2
+- Q27 −0.5
+- Q28 −0.5
+- Q29 −0.5
+- Q30 −0.5
+- Q32 −0.5
+Source: the case study , which explains each question.
+Show the data as a table
+Question | Marks below teacher | Outcome | What the student wrote |
+
+Q6 | 1 | Teacher was right | (b) −19/7 |
+Q18 | 1 | Teacher was right | (c) ₹720 |
+Q22 | 0.5 | Judgement call | 4a²/b² |
+Q25 | 1 | Teacher was right | 7/30 |
+Q26 | 2 | Teacher was right | 350 km (corrected from 360) |
+Q27 | 0.5 | Judgement call | 900 = 30² |
+Q28 | 0.5 | Evalezy was right | 625t⁴/2, via × 25/2 t⁻⁸ |
+Q29 | 0.5 | Teacher was right | x = 5, y = 5 (both boxed) |
+Q30 | 0.5 | Evalezy was right | A = 7, B = 6; check: 37 + 25 = 65 |
+Q32 | 0.5 | Judgement call | Part (i) only |
+
+## Who was right
+
+### Where the teacher was right (5 questions)
+
+- Q18: The student chose (c), the right option. Evalezy read ₹720 as ₹120 and marked it wrong, while its own note names (c) as correct.
+- Q6: The student chose (b) and did write the minus sign. Evalezy missed the small minus and marked a right answer wrong.
+- Q25: The boxed answer is 7/30, which is right. Evalezy read the 7 as a 1, took a mark for a “missing” factor, and its note was cut off mid-sentence.
+- Q26: The student struck out 360 and wrote 350 above it. Evalezy read the crossed-out number and gave 0/2, while naming 350 km as the right answer.
+- Q29: Both values are boxed on the page. Evalezy took half a mark for not stating them.
+
+### Where Evalezy was right (2 questions)
+
+- Q30: The student’s own check says 37 + 25 = 65. It is 62. The teacher ticked it; Evalezy crossed it and wrote the right sum. The answer was right, so the slip cost half a mark.
+- Q28: Dividing by (2/25)t⁻⁸, the student wrote × 25/2 t⁻⁸ where it should be t⁸. The final answer is right; the working isn’t. The teacher gave full marks, Evalezy took half a mark and said why. (Evalezy also crossed one correct line, 5⁻³ = 1/125, by reading the 5 as a 6.)
+The pattern is the useful part. The AI reads every line of the working, including lines a tired teacher skims when the final answer is right. The teacher reads messy handwriting better. The 3 judgement calls are about strictness, which your marking scheme should decide.
+
+## Teachers differ from each other too
+A teacher’s mark is the standard we compare against, but it is not fixed. England’s exam regulator, Ofqual, compared examiners’ marks with senior examiners’ marks across GCSE and A level. The chance of a student receiving the senior examiner’s grade ranged from 0.96 in a mathematics qualification to 0.52 in an English language and literature qualification. It was above 0.95 for that grade or the one next to it. That is UK data, not Indian, but the lesson travels: written, subjective answers are harder to mark consistently.
+CBSE’s own marking schemes warn examiners about errors made in the past, including answers left unassessed and wrong totalling. So the fair question is not whether AI is perfect. It is whether an AI first check plus a teacher review gives fewer errors than either alone, on your papers.
+
+## Measure it on your own copies
+
+- 1 Pick 20 copies a teacher has already marked
+Take a spread: strong, average and weak students, neat and messy handwriting. Keep the teacher’s marks aside.
+
+- 2 Give the AI the question paper and your marking scheme
+Without them you are testing the AI’s guess at your standard, not its checking.
+
+- 3 Compare question by question
+Count the questions with the same marks, and note the average gap in the total per copy. A total that matches can hide errors that cancel out.
+
+- 4 Judge every disagreement
+Open the page and decide who was right. Sort the AI’s errors into reading mistakes and marking mistakes; they have different fixes.
+
+- 5 Repeat for each subject
+A good result in one subject says little about another. Maths, a language paper and social science behave differently.
+
+What to write down
+Same-mark questions out of all questions, average gap per copy, who was right on the differences, and the minutes a teacher needed to review each copy.
+
+Where Evalezy fits
+Evalezy shows, per question, the answer as it read it, the marks, the reason and the criteria. A teacher changes any mark , presses Update checked copy if needed, and releases the result. A mark a teacher edits is never overwritten by a later AI run.
+Checking CBSE or CISCE papers? See AI checking for CBSE and for ICSE and ISC .
+
+Book a demo
+
+## Sources
+
+- Ofqual: Marking consistency metrics, an update (2018) (checked 9 December 2026)
+- CBSE marking scheme 2025, Class X Mathematics: general instructions to examiners (checked 9 December 2026)
+
+## Frequently asked questions
+How accurate is AI copy checking? +
+It depends on the handwriting, the subject and the marking scheme, and we do not publish a single percentage because we have not measured one across enough copies. On the one maths copy we compared in full, 22 of 32 questions got the same marks as the teacher, and the AI’s total was 8 marks lower before review.
+
+Where does AI copy checking go wrong? +
+On our maths copy, all 5 cases where the AI was wrong were reading mistakes: a missed minus sign, a crossed-out number read as the answer, a 7 read as a 1. They were not mistakes in the mathematics.
+
+Can AI marks be released to students without a teacher checking them? +
+We advise against it, and Evalezy does not do it. AI marks are saved as a draft; the teacher reviews, edits and releases the result.
+
+Do two teachers give the same marks to the same copy? +
+Not always. England’s exam regulator Ofqual found that the chance of a student getting the same grade as the senior examiner would give ranged from 0.96 in a mathematics qualification to 0.52 in an English language and literature one.
+
+On this page
+
+- The short answer
+- How big the difference was
+- Who was right
+- Teachers differ too
+- Measure it yourself
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+AI checking
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+Read
+AI checking
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+Read
+AI checking
+How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# AI Copy Checking for CBSE Answer Sheets | Evalezy
+URL: https://evalezy.com/blog/ai-copy-checking-cbse-answer-sheets/
+
+- Home
+- / Blog
+- / AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+AI checking
+
+# AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+How AI checks CBSE answer sheets: value points, step marks, half marks and examiner rules, what a teacher must still check, and instructions you can paste.
+By the Evalezy team · 9 December 2026· 8 min read
+
+## Key takeaways
+
+- CBSE checking is scheme-driven: value points, marks per part, and credit for a correct answer in the student’s own words.
+- Evalezy marks every copy against one scheme per question, in half-mark steps, with a written reason; you can edit the scheme and add model answers first.
+- Some CBSE rules need your instruction or your review: no double penalty for one error, extra attempts, maps and diagrams.
+- Use it for unit tests, half-yearlies and pre-boards. Board answer books are evaluated by CBSE.
+- CBSE publishes top students’ answer books and marking schemes, so you can test any AI checker before you pay for it.
+
+## How CBSE wants copies marked
+Every CBSE marking scheme opens with the same general instructions to examiners. In short: follow the scheme and not your own interpretation; treat its value points as guidelines, so a correct answer in the student’s own words earns the marks; show marks for each part; do not penalise the same error twice; use the full range, including full marks; and leave nothing unassessed. For board evaluation, an examiner is expected to evaluate 20 answer books in an 8-hour day in main subjects, about 24 minutes a copy.
+These are good rules for any school exam. The question is which of them an AI checker covers by itself, which it follows if you ask, and which stay with the teacher.
+
+## Rule by rule
+CBSE examiner rule | With Evalezy | Teacher still does |
+
+Mark by the scheme, not by opinion | One scheme per question, used for every student; criteria add up to the question’s marks | Check or write the scheme before the first copy |
+Value points are guidelines; own words count | Answers are marked against criteria, with your model answer as reference | Review answers that take an unusual route |
+Marks for each part of a question | Marks per question with a criteria breakdown and a reason, in 0.5 steps | Set sub-parts as separate questions where the split matters |
+No double penalty for one error | Add it to the instructions for the AI checker | Check multi-step numericals |
+Extra question attempted: keep the better one | Do not rely on it being applied for you | Check optional and extra attempts in review |
+Nothing left unassessed | Answers are matched by content, so out-of-order answers are found | Open any question shown as not attempted |
+No totalling errors | The software adds the marks | Nothing |
+Maps, graphs and diagrams | Judged by labels and written text only | Mark the drawing |
+
+## Instructions you can paste
+Evalezy has a box for standing instructions to the AI checker. A starting point for a CBSE school exam:
+CBSE-style instructions
+Follow the marking scheme. A correct answer in the student’s own words earns full marks. Give step marks in numericals even if the final answer is wrong. Penalise an error only once; do not cut marks again for its effect on later steps. Award full marks when the answer deserves it. Letter writing: format 1, content 2, expression 2.
+
+Change the last line to your paper’s split, and see how to write a marking scheme for value-point examples. For maths, step marking and partial credit goes further.
+
+## How well does it check?
+We have not measured an accuracy percentage on CBSE papers, and we will not make one up. What we can show are real copies:
+
+- Maths, 80 marks: the same marks as the teacher on 22 of 32 questions. Evalezy caught 2 slips the teacher had ticked and misread 5 answers the teacher marked correctly. Totals: teacher 48, Evalezy 40. The full comparison .
+- Class IX Social Science mock, 80 marks, 38 questions, photographed on a phone: checked end to end, with one wrong cross that we left visible. See the copy .
+Both show the same thing: the AI does the long first pass well, and handwriting it misreads is why the teacher reviews before release.
+
+## Test it with CBSE’s own papers
+CBSE publishes “model answers by candidates”: real answer books of high-scoring students, with the matching question papers and marking schemes. They make a free, neutral test for any AI copy checker.
+
+- 1 Download one subject
+The answer book, the question paper of the same set number, and its marking scheme, all from cbse.gov.in.
+
+- 2 Set up the test
+Upload the paper, enter the value points for each question and paste your instructions.
+
+- 3 Run the copy
+These are strong scripts, so expect full or near-full marks. Every mark cut needs a reason you agree with.
+
+- 4 Then test your weak copies
+A top script only shows the AI does not under-mark. Average and weak copies from your own school show whether it over-marks.
+
+## What to check by hand
+
+- Diagrams, ray diagrams, circuit drawings, graphs and map work.
+- Choice questions and any extra attempts.
+- Hindi, Sanskrit and regional-language papers, until your own samples satisfy you.
+- Faint scans and heavily crossed-out working, where reading mistakes happen.
+From the 2026 exams, CBSE evaluates Class XII board answer books by on-screen marking, where examiners mark scanned scripts on a computer. That is a board process with human examiners; on-screen marking and AI evaluation are different things. AI checking fits the exams your school sets and marks itself.
+Where Evalezy fits
+Upload a class set of scanned copies at once; Evalezy reads each student’s name, matches the copy, checks it against your scheme and returns a red-pen PDF. Teachers review, then release. See Evalezy for schools , or the ICSE and ISC guide .
+
+Book a demo
+
+## Sources
+
+- CBSE marking scheme 2025, Class X Mathematics: general instructions to examiners (checked 9 December 2026)
+- CBSE: model answers by candidates, 2025 (Class X Science) (checked 9 December 2026)
+- The Tribune: CBSE announces on-screen marking for the 2026 Class XII exams (checked 9 December 2026)
+
+## Frequently asked questions
+Can AI check CBSE answer sheets? +
+Yes, for school exams: AI can read handwritten answers, mark them against your marking scheme and return a checked copy for the teacher to review. It does not replace CBSE’s evaluation of board answer books.
+
+Does Evalezy follow the CBSE marking scheme? +
+It follows the marking scheme you give it. Upload the question paper, add the value points or model answers for each question, and write standing instructions such as step marking rules. Without your scheme the AI drafts one, which you should check before running a class set.
+
+Can it check Hindi and Sanskrit CBSE copies? +
+We do not claim it as a tested feature. Evalezy is built and tested on English answers. Send us samples of your language copies and judge the result yourself.
+
+Does it check diagrams and maps? +
+Only through their labels and the written explanation. The drawing itself is not judged, so a teacher should check diagram and map marks.
+
+On this page
+
+- How CBSE wants copies marked
+- Rule by rule
+- Instructions to paste
+- How well it checks
+- Test it with CBSE’s own papers
+- What to check by hand
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+Read
+AI checking
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+Read
+AI checking
+How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# AI Copy Checking for ICSE and ISC Answer Sheets | Evalezy
+URL: https://evalezy.com/blog/ai-copy-checking-icse-isc-answer-sheets/
+
+- Home
+- / Blog
+- / AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+AI checking
+
+# AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
+AI checking for ICSE and ISC papers: turning CISCE examiner comments into a marking scheme, long language answers, Section B choice and a two-week pilot.
+By the Evalezy team · 9 December 2026· 8 min read
+
+## Key takeaways
+
+- ICSE and ISC papers reward method, exact form and complete answers, so the marking scheme you give the AI matters more than the AI itself.
+- CISCE publishes examiner comments every year. Turn them into criteria: rounding, required form, required method.
+- Do not assume an “answer any four” rule is applied for you: check Section B totals in review.
+- We have not published a test on ICSE or ISC answer books. Run a pilot on copies your teachers have already marked.
+
+## What is different about ICSE and ISC papers
+Take ICSE Mathematics: Section A carries 40 marks, and Section B carries 40 marks where candidates attempt any four questions. Questions often ask for a specific method or form of answer. At ISC level, CISCE’s Mathematics marking scheme also lists alternative methods in places, so more than one route can earn the marks. A checker that only compares final answers is not enough.
+
+## From examiner comments to marking criteria
+Each year CISCE publishes an Analysis of Pupil Performance with the questions, the marking scheme and the examiners’ comments on common mistakes. It is the best source for your criteria. Some examples from the October 2025 ICSE Mathematics analysis, and how to write each one for an AI checker:
+What examiners reported | Criterion or instruction to give the AI |
+
+Errors in rounding to three significant figures | State the required accuracy in the criterion for the final answer |
+Rounding in the early steps instead of at the end | Instruction: do not accept a final value made wrong by early rounding |
+Cross multiplication where properties of proportion were asked | Name the required method as its own criterion |
+A factorised answer not written in product form | Criterion: final answer written as a product of factors |
+Protractor used where a construction was needed | Mark by hand: the AI does not judge the drawing |
+
+For ISC, do the same with the ISC subject analysis, and add the alternative methods it lists to your model answer so a correct second route is not marked down.
+Standing instructions to start from
+Follow the marking scheme. Accept any mathematically valid method unless the question names one. Give marks for correct steps even when the final answer is wrong. Require the accuracy and the form the question asks for. Penalise an error only once.
+
+## Long language and literature answers
+English and literature answers are long and judged on content, organisation and expression. Give criteria for each, with marks, instead of one line saying “good answer”. For English answers you can switch on the spelling and grammar highlight : errors are underlined with the correction on the copy, and no marks are deducted for it. Expect more teacher review on literature than on maths or science; written judgement is where two human markers differ most too (see how accurate AI checking is ).
+
+## Section B and choice questions
+Choice is the part to watch. If a paper asks for any four questions out of several, do not assume the rule is applied for you. In review, check that:
+
+- options the student did not attempt do not make the total look lower than it is;
+- a student who answered more than four is not credited for the extra one;
+- the “out of” total on the result matches the paper.
+
+## What we have and have not tested
+We have not published a comparison on ICSE or ISC answer books, so we do not quote a number for them. Our public comparisons are a maths copy checked by a teacher and by AI and a Class IX Social Science mock . They show how the checker reads and marks, not how it will do on your CISCE papers. Diagrams, maps and constructions are judged only by labels and written text, and Indian-language papers are not a tested feature.
+
+## A two-week pilot for an ICSE school
+
+- 1 Days 1 to 2: choose two papers
+One maths or science and one English or humanities, with 15 to 20 copies each that teachers have already marked.
+
+- 2 Days 3 to 4: write the scheme
+Criteria per question from your marking scheme and the CISCE examiner comments, plus model answers.
+
+- 3 Days 5 to 7: run and compare
+Compare marks question by question and note every difference.
+
+- 4 Days 8 to 10: fix the scheme and re-run a few
+Many differences come from an unclear criterion. A re-check is a new run and is charged again.
+
+- 5 Days 11 to 14: decide
+Judge on agreement with your teachers, review minutes per copy, and whether the feedback on the copy helps students.
+
+Where Evalezy fits
+Evalezy takes your question paper and marking scheme, checks scanned handwritten copies in bulk, and leaves every mark as a draft until a teacher releases it. See how schemes work , or read the CBSE guide .
+
+Book a demo
+
+## Sources
+
+- CISCE: Analysis of Pupil Performance, ICSE Mathematics (October 2025) (checked 9 December 2026)
+- CISCE: Analysis of Pupil Performance, ISC Mathematics (October 2025) (checked 9 December 2026)
+
+## Frequently asked questions
+Can AI check ICSE and ISC answer sheets? +
+It can read handwritten answers and mark them against the scheme you provide, then return a checked copy for teacher review. How well it does on your papers should be measured in a pilot; we have not published an ICSE or ISC test.
+
+Does AI deduct marks for spelling and grammar? +
+Evalezy’s spelling and grammar highlight underlines errors in English answers and lists the corrections, but deducts no marks for it. If your scheme has marks for expression, put that in the criteria.
+
+Does Evalezy handle “attempt any four” in Section B? +
+Do not rely on it being applied automatically. Unattempted options can show as zero, so check the out-of total and any extra attempts before you release results.
+
+On this page
+
+- What is different
+- From examiner comments to criteria
+- Long language answers
+- Section B and choice
+- What we have and have not tested
+- A two-week pilot
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
+Read
+AI checking
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
+Read
+AI checking
+How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# Teacher vs AI Checking Cost, City by City | Evalezy
+URL: https://evalezy.com/blog/teacher-salary-vs-ai-copy-checking-cost-city-wise/
+
+- Home
+- / Blog
+- / Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Compare
+
+# Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+TGT salary bands in Delhi, Mumbai, Bengaluru, Hyderabad, Pune and Chennai turned into cost per copy, against AI checking plus teacher review, with charts.
+By the Evalezy team · 9 December 2026· 8 min read
+
+## Key takeaways
+
+- At mid-band TGT pay, checking one 80-mark answer book by hand costs about ₹143 of teacher time in Chennai and ₹185 in Delhi NCR.
+- With AI checking plus an 8-minute teacher review, the same copy costs about ₹65 to ₹79.
+- For 200 copies, teacher time falls from 80 hours to about 27 hours.
+- The saving is teacher time, not salary: the school pays the same salary and gets the hours back.
+- Salary figures are published market bands, not payroll data. Put your own pay and review time into the same sum.
+
+“Is AI cheaper than our teachers?” is the wrong way round: the teachers stay. The useful question is what an hour of their checking costs, and how many of those hours an AI first check gives back. Here is that sum for six cities.
+
+## What a TGT earns, by city
+TGT monthly pay in established private CBSE schools Fresher to experienced, gross, 2026.
+- Delhi NCR ₹38,000 to ₹85,000
+- Mumbai ₹38,000 to ₹85,000
+- Bengaluru ₹35,000 to ₹80,000
+- Hyderabad ₹32,000 to ₹70,000
+- Pune ₹32,000 to ₹70,000
+- Chennai ₹30,000 to ₹65,000
+Source: NCFE Schools careers blog (3 July 2026). One employer’s published bands; no sample size is given. Budget schools pay less and international schools more.
+Show the data as a table
+City | From | To | Middle of band |
+
+Delhi NCR | ₹38,000 | ₹85,000 | ₹61,500 |
+Mumbai | ₹38,000 | ₹85,000 | ₹61,500 |
+Bengaluru | ₹35,000 | ₹80,000 | ₹57,500 |
+Hyderabad | ₹32,000 | ₹70,000 | ₹51,000 |
+Pune | ₹32,000 | ₹70,000 | ₹51,000 |
+Chennai | ₹30,000 | ₹65,000 | ₹47,500 |
+
+As a cross-check, School Jobs India puts the median advertised pay in the eight biggest metros at ₹46,375 for TGT (32 job posts) and ₹38,292 for PGT (30 posts). That is below the middle of most bands above, so treat the city sums as the established-school case.
+
+## Cost per copy: by hand vs AI plus review
+Cost of checking one 80-mark answer book Teacher time at mid-band pay. AI route: 24 pages on the Starter plan plus 8 minutes of review.
+- Teacher by hand
+- Evalezy + teacher review
+
+- Delhi NCR ₹185 ₹79
+- Mumbai ₹185 ₹79
+- Bengaluru ₹173 ₹75
+- Hyderabad ₹153 ₹68
+- Pune ₹153 ₹68
+- Chennai ₹143 ₹65
+
+Our calculation from the sources below. AI price before 18% GST and any one-time setup charge.
+Show the data as a table
+City | By hand | AI + teacher review | Difference |
+
+Delhi NCR | ₹185 | ₹79 | ₹106 |
+Mumbai | ₹185 | ₹79 | ₹106 |
+Bengaluru | ₹173 | ₹75 | ₹98 |
+Hyderabad | ₹153 | ₹68 | ₹85 |
+Pune | ₹153 | ₹68 | ₹85 |
+Chennai | ₹143 | ₹65 | ₹78 |
+
+The AI’s own share is small: ₹17 a copy on the Starter plan (₹0.71 a page), or ₹24 pay as you go. Most of the cost of the AI route is still the teacher’s review, which is how it should be. Current prices .
+
+## Time for 200 copies
+| By hand | AI + teacher review |
+
+Teacher hours | 80 hours | about 27 hours |
+Working days of 8 hours | 10 | about 3.5 |
+Machine time, no teacher needed | None | About 4 to 6 hours |
+Written feedback on each copy | Depends on time left | A reason per question |
+
+Evalezy usually takes 1 to 8 minutes a copy, and about 2 to 3 hours for 100 copies on current capacity, while teachers do something else.
+
+## And accuracy?
+Cost means nothing if the marks are wrong. On one maths copy we compared in full, the AI gave the same marks as the teacher on most questions, caught two slips the teacher had ticked and misread five answers the teacher had right. That is why the review minutes above are not optional. See the question-by-question comparison .
+
+## If your review takes longer
+Review time is the number that decides the saving, so here it is at mid-band Delhi NCR and Chennai pay:
+Review minutes per copy | Delhi NCR | Chennai |
+
+8 minutes | ₹79 | ₹65 |
+12 minutes | ₹109 | ₹88 |
+16 minutes | ₹140 | ₹112 |
+By hand (24 minutes) | ₹185 | ₹143 |
+
+The two routes cost the same only if reviewing takes about 21 of the 24 minutes it takes to check from scratch. Time one review in your pilot and use your own number.
+
+## How we worked it out
+
+- Pay: the middle of each TGT band, over 1,600 working hours a year (our assumption).
+- By hand: 24 minutes a copy, from CBSE’s board evaluation expectation. School tests are often shorter.
+- Review: 8 minutes a copy (our assumption, not a measurement).
+- Pages: 24 written pages per answer book (our assumption). Blank pages are not charged in the dashboard and app.
+Read this before quoting a figure
+Salaries are fixed, so a cheaper copy does not lower your payroll. It frees teacher hours for teaching, doubt classes and quicker results.
+
+Where Evalezy fits
+For salaries of government, college and coaching faculty and a year’s checking load, read how many hours teachers spend checking copies . To size a plan, use the pricing calculator .
+
+Book a demo
+
+## Sources
+
+- NCFE Schools careers: Teacher salary in India by city (3 July 2026) (checked 9 December 2026)
+- School Jobs India: Teacher Salary Report 2026 (checked 9 December 2026)
+- CBSE marking scheme 2025, Class X Mathematics: 20 answer books in 8 hours (checked 9 December 2026)
+
+## Frequently asked questions
+How long does a teacher take to check one answer sheet? +
+It depends on the paper. For board evaluation CBSE expects 20 answer books in an 8-hour day in main subjects, which is about 24 minutes for an 80-mark script.
+
+How much does AI copy checking cost per answer sheet? +
+Evalezy charges by the page checked. A 24-page answer book costs about ₹17 on the Starter yearly plan and ₹24 pay as you go, before 18% GST. Teacher review time is extra.
+
+Does AI copy checking replace teachers? +
+No. The AI does the first pass; a teacher reviews, edits and releases the marks. What changes is how many hours that takes.
+
+On this page
+
+- Teacher pay by city
+- Cost per copy
+- Time
+- Accuracy
+- If review takes longer
+- How we worked it out
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
+Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
+# Where Evalezy Stands: AI Checkers Compared | Evalezy
+URL: https://evalezy.com/blog/where-evalezy-stands-ai-answer-sheet-evaluation/
+
+- Home
+- / Blog
+- / Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Compare
+
+# Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+A positioning map and scorecard of answer sheet evaluation tools in India and abroad: where Evalezy leads, where others do better, and what no score tells you.
+By the Evalezy team · 9 December 2026· 7 min read
+
+## Key takeaways
+
+- Across 41 answer-sheet evaluation tools in our research, Evalezy documents 12 of 14 capabilities; the next widest document 9.
+- Evalezy is not the best choice for everything: it does not offer indian languages or integrity checks.
+- OMR is still the right tool for bubble sheets, and on-screen marking for exams where human examiners must award every mark.
+- These scores count published capabilities. They do not measure marking accuracy; only a pilot on your copies does.
+
+Disclosure
+Evalezy is our product. We scored every tool, ours included, only on what is published, as read from 22 October 2026 to 30 November 2026. Check any line against the sources.
+
+## Where everyone stands
+Marking depth and exam workflow 41 tools. Further right marks more kinds of answers; higher up handles more of the exam process.
+- Evalezy
+- Indian vendors
+- Global vendors
+
+- 0%0%
+
+- 25%25%
+
+- 50%50%
+
+- 75%75%
+
+- 100%100%WORKFLOW-FIRSTEND TO ENDPOINT TOOLSMARKING-FIRSTMarking depth →Exam-workflow coverage →Eklavvya: marking 79%, workflow 50% (9 of 14) · AI copy checkingEklavvyaSmart Paper: marking 64%, workflow 0% (4.5 of 14) · AI copy checkingCrazyGoldFish: marking 71%, workflow 21% (6.5 of 14) · AI copy checkingExtramarks: marking 43%, workflow 14% (4 of 14) · LMS with AI gradingSuperKalam: marking 50%, workflow 0% (3.5 of 14) · UPSC answer writingAnswerWriting: marking 50%, workflow 0% (3.5 of 14) · UPSC answer writingPrepAiro: marking 50%, workflow 7% (4 of 14) · UPSC answer writingCollectorBabu: marking 29%, workflow 0% (2 of 14) · UPSC answer writingLikhit: marking 50%, workflow 7% (4 of 14) · UPSC answer writingAcadine: marking 86%, workflow 29% (8 of 14) · AI copy checkingEddyOwl: marking 71%, workflow 29% (7 of 14) · AI copy checkingChanakya AI: marking 71%, workflow 57% (9 of 14) · AI copy checkingDeepGrade: marking 57%, workflow 21% (5.5 of 14) · AI copy checkingTCS iON: marking 14%, workflow 29% (3 of 14) · On-screen markingTCS iONMeritTrac: marking 7%, workflow 43% (3.5 of 14) · On-screen markingMeritTracCoempt Onmark: marking 21%, workflow 57% (5.5 of 14) · On-screen markingExcelsoft Saras: marking 29%, workflow 36% (4.5 of 14) · On-screen markingMercer | Mettl: marking 14%, workflow 21% (2.5 of 14) · On-screen markingDEXIT Global: marking 21%, workflow 57% (5.5 of 14) · On-screen markingGradescope: marking 64%, workflow 64% (9 of 14) · Scan-and-gradeGradescopeCrowdmark: marking 50%, workflow 57% (7.5 of 14) · Scan-and-gradeRM Assessor: marking 43%, workflow 50% (6.5 of 14) · On-screen markingInspera Assessment: marking 43%, workflow 43% (6 of 14) · On-screen markingSurpass Scora: marking 57%, workflow 29% (6 of 14) · AI copy checkingTop Marks AI: marking 71%, workflow 50% (8.5 of 14) · AI copy checkingEdexia: marking 71%, workflow 50% (8.5 of 14) · AI copy checkingstylus: marking 57%, workflow 43% (7 of 14) · AI copy checkingAkindi: marking 0%, workflow 14% (1 of 14) · OMR / bubble sheetsZipGrade: marking 14%, workflow 14% (2 of 14) · OMR / bubble sheetsGradeCam: marking 0%, workflow 0% (0 of 14) · OMR / bubble sheetsCoGrader: marking 71%, workflow 57% (9 of 14) · AI grading assistantCoGraderEssayGrader: marking 71%, workflow 50% (8.5 of 14) · AI grading assistantBrisk: marking 50%, workflow 29% (5.5 of 14) · LMS with AI gradingMagicSchool: marking 57%, workflow 29% (6 of 14) · LMS with AI gradingWritable: marking 57%, workflow 14% (5 of 14) · LMS with AI gradingTurnitin: marking 57%, workflow 57% (8 of 14) · LMS with AI gradingGrade Direct: marking 86%, workflow 36% (8.5 of 14) · AI grading assistantNo More Marking: marking 36%, workflow 43% (5.5 of 14) · AI grading assistantTimelyGrader: marking 71%, workflow 29% (7 of 14) · AI grading assistantOlex.AI: marking 43%, workflow 29% (5 of 14) · AI grading assistantEvalezy: marking 86%, workflow 86% (12 of 14) · AI copy checkingEvalezy
+Source: Evalezy Research, answer sheet evaluation landscape , vendor documentation read 22 October 2026 to 30 November 2026.
+Show the data as a table
+Tool | Marking depth | Workflow coverage |
+
+Evalezy | 86% | 86% |
+Eklavvya | 79% | 50% |
+Smart Paper | 64% | 0% |
+CrazyGoldFish | 71% | 21% |
+Extramarks | 43% | 14% |
+SuperKalam | 50% | 0% |
+AnswerWriting | 50% | 0% |
+PrepAiro | 50% | 7% |
+CollectorBabu | 29% | 0% |
+Likhit | 50% | 7% |
+Acadine | 86% | 29% |
+EddyOwl | 71% | 29% |
+Chanakya AI | 71% | 57% |
+DeepGrade | 57% | 21% |
+TCS iON | 14% | 29% |
+MeritTrac | 7% | 43% |
+Coempt Onmark | 21% | 57% |
+Excelsoft Saras | 29% | 36% |
+Mercer | Mettl | 14% | 21% |
+DEXIT Global | 21% | 57% |
+Gradescope | 64% | 64% |
+Crowdmark | 50% | 57% |
+RM Assessor | 43% | 50% |
+Inspera Assessment | 43% | 43% |
+Surpass Scora | 57% | 29% |
+Top Marks AI | 71% | 50% |
+Edexia | 71% | 50% |
+stylus | 57% | 43% |
+Akindi | 0% | 14% |
+ZipGrade | 14% | 14% |
+GradeCam | 0% | 0% |
+CoGrader | 71% | 57% |
+EssayGrader | 71% | 50% |
+Brisk | 50% | 29% |
+MagicSchool | 57% | 29% |
+Writable | 57% | 14% |
+Turnitin | 57% | 57% |
+Grade Direct | 86% | 36% |
+No More Marking | 36% | 43% |
+TimelyGrader | 71% | 29% |
+Olex.AI | 43% | 29% |
+
+## Scorecard: AI copy checking tools
+Capabilities documented, out of 14 Tools built for AI copy checking. A partial capability counts half.
+- Evalezy
+- Indian vendors
+- Global vendors
+
+- Evalezy 12 of 14
+- Eklavvya 9 of 14
+- Chanakya AI 9 of 14
+- Top Marks AI 8.5 of 14
+- Edexia 8.5 of 14
+- Acadine 8 of 14
+- EddyOwl 7 of 14
+- stylus 7 of 14
+- CrazyGoldFish 6.5 of 14
+- Surpass Scora 6 of 14
+- DeepGrade 5.5 of 14
+- Smart Paper 4.5 of 14
+Source: the same research. A capability a vendor has but does not publish is not counted.
+Show the data as a table
+Tool | Score | Marking depth | Workflow coverage |
+
+Evalezy | 12 | 86% | 86% |
+Eklavvya | 9 | 79% | 50% |
+Chanakya AI | 9 | 71% | 57% |
+Top Marks AI | 8.5 | 71% | 50% |
+Edexia | 8.5 | 71% | 50% |
+Acadine | 8 | 86% | 29% |
+EddyOwl | 7 | 71% | 29% |
+stylus | 7 | 57% | 43% |
+CrazyGoldFish | 6.5 | 71% | 21% |
+Surpass Scora | 6 | 57% | 29% |
+DeepGrade | 5.5 | 57% | 21% |
+Smart Paper | 4.5 | 64% | 0% |
+
+The widest after Evalezy: Eklavvya, Chanakya AI, Gradescope, CoGrader at 9 of 14. Prices and support are compared in AI copy checking software in India .
+
+## AI checking vs the other ways of checking
+| Teacher by hand | OMR | On-screen marking | Chatbot | Evalezy |
+
+Handwritten written answers | Yes | No | A human marks them on screen | One at a time | Yes, in bulk |
+Who gives the marks | Teacher | Machine | Human examiner | The model, in a chat | AI drafts, teacher releases |
+Same scheme for every copy | Depends on the teacher | Yes | Depends on examiners | Can drift | Yes |
+Written feedback | If time allows | No | Limited | In the chat | On the copy and per question |
+Best for | Small sets, high stakes | Bubble sheets | Board and university exams | Trying one answer | School, coaching and college tests |
+
+More on each: AI vs manual , OMR vs AI , on-screen marking and ChatGPT .
+
+## Where others do better
+
+- Indian languages: Evalezy does not document this. 4 other tools do, including Eklavvya, CrazyGoldFish, PrepAiro, Acadine.
+- Integrity checks: Evalezy does not document this. 5 other tools do, including Top Marks AI, Edexia, CoGrader, EssayGrader.
+- Examiner-marked public exams: if the rules require a human to award every mark, buy on-screen marking.
+- Objective-only tests: an OMR tool is simpler and cheaper.
+
+## How we scored
+Fourteen capabilities in two groups: marking (reading handwriting, marking written answers, maths working, schemes, partial marks, typed answers, Indian languages) and exam workflow (bulk upload, identifying the student, annotated copy, teacher review, question paper import, API, integrity checks). Yes counts one, partial counts half. The full report has every line with its source, and a download of the data.
+What no score tells you is how well a tool marks your students’ handwriting. For that, read how to measure AI checking accuracy .
+Where Evalezy fits
+Evalezy checks scanned handwritten copies in bulk, returns a red-pen copy and waits for a teacher to release the marks. See a checked copy and judge for yourself.
+
+Book a demo
+
+## Sources
+
+- Evalezy Research: AI answer sheet evaluation landscape 2026, with per-vendor source links (checked 9 December 2026)
+
+## Frequently asked questions
+Which is the best AI answer sheet checking software? +
+It depends on the exam. On breadth of published capabilities, Evalezy leads our research of 41 tools. If you need Indian-language answer papers or integrity checks, other tools document those and Evalezy does not.
+
+Is this an independent ranking? +
+No. Evalezy makes one of the tools compared. The scoring uses only what each vendor publishes, and the full data with source links is on our research page so you can check it.
+
+Does a higher score mean more accurate marking? +
+No. The score counts which capabilities a vendor documents. Accuracy has to be measured on your own copies.
+
+On this page
+
+- The map
+- Scorecard
+- AI vs other ways of checking
+- Where others do better
+- How we scored
+See a copy checked in red pen
+A real 7-page answer sheet, checked by Evalezy.
+See the sample
+
+## Keep reading
+Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
+Read
+Compare
+Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
+Read
+
+## See your own copies checked.
+Book a 20-minute demo. Bring a question paper and a few scanned answer sheets, and watch Evalezy check them in red pen.
+
+Book a demo See a real checked copy
+
+
+---
+
 # AI Answer Sheet Checking Software 2027: Guide | Evalezy
 URL: https://evalezy.com/blog/ai-answer-sheet-checking-software-2027/
 
@@ -5933,13 +6711,13 @@ See the sample
 
 ## Keep reading
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Highlight Spelling and Grammar Errors on English Answer Sheets with AI
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -6090,11 +6868,11 @@ See the sample
 For developers
 Handwritten Answer Grading API: OCR, Vision Models, Build vs Buy
 Read
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
-Guides
-Bulk Answer Sheet Checking Software: How Schools Can Evaluate Hundreds of Copies Faster
+AI checking
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 
 ## See your own copies checked.
@@ -6406,13 +7184,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
-Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -7309,13 +8087,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Highlight Spelling and Grammar Errors on English Answer Sheets with AI
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -7472,13 +8250,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
-Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -7623,13 +8401,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Read
-Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
-Read
-Compare
-Eklavvya Alternatives: AI Answer Sheet Evaluation and On-Screen Marking Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -7780,13 +8558,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Read
-Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
-Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -7928,13 +8706,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Read
-Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
-Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -8072,13 +8850,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Read
-Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
-Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -8211,13 +8989,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Highlight Spelling and Grammar Errors on English Answer Sheets with AI
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -8342,8 +9120,8 @@ Read
 Case studies
 Case Study: A Class IX Social Science Copy, Photographed on a Phone and Checked by AI
 Read
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 
 ## See your own copies checked.
@@ -8578,13 +9356,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -8890,13 +9668,13 @@ See the sample
 
 ## Keep reading
 Compare
+Teachers vs AI Copy Checking: Salary, Time and Cost per Copy in Six Indian Cities
+Read
+Compare
+Where Does Evalezy Stand? AI Copy Checking vs Teachers, OMR, OSM and Other AI Tools
+Read
+Compare
 AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)
-Read
-Compare
-Checking Answer Sheets with ChatGPT or Gemini vs an AI Copy Checker: What Works
-Read
-Compare
-Gradescope Alternatives for Handwritten Answer Sheets: 4 Tools Compared (2026)
 Read
 
 ## See your own copies checked.
@@ -9029,8 +9807,8 @@ Read
 Case studies
 Case Study: A Class IX Social Science Copy, Photographed on a Phone and Checked by AI
 Read
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 
 ## See your own copies checked.
@@ -9140,8 +9918,8 @@ Read
 Case studies
 Case Study: One Maths Answer Copy, Checked by a Teacher and by AI
 Read
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 
 ## See your own copies checked.
@@ -9422,13 +10200,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -9599,13 +10377,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -9763,13 +10541,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
@@ -10801,11 +11579,11 @@ See the sample
 For developers
 How AI-Based Evaluation Software Helps EdTech Platforms Scale Their Assessment Process
 Read
-Guides
-Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges
+AI checking
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
-Guides
-Bulk Answer Sheet Checking Software: How Schools Can Evaluate Hundreds of Copies Faster
+AI checking
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 
 ## See your own copies checked.
@@ -11505,13 +12283,13 @@ See the sample
 
 ## Keep reading
 AI checking
-How to Automate UPSC and Competitive Exam Answer Evaluation Using AI
+How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question
 Read
 AI checking
-AI Copy Checking Price per Page: How Page Billing Works and How to Pick a Plan
+AI Copy Checking for CBSE Answer Sheets: Following the Marking Scheme
 Read
 AI checking
-Choose the Pen Before Checking: Handwriting, Ink and Darkness on AI-Checked Copies
+AI Copy Checking for ICSE and ISC Answer Sheets: What to Set Up and What to Check
 Read
 
 ## See your own copies checked.
