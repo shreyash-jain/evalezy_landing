@@ -48,6 +48,17 @@ export const POSTS: Post[] = [
     pages: ["/bulk-upload/", "/for/schools/", "/onsite/", "/copy-checking-software/"],
   },
   {
+    slug: "automate-upsc-competitive-exam-answer-evaluation-ai",
+    title: "How to Automate UPSC and Competitive Exam Answer Evaluation Using AI",
+    seoTitle: "Automate UPSC Answer Evaluation with AI",
+    description: "Automate UPSC, State PSC and other descriptive exam evaluation with AI: intake, rubric, auto-check, mentor review, release, and what to keep manual.",
+    category: "AI checking",
+    published: "2026-12-08",
+    readMins: 8,
+    keywords: ["automate UPSC answer evaluation", "AI answer evaluation for competitive exams", "UPSC test series automation", "State PSC mains answer checking", "AI evaluation of descriptive answers", "UPSC coaching software answer checking", "auto check answer sheets"],
+    pages: ["/for/upsc-answer-writing/", "/for/coaching-institutes/", "/typed-answers/", "/marking-scheme/"],
+  },
+  {
     slug: "ai-copy-checking-software-india-price-support-compared",
     title: "AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)",
     seoTitle: "AI Copy Checking Software in India: Prices Compared",
