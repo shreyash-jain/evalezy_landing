@@ -37,6 +37,17 @@ export const POSTS: Post[] = [
     pages: ["/copy-checking-software/", "/for/schools/", "/for/colleges-universities/", "/best-ai-copy-checking-software/"],
   },
   {
+    slug: "bulk-answer-sheet-checking-software",
+    title: "Bulk Answer Sheet Checking Software: How Schools Can Evaluate Hundreds of Copies Faster",
+    seoTitle: "Bulk Answer Sheet Checking Software for Schools",
+    description: "Check hundreds of answer copies faster: how bulk checking works, scanning a class set, student matching, review in batches and an exam-week timetable.",
+    category: "Guides",
+    published: "2026-12-08",
+    readMins: 8,
+    keywords: ["bulk answer sheet checking software", "bulk answer sheet evaluation", "check hundreds of answer copies", "bulk upload answer sheets", "school exam copy checking software", "batch grading handwritten exams", "answer sheet scanning for schools"],
+    pages: ["/bulk-upload/", "/for/schools/", "/onsite/", "/copy-checking-software/"],
+  },
+  {
     slug: "ai-copy-checking-software-india-price-support-compared",
     title: "AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)",
     seoTitle: "AI Copy Checking Software in India: Prices Compared",
