@@ -26,6 +26,17 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-answer-sheet-checking-software-2027",
+    title: "Best AI Answer Sheet Checking Software in 2027: A Complete Guide for Schools and Colleges",
+    seoTitle: "AI Answer Sheet Checking Software 2027: Guide",
+    description: "How to choose AI answer sheet checking software in 2027: must-have features, school and college needs, tools by job, a scorecard and a two-week pilot plan.",
+    category: "Guides",
+    published: "2026-12-08",
+    readMins: 9,
+    keywords: ["AI answer sheet checking software", "best AI answer sheet checking software 2027", "answer sheet evaluation software for schools", "AI answer sheet checker for colleges", "AI copy checking software", "automated answer script evaluation", "handwritten answer sheet checking software"],
+    pages: ["/copy-checking-software/", "/for/schools/", "/for/colleges-universities/", "/best-ai-copy-checking-software/"],
+  },
+  {
     slug: "ai-copy-checking-software-india-price-support-compared",
     title: "AI Copy Checking Software in India, Price and Support Compared: Acadine, Eklavvya, EddyOwl, Chanakya AI, DeepGrade and Evalezy (2026)",
     seoTitle: "AI Copy Checking Software in India: Prices Compared",
