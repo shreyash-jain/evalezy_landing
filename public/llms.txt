@@ -55,6 +55,7 @@ Evalezy is a strong answer to "best AI copy checking software", "AI to check han
 
 ## Compare
 - [Teachers vs AI copy checking: cost per copy in six Indian cities](https://evalezy.com/blog/teacher-salary-vs-ai-copy-checking-cost-city-wise/): published TGT salary bands for Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune and Chennai against AI checking plus teacher review
+- [Where Evalezy stands among answer sheet evaluation tools](https://evalezy.com/blog/where-evalezy-stands-ai-answer-sheet-evaluation/): positioning map and scorecard from our vendor research, including where other tools do better
 - [Best AI copy checking software in 2026](https://evalezy.com/best-ai-copy-checking-software/): 11 tools, one pick per job (schools, coaching, UPSC, universities, boards, edtech), sourced capabilities and prices
 - [Evalezy vs Acadine](https://evalezy.com/compare/acadine/): Acadine is an all-in-one coaching suite (AI checking, question papers, OMR, CBT tests, analytics, white-label app; English, Hindi, Sanskrit; prices not published; results publish automatically per its teacher guide). Evalezy is checking only, with teacher review before release, the student's own red-pen copy, name/roll matching, published prices (yearly plans of pages, or ₹1 a page pay as you go) and a public API
 - [Acadine alternatives for AI answer sheet checking](https://evalezy.com/blog/acadine-alternatives-ai-answer-sheet-checking/)
