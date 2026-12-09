@@ -24,6 +24,7 @@ export const COMPARE_NAV = [{ slug: "acadine", label: "Evalezy vs Acadine" }, ..
 export const RESOURCE_NAV = [
   { href: "/tutorials/", label: "Video tutorials" },
   { href: "/how-it-works/", label: "How it works" },
+  { href: "/samples/", label: "Checked copies" },
   { href: "/sample/", label: "See a checked copy" },
   { href: "/side-by-side/", label: "AI vs teacher: one copy" },
   { href: "/case-studies/", label: "Case studies" },
