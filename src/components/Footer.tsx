@@ -16,6 +16,7 @@ export function Footer() {
         { href: "/tutorials/", label: "Video tutorials" },
         ...PRODUCT_NAV.map((p) => ({ href: p.href, label: p.label })),
         { href: "/pricing/", label: "Pricing" },
+        { href: "/samples/", label: "Checked copies" },
         { href: "/sample/", label: "See a checked copy" },
         { href: "/side-by-side/", label: "AI vs teacher: one copy" },
         { href: "/case-studies/", label: "Case studies" },

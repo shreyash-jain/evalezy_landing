@@ -5,6 +5,7 @@ import { COMPARISONS, VENDOR_COMPARISONS } from "@/content/comparisons";
 import { BEST_PATH, BEST_UPDATED } from "@/content/bestTools";
 import { POSTS, postPath } from "@/content/posts";
 import { LANDSCAPE_SLUG, RESEARCH_UPDATED } from "@/app/research/data/landscape";
+import { SAMPLES, samplePath } from "./samples";
 
 export interface Route {
   path: string;
@@ -16,6 +17,7 @@ export function allRoutes(): Route[] {
   return [
     { path: "/", priority: 1 },
     ...PAGES.map((p) => ({ path: p.path, priority: p.group === "product" ? 0.9 : 0.8 })),
+    ...SAMPLES.map((s) => ({ path: samplePath(s.slug), priority: 0.8 })),
     ...AUDIENCES.map((a) => ({ path: `/for/${a.slug}/`, priority: 0.8 })),
     { path: BEST_PATH, priority: 0.9, lastModified: BEST_UPDATED },
     ...COMPARISONS.map((c) => ({ path: `/compare/${c.slug}/`, priority: 0.7 })),

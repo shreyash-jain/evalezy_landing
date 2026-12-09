@@ -72,6 +72,7 @@ export function Nav() {
         <nav aria-label="Main" className="hidden items-center gap-0.5 xl:flex">
           <Trigger k="product" label="Product" />
           <Trigger k="solutions" label="Who it's for" />
+          <Link href="/samples/" className={`${link} whitespace-nowrap`} onMouseEnter={() => setOpen(null)} data-track="view_sample">Checked copies</Link>
           <Link href="/pricing/" className={link} onMouseEnter={() => setOpen(null)}>Pricing</Link>
           {/* 2xl only: below that the row is full; Resources lists Video tutorials first. */}
           <Link href="/tutorials/" className={`${link} hidden 2xl:inline-flex`} onMouseEnter={() => setOpen(null)}>Tutorials</Link>
