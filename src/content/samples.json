@@ -1,5 +1,566 @@
 [
  {
+  "slug": "tamil-civil-services",
+  "title": "Civil Services General Studies (Tamil)",
+  "category": "Competitive exams",
+  "subject": "General Studies",
+  "language": "Tamil",
+  "awarded": 21.5,
+  "total": 30,
+  "pages": 4,
+  "paperPages": 1,
+  "questions": [
+   {
+    "label": "8",
+    "awarded": 5.5,
+    "max": 6,
+    "feedback": "2005, 100 நாள் வேலை, ஊதியம் ரூ.135–214 போன்ற முக்கிய அம்சங்களை எழுதியது நன்று. வேலை அட்டை பற்றி குறிப்பிடவில்லை; மேலும் 50 சொற்களுக்குள் விடையை சுருக்க வேண்டும்.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "50 சொற்களுக்கு மேல் எழுதியுள்ளாய்"
+     }
+    ]
+   },
+   {
+    "label": "9",
+    "awarded": 3,
+    "max": 6,
+    "feedback": "2000-ல் மில்லினியம் உச்சி மாநாடு, 8 இலக்குகள், 48 குறிகாட்டிகள் என துல்லியமாகத் தொடங்கி, இலக்குகளைப் பட்டியலிட்டது நன்று. ஆனால் 2015 இலக்கு ஆண்டு, வறுமை ஒழிப்பு விகிதம் போன்ற விவரங்களும், SDG-க்கு முன்னோடி என்ற மதிப்பீடும் இல்லை. அடுத்த முறை காலக்கெடு மற்றும் சாதனை/குறைபாடு ஒரு வரியில் சேர்த்து, 50 சொற்களுக்குள் சுருக்கவும்.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "2015 இலக்கு ஆண்டு குறிப்பிடப்படவில்லை"
+     },
+     {
+      "lost": 0.5,
+      "reason": "பெரும்பாலான இலக்குகள் சரியாக உள்ளது; HIV/உலகளாவிய கூட்டு துல்லியமின்றி வகைப்படுத்தப்பட்டது"
+     },
+     {
+      "lost": 0.5,
+      "reason": "50 சொற்களுக்கு சற்று அதிகமாக உள்ளது"
+     },
+     {
+      "lost": 1.5,
+      "reason": "SDG முன்னோடி என்ற மதிப்பீடோ சாதனை/குறைபாடோ இல்லை"
+     }
+    ]
+   },
+   {
+    "label": "10",
+    "awarded": 5,
+    "max": 6,
+    "feedback": "முப்படை ஆட்சேர்ப்பு, 4 ஆண்டு சேவை, 25% நிரந்தர பணியாமை, சேவா நிதி மற்றும் நோக்கங்களை தெளிவாக பட்டியலிட்டுள்ளாய் - மிகவும் நன்று. ஆனால் வயது வரம்பு 17.5-21 ஆக இருக்க வேண்டும்; 17.5-23 என எழுதியது தவறு. அடுத்த முறை 50 சொற்களுக்குள் சுருக்கி, உண்மையான புள்ளிவிவரங்களை சரிபார்த்து எழுதவும்.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "வயது வரம்பு 17.5-23 என தவறாக எழுதியுள்ளாய்; 25%, சேவா நிதி சரி"
+     },
+     {
+      "lost": 0.5,
+      "reason": "50 சொற்களுக்கு மிக அதிகமாக எழுதியுள்ளாய்"
+     }
+    ]
+   },
+   {
+    "label": "11",
+    "awarded": 4.5,
+    "max": 6,
+    "feedback": "பல்வேறு பிரிவுகளுக்கான திட்டங்களை ஒழுங்காக, சரியான பெயர்களுடன் பட்டியலிட்டதற்காக மதிப்பெண் கிடைத்தது. ஆனால் சமூக நலத் திட்டம் என்றால் என்ன, அதன் நோக்கம் என்ன என்ற வரையறை இல்லாததால் கருத்து தெளிவுக்கு மதிப்பெண் குறைகிறது.",
+    "cuts": [
+     {
+      "lost": 1.5,
+      "reason": "சமூக நலத்திட்டத்தின் வரையறையோ நோக்கமோ எழுதப்படவில்லை; திட்டப் பட்டியல் மட்டுமே உள்ளது"
+     }
+    ]
+   },
+   {
+    "label": "12",
+    "awarded": 3.5,
+    "max": 6,
+    "feedback": "சட்டத்தின் ஆண்டு, விசாகா வழிகாட்டுதல் தொடர்பு, ICC குழு மற்றும் 90 நாட்கள் காலஅளவு போன்றவற்றை சரியாக எழுதியுள்ளாய் - நன்று. ஆனால் சட்டம் அரசு, தனியார், ஒழுங்கமைக்கப்படாத துறை என அனைத்துப் பணியிடங்களுக்கும் பொருந்தும் என்ற வரையறை முற்றிலும் விடுபட்டுள்ளது; அபராதத் தொகையும் தவறாக உள்ளது. அடுத்த முறை சட்டத்தின் பாதுகாப்பு வரம்பு (scope) பற்றி ஒரு வரி நிச்சயம் சேர்க்கவும்.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "ICC, 90 நாட்கள், புகார் காலஅளவு சரி; ஆனால் Local Committee இல்லை, அபராதம் Rs 5000 என்பது தவறு"
+     },
+     {
+      "lost": 1.5,
+      "reason": "அரசு, தனியார், ஒழுங்கமைக்கப்படாத துறை உள்ளிட்ட செல்லுபடி எல்லை பற்றி எதுவும் எழுதவில்லை"
+     },
+     {
+      "lost": 0.5,
+      "reason": "சுருக்கமாக, சொல் எல்லைக்குள் அமைந்துள்ளது; ஆனால் அபராதத் தொகை போன்ற தவறான தகவல்கள் உள்ளன"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "upsc-gs1",
+  "title": "UPSC Mains General Studies 1",
+  "category": "Competitive exams",
+  "subject": "General Studies 1 (Indian heritage, culture and history)",
+  "language": "English",
+  "awarded": 17.5,
+  "total": 30,
+  "pages": 6,
+  "paperPages": 1,
+  "questions": [
+   {
+    "label": "1",
+    "awarded": 4.5,
+    "max": 10,
+    "feedback": "You have structured the answer well under academic heritage and cultural exchange, and correctly cited Hieun Tsang's visit during Harsha's era. However, the question demands the travellers' accounts themselves - Hieun Tsang's description of Nalanda's curriculum, admissions and I-Tsing's observations are missing, and Fahien never visited Nalanda. Next time devote at least half the answer to what each traveller actually recorded.",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "Curriculum and admissions of Mahavihara not elaborated"
+     },
+     {
+      "lost": 2,
+      "reason": "Hieun Tsang's actual account of academic life missing"
+     },
+     {
+      "lost": 2,
+      "reason": "I-Tsing's account absent, Fahien reference misplaced"
+     },
+     {
+      "lost": 0.5,
+      "reason": "Exchange with Tibet and Central Asia not mentioned"
+     }
+    ]
+   },
+   {
+    "label": "2",
+    "awarded": 6.5,
+    "max": 10,
+    "feedback": "You have covered all three fields asked - literature, art and architecture - with correct examples like Hasan Nizami, Pietra Dura and the true arch under Balban. However, key names such as Barani, Amir Khusrau, qawwali and the Quwwat-ul-Islam mosque are missing, and the synthesis of Persian and Indian traditions is only asserted, not explained. Next time, name the standard chroniclers and monuments for each field and show how the two cultures blended.",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "Synthesis of Persian and Indian traditions is asserted but not developed"
+     },
+     {
+      "lost": 1,
+      "reason": "Barani, Amir Khusrau and Sanskrit-Persian translations missing"
+     },
+     {
+      "lost": 1,
+      "reason": "Qawwali and calligraphy synthesis not mentioned"
+     },
+     {
+      "lost": 0.5,
+      "reason": "Quwwat-ul-Islam mosque and Indo-Islamic style not named"
+     }
+    ]
+   },
+   {
+    "label": "3",
+    "awarded": 6.5,
+    "max": 10,
+    "feedback": "You have correctly identified the Moderates and covered the economic critique with Naoroji and R.C. Dutt, plus constitutional methods like petitions and prayers. However, the point on exposing British misrule and laying the movement's foundations is only touched in passing, and the challenges section takes space away from contributions. Next time, devote more of the 150 words to contributions - e.g. Congress sessions, political education - with one line each on specific leaders.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "Naoroji, Gokhale, Dutt named but Ranade and Banerjea missing"
+     },
+     {
+      "lost": 1,
+      "reason": "Petitions and prayers given but Congress sessions and political education not developed"
+     },
+     {
+      "lost": 2,
+      "reason": "Exposing British misrule not developed; only a closing line on national consciousness"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "upsc-gs4-hindi",
+  "title": "UPSC Mains General Studies 4 (Ethics), Hindi medium",
+  "category": "Competitive exams",
+  "subject": "General Studies 4: Ethics, Integrity and Aptitude",
+  "language": "Hindi",
+  "awarded": 18.5,
+  "total": 30,
+  "pages": 6,
+  "paperPages": 1,
+  "questions": [
+   {
+    "label": "1. (a)",
+    "awarded": 6,
+    "max": 10,
+    "feedback": "आपने नैतिकता की परिभाषा दी और आवश्यकता को उदयपुर, शबरीमाला, Oxfam, COP-26 जैसे उदाहरणों तथा कामू के उद्धरण के साथ अच्छी संरचना में समझाया है। परिभाषा अधूरी है - नैतिकता केवल सामाजिक व्यवस्था नहीं, अच्छे-बुरे आचरण के नैतिक सिद्धांत भी हैं; यह बिंदु जोड़ना था। अगली बार परिभाषा में नैतिक सिद्धांतों और व्यक्तिगत आचरण के पहलू को भी लिखें।",
+    "cuts": [
+     {
+      "lost": 1.33,
+      "reason": "परिभाषा में नैतिक सिद्धांतों/अच्छे-बुरे आचरण का पहलू अनुपस्थित, केवल सामाजिक व्यवस्था बताया"
+     },
+     {
+      "lost": 1.33,
+      "reason": "आवश्यकता के बिंदु सूचीबद्ध हैं, गहराई से व्याख्या नहीं"
+     },
+     {
+      "lost": 1.34,
+      "reason": "उदाहरण दिये पर उनकी व्याख्या अधूरी है"
+     }
+    ]
+   },
+   {
+    "label": "1. (b)",
+    "awarded": 6.5,
+    "max": 10,
+    "feedback": "परिवार की भूमिका को अनुकरण, निर्देश, उपहार-दंड जैसे तरीकों से समझाना और बौदुआ व डॉ. कलाम का उल्लेख आपकी तैयारी दिखाता है। लेकिन मूल्यों की स्पष्ट परिभाषा (जैसे - वे मानक जो व्यक्ति के निर्णयों व व्यवहार का मार्गदर्शन करते हैं) नहीं दी गई और उत्तर बिना निष्कर्ष के रुक जाता है। अगली बार परिभाषा, बिंदु और निष्कर्ष की संरचना पूरी रखें।",
+    "cuts": [
+     {
+      "lost": 1.33,
+      "reason": "मूल्यों की स्पष्ट परिभाषा नहीं दी गई, केवल उदाहरण"
+     },
+     {
+      "lost": 0.33,
+      "reason": "परिवार की भूमिका तरीकों सहित पूरी समझाई"
+     },
+     {
+      "lost": 1.84,
+      "reason": "परिवार से सीखे मूल्यों के उदाहरण सीमित हैं"
+     }
+    ]
+   },
+   {
+    "label": "2. (a)",
+    "awarded": 6,
+    "max": 10,
+    "feedback": "आपने उद्धरण के तीनों भागों - रास्ता जानना, चलना और दिखाना - को क्रम से समझाया और PUCL रिपोर्ट, शास्त्री जी तथा गांधीजी के उदाहरण देकर तर्क पुष्ट किया, यह अच्छा है। अंक इसलिए कम मिले क्योंकि 'रास्ता जानना' और 'रास्ता दिखाना' की व्याख्या संक्षिप्त है और नेतृत्व के गुणों (दूरदर्शिता, संवाद, प्रेरणा) की गहराई नहीं है। अगली बार प्रत्येक भाग को अलग शीर्षक में 2-3 पंक्तियों में विस्तार दें और एक और ठोस उदाहरण जोड़ें।",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "'रास्ता जानना' की व्याख्या संक्षिप्त है, ज्ञान/विशेषज्ञता की गहराई नहीं"
+     },
+     {
+      "lost": 0.5,
+      "reason": "आदर्श द्वारा नेतृत्व का विस्तार कम है, उदाहरण केवल नाम मात्र"
+     },
+     {
+      "lost": 1,
+      "reason": "'रास्ता दिखाना' की व्याख्या में मार्गदर्शन/प्रेरणा का पहलू अधूरा"
+     },
+     {
+      "lost": 1.5,
+      "reason": "उदाहरण बिना विवरण के हैं, नेतृत्व गुणों की पुष्टि अपर्याप्त"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cbse-class10-mathematics",
+  "title": "CBSE Class 10 Mathematics (Standard)",
+  "category": "CBSE Class 10",
+  "subject": "Mathematics (Standard)",
+  "language": "English",
+  "awarded": 78,
+  "total": 80,
+  "pages": 6,
+  "totalPages": 38,
+  "pageNumbers": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   10
+  ],
+  "paperPages": 6,
+  "paperPageNumbers": [
+   1,
+   4,
+   8,
+   10,
+   12,
+   13
+  ],
+  "credit": "A candidate's answer book published by CBSE (2025 model answers). The board's own marks are removed and the copy is checked fresh by Evalezy.",
+  "questions": [
+   {
+    "label": "1",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the equations x + 5 = 0 and 2x - 1 = 0 give different values of x, so the system has no solution. Well done matching option (A). Keep checking both equations carefully like this in every MCQ.",
+    "cuts": []
+   },
+   {
+    "label": "2",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly applied sin B = 1/4 to get sec B = 4/√15 and picked option (D). Your rough work on page 1 shows the right triangle method clearly. Keep writing such supporting steps neatly for longer questions.",
+    "cuts": []
+   },
+   {
+    "label": "3",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified √0.4 as an irrational number and matched it to option (D). Well done. Keep verifying such answers by checking whether the value can be written as a ratio of integers.",
+    "cuts": []
+   },
+   {
+    "label": "4",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that 0 cannot be the unit digit of 8^n, since powers of 8 end only in 8, 4, 2, 6. Well done. Keep checking the cycle of unit digits for such questions.",
+    "cuts": []
+   },
+   {
+    "label": "5",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly picked (A) x²+2x=0, whose discriminant 4 is greater than zero, giving real and distinct roots. Well done. Keep checking the discriminant b²-4ac for every option like you did in your rough work.",
+    "cuts": []
+   },
+   {
+    "label": "6",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose (A) 2, which matches the required value of b. Well done. Keep showing a line of working like product of zeroes = c/a = 1 to support your choice.",
+    "cuts": []
+   },
+   {
+    "label": "7",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the distance of point (a, -b) from the x-axis is b, matching option (C). Well done. Keep remembering that distance from the x-axis is the absolute value of the y-coordinate.",
+    "cuts": []
+   },
+   {
+    "label": "8",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose option (C) 3 cm, which matches the key. Well done - keep checking units like this in objective questions.",
+    "cuts": []
+   },
+   {
+    "label": "9",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that angle R is 60 degrees and angle B is 90 degrees, giving 150 degrees. Well done. Keep using the similarity of triangles to match corresponding angles like this.",
+    "cuts": []
+   },
+   {
+    "label": "10",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the probability of getting at least one head when two coins are tossed is 3/4, matching option (C). This is right since three of the four outcomes (HH, HT, TH) have at least one head. Keep writing the option letter and value clearly, as your handwriting was initially misread as 3/7.",
+    "cuts": []
+   },
+   {
+    "label": "11",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose option (D) 6 cm, which is the right diameter for the given tangents. Well done - keep verifying such results with the relation OP = √2 × AB/2 for a 90° angle between tangents.",
+    "cuts": []
+   },
+   {
+    "label": "12",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose (C) x < y, which matches the key since x = (√3−1)/2 and y = 2/√3 > x. Well done. Keep verifying such trig comparisons by substituting exact values.",
+    "cuts": []
+   },
+   {
+    "label": "13",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You chose option (B), which is the correct option for this question on parallel tangents of a circle. The copied option text '9' does not match the printed text 'Q', but the letter identifies the right option. Next time, copy the option text carefully so the answer is unambiguous.",
+    "cuts": []
+   },
+   {
+    "label": "14",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified (B) 45 as the value of 2x°, which matches the tangent-radius property. Well done - keep reading the figure carefully like this in every geometry MCQ.",
+    "cuts": []
+   },
+   {
+    "label": "15",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose (A) 30°, which matches tan θ = 10/10√3 giving 30°. Well done. Keep showing a quick working line in section B questions to secure method marks.",
+    "cuts": []
+   },
+   {
+    "label": "16",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose (C) 2:1, which matches the ratio of remaining wood to the cone's volume. Well done - keep reading such volume-ratio questions carefully.",
+    "cuts": []
+   },
+   {
+    "label": "17",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly applied the relation Mode = 3Median - 2Mean to get mean 13 and median 12, matching option (B). Well done. Keep double-checking option letters against the values to avoid slips.",
+    "cuts": []
+   },
+   {
+    "label": "18",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the most frequently obtained mark is the mode, choosing (C) with the right reasoning stated. This is exactly what the question tests. Keep writing the option letter along with the statement like this for clarity.",
+    "cuts": []
+   },
+   {
+    "label": "19",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the Assertion is false while the Reason is true, matching option (D). Well done. Keep checking both statements separately in assertion-reason questions to stay this accurate.",
+    "cuts": []
+   },
+   {
+    "label": "20",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the events are not complementary since P(E1) + P(E2) = 2/6 + 2/6 ≠ 1, while the Reason statement is true. Well done choosing option (D). Avoid writing a second answer for the same question, even if you strike it out later.",
+    "cuts": []
+   },
+   {
+    "label": "21",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You used the converse of the Basic Proportionality Theorem correctly to get DE||BC, and then worked through the angle equalities to show ∠5=∠6 and AB=AC. Your proof reaches the right conclusion, though the linear-pair route is longer than needed - simply adding ∠BDE=∠CED to the corresponding-angle equalities gives ∠B=∠C directly. Next time state that shorter angle chase to keep the proof tight.",
+    "cuts": []
+   },
+   {
+    "label": "22",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You correctly found 96 total cards and listed all 8 perfect squares to get 1/12, and your 2-digit count of 90 giving 45/48 is right. Both probabilities are correct, so full marks. Next time simplify 45/48 fully to 15/16 as the final answer.",
+    "cuts": []
+   },
+   {
+    "label": "23",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You used both elimination steps well - subtracting gave x - y = 1 and adding gave x + y = 3, leading correctly to x = 2 and y = 1. The working is clearly labelled with equation numbers, which makes it easy to follow. Next time, simplify 203x + 203y = 609 by dividing by 203 to show how x + y = 3 follows directly.",
+    "cuts": []
+   },
+   {
+    "label": "24",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You squared both given equations correctly and subtracted them neatly, using sec²θ - tan²θ = 1 to reach a² + n² = b² + m². Both rubric points are fully earned with clear step labelling. Keep writing the identity justification beside each step as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "25",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You set up PA² = PB² correctly and expanded both distance squares accurately to get x = y + 2, which proves the result. Just be careful copying the given points - you wrote A(-7, 1) though your working correctly used (x - 7)². Next time restate the given coordinates exactly as in the question before starting.",
+    "cuts": []
+   },
+   {
+    "label": "26",
+    "awarded": 1,
+    "max": 3,
+    "feedback": "You correctly squared sinθ+cosθ=x and reached 2sinθcosθ=x²-1, which earns the first mark. However this first attempt stops there and never shows the RHS simplification or the final link back to sin⁴θ+cos⁴θ. Next time finish the chain in one attempt - your later working on the next page shows you could have completed it fully.",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "RHS simplification 2-(2sinθcosθ)²/2 not done in this attempt"
+     },
+     {
+      "lost": 1,
+      "reason": "Final step linking to sin⁴θ+cos⁴θ = LHS missing in this attempt"
+     }
+    ]
+   },
+   {
+    "label": "27",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You used the isosceles triangle POQ and the tangent-radius property neatly to get ∠P=∠Q=15° and then θ=30°, finishing with sin2θ=√3/2. Every step matches the marking scheme, so full marks. Keep writing the reason beside each angle step as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "28",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You set up the contradiction correctly, showed 5 divides both p and q, and stated the contradiction against coprimality clearly - a complete proof. Nothing was lost here. Keep writing the final 'hence √5 is irrational' conclusion line as you did, since it earns the last mark.",
+    "cuts": []
+   },
+   {
+    "label": "29",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You factored 8x²-2x-3 correctly to get α = -1/2 and β = 3/4, and your sum (-15/4) and product (25/8) of the new zeroes are both right. The required polynomial 8x²+30x+25 is correct, and the alternate check with new zeroes -5/2 and -5/4 confirms it. Next time skip the struck-out false starts to keep the working clean.",
+    "cuts": []
+   },
+   {
+    "label": "30",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You compared a₁/a₂ and b₁/b₂ correctly and concluded the system is consistent with a unique solution, and your tables for both lines are accurate. The graph on page 18 plots both lines with a stated scale and shows the intersection at (4,4), giving the correct solution. Next time, also verify one plotted point of each line by substitution to double-check the graph before reading off the intersection.",
+    "cuts": []
+   },
+   {
+    "label": "31",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You correctly used the property that diagonals of a parallelogram bisect each other and found p = 8 and q = 3 by equating midpoints. Both diagonals AC = 3√2 and BD = √2 were computed correctly, and your conclusion that ABCD is not a rectangle follows. Next time double-check the copied coordinates (you first wrote D(7,9)) before starting the working.",
+    "cuts": []
+   },
+   {
+    "label": "32",
+    "awarded": 5,
+    "max": 5,
+    "feedback": "You built the cumulative frequency table correctly and used 75+p+q=120 to get p+q=45, then identified the median class 4-6 and applied the median formula accurately to find p=20 and q=25. Every step of the marking scheme is covered with correct figures. Keep writing the formula substitution this clearly in every statistics question.",
+    "cuts": []
+   },
+   {
+    "label": "33",
+    "awarded": 5,
+    "max": 5,
+    "feedback": "You set up the discriminant condition D ≥ 0 correctly and worked it through to p ≥ -1/2, then substituted back to get 4x² - 4x + 1 = 0 and the equal roots 1/2, 1/2 - the whole method is right. Watch the small slips: '4(p+1) ≥ 0' and 'x² - 2 + 1/4' should read 4(p+1/2) and x² - x + 1/4, so recheck each line before moving on.",
+    "cuts": []
+   },
+   {
+    "label": "34",
+    "awarded": 5,
+    "max": 5,
+    "feedback": "You correctly found r = 2.1 mm, the cylinder height H = 100 mm and the slant height l = 3.5 mm, and rightly used only the curved surfaces of the cylinder and both cones. Your final TSA of 1366.2 mm² is exactly right. Keep labelling each step (CSA of cylinder, CSA of cone) as clearly as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "35",
+    "awarded": 5,
+    "max": 5,
+    "feedback": "You set up the cone correctly with radius 7 cm and height 14 cm, and your slant height 15.4 cm is right. Both the remaining volume (2025.34 cm³) and surface area (1360.8 cm²) are worked out with the correct formulas and values. Keep boxing only your final answers after striking out rough figures neatly, as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "36",
+    "awarded": 4,
+    "max": 4,
+    "feedback": "You set up the AP correctly with a = 400 and d = 7.6 and worked all three parts cleanly, getting 438 m, 30.4 m and 2514 m. Every step matches the marking scheme, including using the 6th lane from part (i) in the sum. Keep writing the formula before substituting values, exactly as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "37",
+    "awarded": 4,
+    "max": 4,
+    "feedback": "You drew both situations and used tan 60° = BC/80√3 correctly to get BC = 240 m, then subtracted the 58 m base to get 182 m - both heights are right. Full marks. Keep labelling every point in your diagrams as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "38",
+    "awarded": 4,
+    "max": 4,
+    "feedback": "You worked out ∠POA = 120° step by step using the linear pair, and the fencing perimeter of 180 m is correct. The area of the mango region is also right, with the sector minus the equilateral triangle correctly set up. Next time, label the part you attempt clearly, since you wrote (iii)(b) but solved (iii)(a).",
+    "cuts": []
+   }
+  ]
+ },
+ {
   "slug": "cbse-class10-science",
   "title": "CBSE Class 10 Science",
   "category": "CBSE Class 10",
@@ -1213,6 +1774,309 @@
     "awarded": 4,
     "max": 4,
     "feedback": "You found f'(x) = e^x(sinx + cosx) correctly and solved tanx = -1 to get x = 3π/4, then used the sign table to state both intervals of increase and decrease. Your second derivative test with f''(3π/4) = -√2 e^(3π/4) < 0 correctly identifies the local maximum. A complete, well-structured answer - keep showing the sign table as you did here.",
+    "cuts": []
+   }
+  ]
+ },
+ {
+  "slug": "cbse-class12-physics",
+  "title": "CBSE Class 12 Physics",
+  "category": "CBSE Class 12",
+  "subject": "Physics",
+  "language": "English",
+  "awarded": 64.5,
+  "total": 70,
+  "pages": 6,
+  "totalPages": 30,
+  "pageNumbers": [
+   1,
+   2,
+   3,
+   17,
+   18,
+   20
+  ],
+  "paperPages": 6,
+  "paperPageNumbers": [
+   1,
+   4,
+   6,
+   7,
+   8,
+   10
+  ],
+  "credit": "A candidate's answer book published by CBSE (2025 model answers). The board's own marks are removed and the copy is checked fresh by Evalezy.",
+  "questions": [
+   {
+    "label": "1",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that inserting a metal sheet partly between the plates increases the capacitance, which is right. Well done - keep applying this kind of physical reasoning to capacitor problems.",
+    "cuts": []
+   },
+   {
+    "label": "2",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You picked the correct option (A) α/r, which follows from V = α/r for E = αr/r³. The symbol was written as γ instead of r, so write the variable clearly next time. Well matched on this electrostatics question.",
+    "cuts": []
+   },
+   {
+    "label": "3",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that with key K open, three resistors are in series with one in parallel, giving 4R/3. Well done. Keep drawing the circuit quickly to confirm such equivalent resistances.",
+    "cuts": []
+   },
+   {
+    "label": "4",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose option (B) 5 cm, which matches the radius r = mv/qB for the given values. Well done - keep showing the working alongside MCQ answers to secure method marks in longer questions.",
+    "cuts": []
+   },
+   {
+    "label": "5",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified (C) 0.196 Am², which matches the key. Your rough working NIA with 10/π × π × (0.14)² supports it well. Keep showing this working beside MCQs to make checking easy.",
+    "cuts": []
+   },
+   {
+    "label": "6",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly picked option (D) 69 V, which matches emf = dφ/dt = 16t + 5 = 69 V at t = 4 s. Well done. Keep showing the quick differentiation step alongside MCQs for revision value.",
+    "cuts": []
+   },
+   {
+    "label": "7",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified infrared rays as the radiation that maintains the Earth's warmth. This is exactly right, as infrared radiation carries the heat energy from the Sun. Keep matching option letters with their text like this in every objective question.",
+    "cuts": []
+   },
+   {
+    "label": "8",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that (με)⁻¹ equals c², giving dimensions [M⁰ L² T⁻²]. The option letter and dimension both match the key. Well done - keep recalling the c² = 1/με link for such questions.",
+    "cuts": []
+   },
+   {
+    "label": "9",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified X-rays as having the largest photon momentum, since momentum p = h/λ is greatest for the shortest wavelength. Well done. Keep recalling this wavelength-momentum link for EM wave questions.",
+    "cuts": []
+   },
+   {
+    "label": "10",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose (A): both focal lengths small with fe > fo, which gives large magnification in a compound microscope. Well done. Keep writing the option letter and text together like this for clarity.",
+    "cuts": []
+   },
+   {
+    "label": "11",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that two coherent waves of amplitude a give intensities varying between 0 and 4a², matching option (B). The option letter and value are both right, so full marks. Keep writing option values clearly, as the 'a' here was briefly misread as 'q'.",
+    "cuts": []
+   },
+   {
+    "label": "12",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified (C) 1/4 and even showed the de Broglie ratio working with λ ∝ 1/√(mKE). The option letter and value both match the key. Keep writing this brief supporting step for numerical MCQs.",
+    "cuts": []
+   },
+   {
+    "label": "13",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly chose option (B), recognising that both statements are true but the reason does not explain the assertion. Well done. Keep reading assertion-reason options carefully like this.",
+    "cuts": []
+   },
+   {
+    "label": "14",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that the assertion about mass defect is true while the reason about binding energy per nucleon is false, since it decreases at high mass numbers. Well done. Keep revising the binding energy curve to handle such assertion-reason questions quickly.",
+    "cuts": []
+   },
+   {
+    "label": "15",
+    "awarded": 1,
+    "max": 1,
+    "feedback": "You correctly identified that both the Assertion and the Reason are false, matching option (D). Balmer series ends at n=2, not the ground state, and Bohr's electron can jump between any orbits - your choice reflects both points. Keep reading assertion-reason statements this carefully.",
+    "cuts": []
+   },
+   {
+    "label": "16",
+    "awarded": 0,
+    "max": 1,
+    "feedback": "You wrote option (C), but the correct answer is (A): both the assertion and the reason are true, and the reason correctly explains why only a few alpha particles rebounded. Revise the Rutherford scattering results before the exam.",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "Wrong option chosen; correct answer is (A)"
+     }
+    ]
+   },
+   {
+    "label": "17",
+    "awarded": 1.5,
+    "max": 2,
+    "feedback": "You set up the photoelectric equation eV0 = h(ν − ν0) correctly and substituted all values properly, which earned most of the marks. However, your final power of ten is wrong: 6.63×10⁻³⁴ × 3.2×10¹⁴ ÷ 1.6×10⁻¹⁹ gives 1.326 V, not 1.326×10⁻²⁰ V. Practise handling powers of ten carefully when dividing, and always check whether the final answer is physically sensible (a cut-off potential of order volts).",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "Final answer is 1.326×10^-20 V instead of 1.33 V - power of ten error"
+     }
+    ]
+   },
+   {
+    "label": "18",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You set up the superposition relation I = 4I cos²(φ/2) correctly and converted the path difference λ/3 to phase difference 2π/3 cleanly. The final intensity I₀/4 is exactly right. Keep writing the interpretation line ('a point of reduced intensity between maxima') explicitly to make the physical meaning complete.",
+    "cuts": []
+   },
+   {
+    "label": "19",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You correctly found the full-scale current I = V/R = 25×10⁻³ A and used R = V/I − G to get 9000 Ω, which is exactly right. Your opening line reads 'parallel.series', so state clearly that the 9000 Ω resistance is connected in series with the voltmeter. Next time write the conversion statement as a separate final sentence so the method is unambiguous.",
+    "cuts": []
+   },
+   {
+    "label": "20",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You set up the fission reaction and the mass defect expression correctly, and carried the multiplication through to the energy in MeV. Watch the digits when copying values into the final line - 0.199827 and 184.18937 should read 0.19827 u and about 184.59 MeV. Next time re-check the final subtraction and multiplication against the given data before writing the answer.",
+    "cuts": []
+   },
+   {
+    "label": "21",
+    "awarded": 2,
+    "max": 2,
+    "feedback": "You wrote the correct formula R = R25(1 + αΔT) and worked out α = 5 × 10⁻⁴ /°C step by step, then used it correctly to get 12 Ω at 425°C. Both parts are complete and the arithmetic checks out. Keep labelling the parts clearly as (i) and (ii) as you did here.",
+    "cuts": []
+   },
+   {
+    "label": "22",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You drew all three energy-band diagrams with correct gap values (Eg = 0, < 3 eV, > 3 eV) and clearly explained electron-hole pair formation through thermal excitation. The carbon-versus-silicon part is well argued using shell position and ionisation energy. Next time, label the Fermi level in the band diagrams for a complete figure.",
+    "cuts": []
+   },
+   {
+    "label": "23",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You correctly identified series combination in case (a) and parallel in case (b), and both final results, 2K/(K+1)·ε₀A/d and (K+1)/2·ε₀A/d, are right. Your intermediate shorthand (writing C₂ = 2Aε₀/d as 'C' and the half-area parts as 'kC' and 'C') is inconsistent, so define each sub-capacitance explicitly next time.",
+    "cuts": []
+   },
+   {
+    "label": "24",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You set up both parts correctly, using x = λD/d for the first maxima and the coincidence condition n₁λ₁ = n₂λ₂ to get the 6th and 5th fringes, and both final values (10⁻⁴ m and 3 mm) are right. Your working is clear and well ordered throughout. Next time, state the coincidence condition in words briefly before the algebra to make the reasoning even easier to follow.",
+    "cuts": []
+   },
+   {
+    "label": "25",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You have clearly differentiated the two rectifiers and drawn both circuit diagrams with the centre-tap transformer and two diodes correctly shown. Your half-cycle-by-half-cycle explanation of D1 and D2 conduction is exactly what the scheme wants. Keep labelling the output waveform in the diagram too, to make the answer complete at a glance.",
+    "cuts": []
+   },
+   {
+    "label": "26",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You derived μ = evr/2 correctly step by step and even justified the negative sign via the direction of the dipole moment. Substituting vr = L/m to reach μ⃗ = -(e/2m)L⃗ completes part (b) exactly as required. Keep labelling vector quantities clearly in the final expression.",
+    "cuts": []
+   },
+   {
+    "label": "27",
+    "awarded": 3,
+    "max": 3,
+    "feedback": "You correctly identified the grazing condition at AD as the critical angle and used the geometry r₁ + ic = 90° to get sin r₁ = √11/6. Applying Snell's law at AB gave the exact answer i = sin⁻¹(√11/4). A complete, well-structured solution - keep labelling the interfaces this clearly.",
+    "cuts": []
+   },
+   {
+    "label": "28",
+    "awarded": 2.5,
+    "max": 3,
+    "feedback": "Your initial charges QA and QB = 6QA were correct, and the equal-potential idea earned marks. But you wrote QB+q in the potential equation and QB−q later — the transferred charge must be treated with a consistent sign — which led to wrong final densities 10σ and σ instead of 5σ/3 and 5σ/6.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "Both densities wrong (10σ and σ instead of 5σ/3 and 5σ/6) due to the earlier arithmetic slip despite correct method"
+     }
+    ]
+   },
+   {
+    "label": "29",
+    "awarded": 4,
+    "max": 4,
+    "feedback": "You answered all four parts of the galvanometer question correctly, including the shunt calculation S = 0.25 Ω and the deflecting torque 1.8 × 10⁻⁴ Nm with the formula τ = NBIA. Every option matches the marking scheme. Keep showing the working as you did for parts (ii) and (iv)(b) in every numerical.",
+    "cuts": []
+   },
+   {
+    "label": "30",
+    "awarded": 4,
+    "max": 4,
+    "feedback": "All four parts are correct: you picked graph (C) for current versus intensity, (D) for saturation current, (C) for Planck's constant and caesium for the visible-light photoelectric effect. Nothing was lost here. Next time write 'remains the same' in full rather than a shortened word so the examiner reads it instantly.",
+    "cuts": []
+   },
+   {
+    "label": "31",
+    "awarded": 2,
+    "max": 5,
+    "feedback": "You set up Kirchhoff's loop equations neatly and your current through E1 (0.2 A) came out exactly right, which shows the method is understood. A sign error in the second loop equation made I1 and I come out as 7/5 A and 6/5 A instead of 0.6 A and 0.8 A, so two of the three currents are wrong. Next time, fix the emf signs in each loop before solving, and attempt part (ii) as well since it carries marks.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "Kirchhoff loop equations written but emf signs inconsistent between loops"
+     },
+     {
+      "lost": 0.5,
+      "reason": "I1 = 7/5 A and I3 = 6/5 A wrong from sign slip; only E1 = 0.2 A correct"
+     },
+     {
+      "lost": 1,
+      "reason": "Part (a)(ii) resistance network not attempted under this alternative"
+     },
+     {
+      "lost": 0.5,
+      "reason": "Two of three currents wrong though units in amperes given"
+     },
+     {
+      "lost": 0.5,
+      "reason": "Stepwise working with circuit diagram but sub-part (ii) of alternative (a) missing"
+     }
+    ]
+   },
+   {
+    "label": "32",
+    "awarded": 4.5,
+    "max": 5,
+    "feedback": "You defined mutual inductance clearly with both e = -M dI₂/dt and M = N₁Φ₁/I₂, and derived M = μ₀n₁n₂πr₂²l correctly for coaxial solenoids; the numerical part is worked out correctly to 5×10⁻² Wb. Only the SI unit of mutual inductance (henry) was not stated in the definition. Next time always quote the unit whenever a physical quantity is defined.",
+    "cuts": [
+     {
+      "lost": 0.5,
+      "reason": "SI unit (henry) of mutual inductance not stated"
+     }
+    ]
+   },
+   {
+    "label": "33",
+    "awarded": 5,
+    "max": 5,
+    "feedback": "Correct - full marks after checking the handwriting.",
     "cuts": []
    }
   ]
@@ -3754,6 +4618,148 @@
   ]
  },
  {
+  "slug": "bengali-wbcs-mock",
+  "title": "Bengali Compulsory Paper (Civil Services Mains mock)",
+  "category": "Indian languages",
+  "subject": "Bengali (translation, precis, dialogue)",
+  "language": "Bengali",
+  "awarded": 88,
+  "total": 120,
+  "pages": 4,
+  "paperPages": 2,
+  "questions": [
+   {
+    "label": "3",
+    "awarded": 29,
+    "max": 40,
+    "feedback": "পুরো অনুচ্ছেদ অনূদিত হয়েছে এবং 'সে থমকে দাঁড়াল' সঠিকভাবে লেখা হয়েছে, তবে 'কাপ'-এর বদলে 'কাগজ' এবং দোকানের দৃশ্যের কয়েকটি বাক্যের অর্থ বিকৃত হয়েছে — সেখানেই নম্বর কাটা রইল।",
+    "cuts": [
+     {
+      "lost": 4,
+      "reason": "কয়েকটি বাক্যের অর্থ ভুল, যদিও পুরো অনুচ্ছেদ অনূদিত"
+     },
+     {
+      "lost": 1,
+      "reason": "ছবিতে লেখা 'আমি মেয়েটিকে দেখলাম/দেখতে পেলাম' ও 'তাকে দেখে কিঞ্চিৎ খুশী হয়ে মনে মনে হাসলাম' — অর্থ মোটামুটি ঠিক আছে"
+     },
+     {
+      "lost": 3,
+      "reason": "'seeps its way' ও 'back to me' অংশের অনুবাদ অস্পষ্ট/ভুল"
+     },
+     {
+      "lost": 3,
+      "reason": "'she stops her movement' ও 'cup' অনুবাদ ভুল"
+     }
+    ]
+   },
+   {
+    "label": "4",
+    "awarded": 31,
+    "max": 40,
+    "feedback": "সারমর্মে বর্ষা, জোড়াসাঁকো, বাড়িভাড়া ও প্রেমলতার আপত্তি ভালোভাবে ধরা হয়েছে। রাজেন্দ্রনাথের নাম, বাড়ির বিবরণ এবং প্রতিমার বিধবা-পুনর্বিবাহের কারণটি স্পষ্ট করে লিখলে নম্বর বাড়ত।",
+    "cuts": [
+     {
+      "lost": 3,
+      "reason": "সারমর্ম অতি সংক্ষিপ্ত, বিবরণ অসম্পূর্ণ"
+     },
+     {
+      "lost": 3,
+      "reason": "রাজেন্দ্রনাথের নাম ও বাড়ির বিবরণ নেই"
+     },
+     {
+      "lost": 3,
+      "reason": "ছবিতে স্পষ্ট: 'প্রেমলতা এসে সব সাজ খুলে ফেলার নির্দেশ' এবং 'প্রতিমা আপ-বিধবা-মায়ের নির্দেশনায় শুভকাজে কোনো বিধবার স্পর্শ অকল্যাণকর' — রানুর সাজানো, প্রেমলতার আপত্তি ও বিধবা-স্পর্শের কারণ তিনটিই লেখা আছে; শূন্য কাটা অন্যায্য, আংশিক নম্বর প্রাপ্য"
+     }
+    ]
+   },
+   {
+    "label": "5",
+    "awarded": 28,
+    "max": 40,
+    "feedback": "তোমার কথোপকথনের ফর্ম্যাট ঠিক আছে এবং মা-শিশুর সংলাপে মাস্ক, হাত ধোয়া, স্যানিটাইজার, সামাজিক দূরত্ব সব প্রতিরোধ ব্যবস্থা সুন্দরভাবে এসেছে। কিন্তু করোনা সংক্রমণ আসলে কী ও কীভাবে ছড়ায় সে ব্যাখ্যা স্পষ্ট হয়নি, আর শেষের সংলাপে 'সফল হতে না দিই' জাতীয় ভুল বাক্য ও শিশুর ভাষার স্বাভাবিকতা কিছুটা কমেছে। পরেরবার সংক্রমণের ধরন ও বিস্তার পথ মায়ের মুখে সহজ ভাষায় ব্যাখ্যা করো।",
+    "cuts": [
+     {
+      "lost": 2,
+      "reason": "স্থান-সময়-দৃশ্য আছে কিন্তু সংলাপের শেষে স্বাভাবিক সমাপ্তি দুর্বল"
+     },
+     {
+      "lost": 4,
+      "reason": "করোনা কী তা ব্যাখ্যা নেই, বিস্তার পথ শুধু পরোক্ষভাবে"
+     },
+     {
+      "lost": 2,
+      "reason": "মাস্ক, হাত ধোয়া, স্যানিটাইজার, দূরত্ব আছে কিন্তু বিস্তারিত নয়"
+     },
+     {
+      "lost": 4,
+      "reason": "শেষ সংলাপে ভাষা অস্পষ্ট ও শিশুর উপযোগী সরলতা কম"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "marathi-mpsc-mains",
+  "title": "Marathi Language Paper (Civil Services Mains)",
+  "category": "Indian languages",
+  "subject": "Marathi (essay and translation)",
+  "language": "Marathi",
+  "awarded": 28,
+  "total": 40,
+  "pages": 6,
+  "paperPages": 1,
+  "questions": [
+   {
+    "label": "1",
+    "awarded": 17,
+    "max": 25,
+    "feedback": "तुझा निबंध सुसंगत आहे - 'शेतकरी विधवा' या बातमीपासून सुरुवात करून कालखंडानुसार विचार मांडला आहेस, हे प्रभावी. कारणांमध्ये सावकारी कर्ज, निसर्गाचा लहरीपणा व उपायांमध्ये फसल विमा, किमान आधारभूत किंमत यांसारखे मुद्दे चांगले आले आहेत. पण हप्ता/कर्जबाजारीपणाची पद्धत आणि बाजारभाव यांचे स्पष्ट विश्लेषण अधिक खोल द्या व निष्कर्षात ठोस सुचवलेले उपाय अधिक ठळक कर.",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "परिचयात 'जगाचा पोशिंदा' स्पष्ट केले आहे पण शेतकऱ्याची भूमिका अधिक विस्ताराने दाखवता आली असती"
+     },
+     {
+      "lost": 1.5,
+      "reason": "हप्ता पद्धत व बाजारभाव यांचे स्पष्ट विश्लेषण मांडले नाही; सावकारी कर्ज व नैसर्गिक आपत्ती मात्र आले आहेत"
+     },
+     {
+      "lost": 1.5,
+      "reason": "फसल विमा व किमान आधारभूत किंमत दिल्या आहेत पण इतर सरकारी योजनांचा अभाव"
+     },
+     {
+      "lost": 2,
+      "reason": "निष्कर्ष आहे पण ठोस सुचवलेले उपाय कमी व सामान्य स्वरूपाचे"
+     },
+     {
+      "lost": 2,
+      "reason": "निबंध 400 शब्दांपेक्षा लांब व काही ठिकाणी वाक्यरचना अस्पष्ट; सुसंगतता चांगली"
+     }
+    ]
+   },
+   {
+    "label": "2",
+    "awarded": 11,
+    "max": 15,
+    "feedback": "उताऱ्याचे संपूर्ण भाषांतर तुझे मुद्देसूर आणि ओघवते मराठीत झाले आहे - सेव्हरी, न्यूकमन आणि वॅट यांचे तपशील योग्य क्रमाने आले आहेत. पण 'हिऱ्यांनी' ऐवजी 'व्यापाऱ्यांनी', १६९६ ऐवजी १६६६ आणि 'खाणीतून वस्त्रोद्योगाकडे' ऐवजी 'कापड ते खाण' अशा काही अर्थचुका झाल्या आहेत. पुढील वेळी संख्या व तुलनात्मक वाक्ये भाषांतरानंतर पुन्हा एकदा तपाला तर उत्तर अधिक निष्णात दिसेल.",
+    "cuts": [
+     {
+      "lost": 1,
+      "reason": "'हिऱ्यांनी' ऐवजी 'व्यापाऱ्यांनी' व 'पहिल्या शतकात' ऐवजी 'दशकात शतकात' अशी अर्थचूक"
+     },
+     {
+      "lost": 0.5,
+      "reason": "वर्ष १६९६ ऐवजी १६६६ लिहिले आहे"
+     },
+     {
+      "lost": 2.5,
+      "reason": "'कापड ते खाण' उलटे भाषांतर, 'अधयविर आला' (अर्धा झाला) व 'उष्ण उष्णतेच्या' अशा अनेक अर्थ/शुद्धी चुका"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "slug": "data-science-semester",
   "title": "University Semester Exam: Data Science",
   "category": "Professional",
@@ -4176,5 +5182,111 @@
    }
   ],
   "credit": "Question paper and handwritten answers from an open dataset (data.mendeley.com/datasets/sf3kvjwknt), CC BY 4.0; pages anonymised."
+ },
+ {
+  "slug": "ielts-general-writing",
+  "title": "IELTS General Training Writing",
+  "category": "Writing",
+  "subject": "English writing: letter (Task 1) and essay (Task 2)",
+  "language": "English",
+  "awarded": 14,
+  "total": 18,
+  "pages": 3,
+  "paperPages": 1,
+  "questions": [
+   {
+    "label": "Task 1",
+    "awarded": 8,
+    "max": 9,
+    "feedback": "Your letter covers all three bullet points clearly and the preference sentence is readable, so those marks are restored. Keep the fixed salutation 'Dear Sir or Madam' and polish small grammar points like 'writing to you', 'request another accommodation' and 'looking forward to hearing'.",
+    "cuts": [
+     {
+      "lost": 0.3,
+      "reason": "Salutation written as 'Dear Sir, Dear Madam' instead of 'Dear Sir or Madam'"
+     },
+     {
+      "lost": 0.3,
+      "reason": "'I am writing you to' and 'request for another accomodation' are faulty phrasing"
+     },
+     {
+      "lost": 0.1,
+      "reason": "Same sentence is legible and understandable in the image"
+     },
+     {
+      "lost": 0.3,
+      "reason": "'looking forward to hear from you' should be 'to hearing'"
+     }
+    ]
+   },
+   {
+    "label": "Task 2",
+    "awarded": 6,
+    "max": 9,
+    "feedback": "You have organised the essay well with a clear introduction, four developed paragraphs and a conclusion, and you weigh up each model with its advantages and drawbacks. However, the task asks you to take a side - government or family - and your conclusion says you cannot find a good solution, so your position is never stated. Next time, pick one view in the introduction, argue for it throughout, and use the other models only as counter-arguments.",
+    "cuts": [
+     {
+      "lost": 1.3,
+      "reason": "No clear position is taken; the conclusion says no good solution exists"
+     },
+     {
+      "lost": 0.8,
+      "reason": "Reasons are given for each model but not in support of the student's own view, and no personal example"
+     },
+     {
+      "lost": 0.3,
+      "reason": "Alternatives are discussed well but not weighed against a chosen position"
+     },
+     {
+      "lost": 0.3,
+      "reason": "Structure is clear though the introduction promises models without a thesis"
+     },
+     {
+      "lost": 0.3,
+      "reason": "Good range of vocabulary and grammar, though slips like 'affort' and 'old peoples' remain"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "upsc-essay",
+  "title": "UPSC Mains Essay Paper",
+  "category": "Writing",
+  "subject": "Essay",
+  "language": "English",
+  "awarded": 75,
+  "total": 125,
+  "pages": 10,
+  "paperPages": 1,
+  "questions": [
+   {
+    "label": "6",
+    "awarded": 75,
+    "max": 125,
+    "feedback": "You have written a well-structured essay with a strong opening anecdote, good data on the demographic dividend, and clear sub-headings covering developed, safe and beautiful India, plus a balanced note on elders and women. However, the 'safe India' section misses cyber awareness and internal security dimensions, and 'beautiful India' lacks concrete initiatives like Swachh Bharat or civic-sense examples. Next time, deepen each pillar with one specific scheme or case study and sharpen the conclusion with a forward-looking vision.",
+    "cuts": [
+     {
+      "lost": 8,
+      "reason": "Essay slightly short and transitions abrupt"
+     },
+     {
+      "lost": 8,
+      "reason": "Innovation/startup depth limited, demographic argument thin"
+     },
+     {
+      "lost": 12,
+      "reason": "Cyber awareness and security dimension missing"
+     },
+     {
+      "lost": 12,
+      "reason": "Swachh Bharat and civic sense not developed"
+     },
+     {
+      "lost": 10,
+      "reason": "Conclusion lacks vision and some paragraphs unbalanced"
+     }
+    ]
+   }
+  ]
  }
 ]
