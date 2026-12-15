@@ -26,6 +26,17 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "cograder-alternatives-ai-grading-handwritten-answer-sheets-india",
+    title: "CoGrader Alternatives for Indian Schools: AI Graders Compared for Handwritten Answer Sheets (2026)",
+    seoTitle: "CoGrader Alternatives for Indian Schools (2026)",
+    description: "CoGrader, EssayGrader, TimelyGrader, Grade Direct and Evalezy compared for handwritten answer sheets: per-question marks, rupee pricing, copy returned.",
+    category: "Compare",
+    published: "2026-12-15",
+    readMins: 9,
+    keywords: ["CoGrader alternative", "CoGrader vs Evalezy", "EssayGrader alternative India", "AI grading software India", "AI grader for handwritten answer sheets", "TimelyGrader vs Evalezy", "Grade Direct alternative", "AI grading tools for Indian schools"],
+    pages: ["/compare/", "/compare/cograder/", "/best-ai-copy-checking-software/", "/for/schools/"],
+  },
+  {
     slug: "how-accurate-is-ai-copy-checking",
     title: "How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question",
     seoTitle: "How Accurate Is AI Copy Checking? A Real Test",
