@@ -59,6 +59,17 @@ export const POSTS: Post[] = [
     pages: ["/case-studies/", "/samples/", "/for/colleges-universities/", "/teacher-review/"],
   },
   {
+    slug: "case-study-cbse-class-12-economics-answer-book-ai-checked",
+    title: "Case Study: A CBSE Class 12 Economics Answer Book, Checked by AI (78/80 Across 34 Questions)",
+    seoTitle: "Case Study: CBSE Class 12 Economics, AI-Checked",
+    description: "A 26-page CBSE Class 12 Economics answer book checked fresh by Evalezy: 78/80, three cuts explained, an either/or answer and a continuation sheet.",
+    category: "Case studies",
+    published: "2026-12-15",
+    readMins: 8,
+    keywords: ["CBSE Class 12 answer sheet AI checking", "CBSE economics answer book AI", "AI copy checking CBSE case study", "AI marking CBSE board answer book", "either or question AI marking", "AI checking extra pages answer book"],
+    pages: ["/case-studies/", "/samples/", "/for/schools/", "/blog/ai-copy-checking-cbse-answer-sheets/"],
+  },
+  {
     slug: "how-accurate-is-ai-copy-checking",
     title: "How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question",
     seoTitle: "How Accurate Is AI Copy Checking? A Real Test",
