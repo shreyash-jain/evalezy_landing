@@ -48,6 +48,17 @@ export const POSTS: Post[] = [
     pages: ["/compare/", "/compare/crazygoldfish/", "/compare/smart-paper/", "/best-ai-copy-checking-software/"],
   },
   {
+    slug: "case-study-university-data-science-exam-copy-ai-checked",
+    title: "Case Study: A University Data Science Exam Copy, Checked by AI (26/50 Across 35 Questions)",
+    seoTitle: "Case Study: Data Science Exam Copy Checked by AI",
+    description: "An open-dataset university Data Science copy, 35 questions, checked by Evalezy: 10/20 on MCQs, 16/30 on short answers, three zeros and the notes behind each.",
+    category: "Case studies",
+    published: "2026-12-15",
+    readMins: 8,
+    keywords: ["AI answer sheet checking case study", "university exam AI grading", "AI evaluation of college answer scripts", "AI copy checking college exams", "MCQ and short answer AI marking", "handwritten exam AI checker"],
+    pages: ["/case-studies/", "/samples/", "/for/colleges-universities/", "/teacher-review/"],
+  },
+  {
     slug: "how-accurate-is-ai-copy-checking",
     title: "How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question",
     seoTitle: "How Accurate Is AI Copy Checking? A Real Test",
