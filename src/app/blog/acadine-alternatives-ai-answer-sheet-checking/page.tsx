@@ -165,6 +165,7 @@ export default function Page() {
         The full, sourced table is on <Link href="/compare/acadine/">Evalezy vs Acadine</Link>.
       </p>
 
+      <p>Also read: <Link href="/blog/crazygoldfish-alternatives-ai-answer-evaluation-india/">CrazyGoldFish alternatives</Link>, on Hindi answers, APIs and who releases the marks.</p>
       <WhereEvalezyFits>
         <p>
           Evalezy fits institutes that check English handwritten copies after every test and want teachers to stay in

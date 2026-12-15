@@ -265,6 +265,7 @@ export default function Page() {
       </p>
       <p><strong>Evalezy vs DeepGrade:</strong> Evalezy returns a red-pen checked copy and publishes prices; DeepGrade adds on-screen marking and OMR.</p>
 
+      <p>Also read: <Link href="/blog/crazygoldfish-alternatives-ai-answer-evaluation-india/">CrazyGoldFish alternatives</Link> and <Link href="/blog/cograder-alternatives-ai-grading-handwritten-answer-sheets-india/">CoGrader alternatives for Indian schools</Link>.</p>
       <WhereEvalezyFits>
         <p>
           Evalezy fits schools and coaching institutes that check English handwritten copies after every test and want

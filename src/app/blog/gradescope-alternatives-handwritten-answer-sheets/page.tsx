@@ -167,6 +167,7 @@ export default function Page() {
         The full sourced table is on <Link href="/compare/gradescope/">Evalezy vs Gradescope</Link>.
       </p>
 
+      <p>Also read: <Link href="/blog/cograder-alternatives-ai-grading-handwritten-answer-sheets-india/">CoGrader alternatives for Indian schools</Link>, which compares AI essay graders with a tool built for whole answer sheets.</p>
       <WhereEvalezyFits>
         <p>
           Evalezy fits schools, coaching institutes and UPSC programmes that check <strong>hundreds of handwritten
