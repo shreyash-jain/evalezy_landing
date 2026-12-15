@@ -52,6 +52,36 @@ const STUDIES = [
       { k: "Ink colours", v: "4 + custom" },
     ],
   },
+  {
+    href: "/blog/case-study-cbse-class-12-economics-answer-book-ai-checked/",
+    img: "/samples/cbse-class12-economics/inside-6-sm.webp",
+    alt: "A continuation sheet from a Class 12 Economics answer book with the end of Q16 marked 5.5/6 in a red circle",
+    w: 600,
+    h: 425,
+    tag: "CBSE Class 12 · Answer book",
+    title: "A CBSE Class 12 Economics answer book, checked by AI",
+    body: "A 26-page published answer book, checked fresh with the board’s marks removed. 78/80 across 34 questions, three cuts with their reasons, an either/or answer and work continued on an extra sheet.",
+    stats: [
+      { k: "Questions", v: "34" },
+      { k: "AI total", v: "78/80" },
+      { k: "Pages", v: "26" },
+    ],
+  },
+  {
+    href: "/blog/case-study-university-data-science-exam-copy-ai-checked/",
+    img: "/samples/data-science-semester/outside-1-sm.webp",
+    alt: "A handwritten MCQ grid with red ticks and crosses beside a Teacher comments panel showing a 26/50 total",
+    w: 600,
+    h: 585,
+    tag: "University · MCQs + short answers",
+    title: "A university Data Science exam copy, checked by AI",
+    body: "An open-dataset semester copy: 20 MCQs written as letters in a grid, then 15 short answers marked criterion by criterion. Four full marks, three zeros and the notes behind each.",
+    stats: [
+      { k: "Questions", v: "35" },
+      { k: "AI total", v: "26/50" },
+      { k: "Pages", v: "6" },
+    ],
+  },
 ];
 
 const EXAMPLES = [
@@ -102,7 +132,7 @@ export default function Page() {
           ))}
         </div>
         <p className="mt-6 text-sm text-slate-500">
-          The two copies are real and unedited; the pen study uses a sample page drawn by Evalezy’s pen preview. None are customer results. Page-by-page views:{" "}
+          The four copies are real and unedited (one is from an open dataset and one is a published CBSE answer book); the pen study uses a sample page drawn by Evalezy’s pen preview. None are customer results. Page-by-page views:{" "}
           <Link href="/side-by-side/" className="underline underline-offset-2 hover:text-ink">AI vs teacher</Link> ·{" "}
           <Link href="/sample/" className="underline underline-offset-2 hover:text-ink">sample checked copy</Link>.
         </p>
