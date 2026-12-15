@@ -37,6 +37,17 @@ export const POSTS: Post[] = [
     pages: ["/compare/", "/compare/cograder/", "/best-ai-copy-checking-software/", "/for/schools/"],
   },
   {
+    slug: "crazygoldfish-alternatives-ai-answer-evaluation-india",
+    title: "CrazyGoldFish Alternatives: AI Handwritten Answer Evaluation in India Compared (2026)",
+    seoTitle: "CrazyGoldFish Alternatives for AI Evaluation (2026)",
+    description: "CrazyGoldFish alternatives compared: Smart Paper, Chanakya AI, EddyOwl, Acadine and Evalezy on Hindi, teacher review, the checked copy and price.",
+    category: "Compare",
+    published: "2026-12-15",
+    readMins: 9,
+    keywords: ["CrazyGoldFish alternative", "CrazyGoldFish vs Evalezy", "Smart Paper alternative", "AI evaluation of handwritten answers India", "AI answer evaluation API India", "Chanakya AI vs CrazyGoldFish", "AI answer sheet checking Hindi", "best AI evaluation tool for schools India"],
+    pages: ["/compare/", "/compare/crazygoldfish/", "/compare/smart-paper/", "/best-ai-copy-checking-software/"],
+  },
+  {
     slug: "how-accurate-is-ai-copy-checking",
     title: "How Accurate Is AI Copy Checking? Teacher Marks vs AI Marks, Question by Question",
     seoTitle: "How Accurate Is AI Copy Checking? A Real Test",
