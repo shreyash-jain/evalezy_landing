@@ -109,6 +109,7 @@ export default function Page() {
         <li><strong>Diagrams and maps are judged by their labels</strong> and written explanation only, so check map work yourself.</li>
       </ol>
 
+      <p>More case studies: <Link href="/blog/case-study-cbse-class-12-economics-answer-book-ai-checked/">a CBSE Class 12 Economics answer book</Link> and <Link href="/blog/case-study-university-data-science-exam-copy-ai-checked/">a university Data Science exam copy</Link>.</p>
       <WhereEvalezyFits>
         <p>
           Teachers <Link href="/bulk-upload/">upload a whole class’s copies at once</Link>, up to 200 PDFs, or

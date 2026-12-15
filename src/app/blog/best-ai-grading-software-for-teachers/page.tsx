@@ -188,6 +188,7 @@ export default function Page() {
         </p>
       </Callout>
 
+      <p>Comparing named tools? See <Link href="/blog/cograder-alternatives-ai-grading-handwritten-answer-sheets-india/">CoGrader alternatives for Indian schools</Link> and <Link href="/blog/crazygoldfish-alternatives-ai-answer-evaluation-india/">CrazyGoldFish alternatives</Link>.</p>
       <WhereEvalezyFits>
         <p>
           Evalezy is built for one job: checking handwritten answer sheets. You add the question paper (or{" "}

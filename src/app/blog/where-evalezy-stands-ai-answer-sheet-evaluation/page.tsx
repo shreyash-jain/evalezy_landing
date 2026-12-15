@@ -136,6 +136,7 @@ export default function Page() {
         <Link href="/blog/how-accurate-is-ai-copy-checking/">how to measure AI checking accuracy</Link>.
       </p>
 
+      <p>Also read: <Link href="/blog/cograder-alternatives-ai-grading-handwritten-answer-sheets-india/">CoGrader alternatives</Link> and <Link href="/blog/crazygoldfish-alternatives-ai-answer-evaluation-india/">CrazyGoldFish alternatives</Link>.</p>
       <WhereEvalezyFits>
         <p>
           Evalezy checks scanned handwritten copies in bulk, returns a red-pen copy and waits for a teacher to release

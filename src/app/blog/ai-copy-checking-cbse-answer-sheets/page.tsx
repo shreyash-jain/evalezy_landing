@@ -138,6 +138,7 @@ export default function Page() {
         things. AI checking fits the exams your school sets and marks itself.
       </p>
 
+      <p>See it on a real book: <Link href="/blog/case-study-cbse-class-12-economics-answer-book-ai-checked/">a CBSE Class 12 Economics answer book checked by AI</Link>.</p>
       <WhereEvalezyFits>
         <p>
           Upload a class set of scanned copies at once; Evalezy reads each student’s name, matches the copy, checks it

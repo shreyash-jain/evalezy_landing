@@ -171,6 +171,7 @@ export default function Page() {
         Full sourced table: <Link href="/compare/eklavvya/">Evalezy vs Eklavvya</Link>.
       </p>
 
+      <p>Also read: <Link href="/blog/crazygoldfish-alternatives-ai-answer-evaluation-india/">CrazyGoldFish alternatives</Link> for Indian AI evaluation tools aimed at platforms and programmes.</p>
       <WhereEvalezyFits>
         <p>
           Evalezy fits schools and coaching institutes that check <strong>English handwritten copies after every

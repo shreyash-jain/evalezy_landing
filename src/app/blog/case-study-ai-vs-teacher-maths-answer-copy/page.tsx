@@ -125,6 +125,7 @@ export default function Page() {
         <li><strong>Never let AI publish marks on its own.</strong> On this copy, five right answers would have reached the student as wrong.</li>
       </ol>
 
+      <p>More case studies: <Link href="/blog/case-study-cbse-class-12-economics-answer-book-ai-checked/">a CBSE Class 12 Economics answer book</Link> and <Link href="/blog/case-study-university-data-science-exam-copy-ai-checked/">a university Data Science exam copy</Link>.</p>
       <WhereEvalezyFits>
         <p>
           In Evalezy, every mark lands as a draft. The teacher sees the student’s answer as read, the marks, the reason

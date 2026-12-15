@@ -249,6 +249,7 @@ export default function Page() {
         </p>
       </Callout>
 
+      <p>See a real university copy checked: <Link href="/blog/case-study-university-data-science-exam-copy-ai-checked/">a Data Science exam copy checked by AI</Link>.</p>
       <WhereEvalezyFits>
         <p>
           You <Link href="/bulk-upload/">upload up to 200 PDFs at a time</Link> (60 MB each, one per student). Evalezy
