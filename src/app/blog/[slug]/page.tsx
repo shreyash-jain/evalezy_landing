@@ -7,6 +7,7 @@ import { ArrowRight, Clock } from "lucide-react";
 import { POSTS, postPath } from "@/content/posts";
 import { Breadcrumbs, CtaBand } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { ViewCounter } from "@/components/ViewCounter";
 import { SITE, SITE_NAME } from "@/lib/site";
 import { FEED_EMPTY_SLUG, feedDay, feedReadMins, getFeedPost, getFeedPosts } from "@/lib/blogFeed";
 
@@ -128,6 +129,7 @@ export default async function FeedPostPage({ params }: Props) {
               ))}
             </ul>
           )}
+          <ViewCounter postId={p.id} />
         </article>
       </div>
 
